@@ -44,7 +44,7 @@ To prevent dropped quotes, `transcribe.py`:
 
 ## Adding or Refining Target Phrases
 
-Edit [data/phrases.json](file:///home/frank/dev/marco-soundboard/data/phrases.json):
+Edit [data/phrases.json](../data/phrases.json):
 
 - **`patterns`**: List exact or shortened phrasing variants. The miner automatically normalizes punctuation, contractions (`it's` / `its`), and UK/US spelling (`flavour` / `flavor`).
 - **`pad_before` / `pad_after`**: Controls how much lead-in and trailing **Marco Stare** buffer is kept (default `0.15s` before, `0.75–0.95s` after, clamped cleanly if he starts another sentence immediately).

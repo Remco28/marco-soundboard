@@ -94,6 +94,6 @@ uv run marco export
 
 ### 4. Deploy to GitHub Pages
 
-Push to `main` and enable **Settings → Pages → Source: GitHub Actions**. The workflow in [deploy.yml](file:///home/frank/dev/marco-soundboard/.github/workflows/deploy.yml) builds `web/` with relative asset paths (`base: './'`) and publishes `web/dist` automatically.
+Push to `main` and enable **Settings → Pages → Source: GitHub Actions**. The workflow in [deploy.yml](.github/workflows/deploy.yml) builds `web/` with relative asset paths (`base: './'`) and publishes `web/dist` automatically.
 
-For full pipeline options (rate-limit tips, custom phrases, timestamp tweaking, and audio cleanup presets), see [docs/PIPELINE.md](file:///home/frank/dev/marco-soundboard/docs/PIPELINE.md).
+For full pipeline options (rate-limit tips, custom phrases, timestamp tweaking, and audio cleanup presets), see [docs/PIPELINE.md](docs/PIPELINE.md).
