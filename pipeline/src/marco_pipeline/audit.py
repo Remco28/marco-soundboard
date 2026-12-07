@@ -354,7 +354,7 @@ def audit_clips(
                 # Rank cleanly by: no trailing spike > multi-word (if multi-word takes exist) > audit overall
                 has_multiword = any(len(normalize_phrase(x.get("spoken_text", ""))) > 1 for x in items)
 
-                def _rank_key(x: dict[str, Any]) -> tuple[int, int, float]:
+                def _rank_key(x: dict[str, Any]) -> tuple[int, int, int, float]:
                     aud = x.get("audit") or {}
                     issues = aud.get("issues") or []
                     spiky = 1 if "trailing_noise_spike" in issues or "abrupt_hot_ending" in issues else 0
@@ -363,8 +363,14 @@ def audit_clips(
                         if has_multiword and len(normalize_phrase(x.get("spoken_text", ""))) <= 1
                         else 0
                     )
+                    # Prefer takes whose spoken words closely match the button's main label (so e.g.
+                    # "a little bit of understanding" ranks #1 ahead of "so we understand what's happening")
+                    label_toks = set(normalize_phrase(x.get("phrase_label", "")))
+                    spoken_toks = set(normalize_phrase(x.get("spoken_text", "")))
+                    label_overlap = len(label_toks & spoken_toks) / max(1, len(label_toks))
+                    off_label = 0 if label_overlap >= 0.5 else 1
                     score = float(aud.get("overall", x.get("quality", {}).get("quality_score", 0)))
-                    return (spiky, single_frag, -score)
+                    return (spiky, single_frag, off_label, -score)
 
                 items.sort(key=_rank_key)
 

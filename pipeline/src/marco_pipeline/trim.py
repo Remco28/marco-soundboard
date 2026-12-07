@@ -150,33 +150,35 @@ def compute_clean_boundaries(
     decay_thresh = speech_p75 - 15.0
 
     # --- 1. Leading edge refinement ---
-    # Walk backward from raw_start up to max_pad_before, stopping at local energy trough
+    # Walk backward from raw_start up to max_pad_before, keeping >= 50ms lead-in so first
+    # syllable ("We're", "Think") is never clipped while avoiding previous word tail.
     min_start_t = max(0.0, raw_start - max_pad_before, prev_word_end + 0.02 if prev_word_end > 0 else 0.0)
+    max_start_t = max(min_start_t, raw_start - 0.05)
     min_s_idx = t_to_idx(min_start_t)
-    best_s_idx = max(min_s_idx, s_idx - 2)  # start ~40ms before word onset
-    if min_s_idx < s_idx:
-        # Pick the quietest frame just before the word onset to avoid catching prior word tail
-        search_slice = rms_db[min_s_idx : s_idx + 1]
+    max_s_idx = t_to_idx(max_start_t)
+    best_s_idx = max_s_idx
+    if min_s_idx < max_s_idx:
+        search_slice = rms_db[min_s_idx : max_s_idx + 1]
         quiet_rel = int(np.argmin(search_slice))
         best_s_idx = min_s_idx + quiet_rel
-    clip_start = max(0.0, min(raw_start - 0.02, idx_to_t(best_s_idx)))
+    clip_start = max(0.0, min(max_start_t, idx_to_t(best_s_idx)))
 
     # --- 2. Trailing audio edge refinement (eliminates trailing noise/clanks/breaths!) ---
     # Look forward from raw_end up to hard cap (before next word or max_pad_after_audio + 0.14s)
     hard_audio_cap = min(
         video_duration,
-        raw_end + max_pad_after_audio + 0.14,
-        next_word_start - 0.04 if next_word_start > raw_end + 0.08 else raw_end + 0.18,
+        raw_end + max_pad_after_audio + 0.16,
+        next_word_start - 0.04 if next_word_start > raw_end + 0.10 else raw_end + 0.20,
     )
     cap_idx = t_to_idx(hard_audio_cap)
 
-    # First, allow final consonant to finish decaying (within 0.04s..cap)
-    audio_end_idx = min(cap_idx, e_idx + 4)  # minimum ~80ms after Whisper word end
+    # Allow final consonant/sibilant ("choice", "that", "artist") at least 140ms to finish decaying
+    audio_end_idx = min(cap_idx, e_idx + 7)
     decayed = False
     min_rms_seen = float(rms_db[min(e_idx, n_frames - 1)])
     trim_reason = "tight_decay"
 
-    for i in range(min(e_idx + 2, n_frames - 1), min(cap_idx + 1, n_frames)):
+    for i in range(min(e_idx + 4, n_frames - 1), min(cap_idx + 1, n_frames)):
         val = float(rms_db[i])
         if val < min_rms_seen:
             min_rms_seen = val
@@ -184,26 +186,24 @@ def compute_clean_boundaries(
             audio_end_idx = i
             if val <= decay_thresh:
                 decayed = True
-                # Include 2 frames (40ms) of natural tail fade, then stop checking unless spike
-                audio_end_idx = min(cap_idx, i + 2)
+                # Include 3 frames (60ms) of smooth fade tail
+                audio_end_idx = min(cap_idx, i + 3)
         else:
-            # Already decayed! If energy suddenly jumps back up (+6.5dB above trough),
-            # that's a breath, utensil clank, or next syllable — cut BEFORE it!
-            if val > min_rms_seen + 6.5:
-                audio_end_idx = max(e_idx + 2, i - 1)
+            # Already decayed! If energy jumps back up strongly (+8dB above trough AND above -32dB),
+            # that's a real breath, utensil clank, or next syllable — cut BEFORE it!
+            if val > min_rms_seen + 8.0 and val > speech_p75 - 16.0:
+                audio_end_idx = max(e_idx + 4, i - 1)
                 trim_reason = "cut_before_trailing_transient"
                 break
 
-    # If the clip sits in steady loud kitchen sizzle so it never dropped 15dB below speech,
-    # cut tightly at the local minimum energy point after raw_end + 0.06s.
-    if not decayed and cap_idx > e_idx + 3:
-        tail_slice = rms_db[e_idx + 3 : cap_idx + 1]
+    if not decayed and cap_idx > e_idx + 4:
+        tail_slice = rms_db[e_idx + 4 : cap_idx + 1]
         if len(tail_slice) > 0:
             trough_rel = int(np.argmin(tail_slice))
-            audio_end_idx = e_idx + 3 + trough_rel
+            audio_end_idx = e_idx + 4 + trough_rel
             trim_reason = "cut_at_local_trough"
 
-    audio_end = min(hard_audio_cap, max(raw_end + 0.07, idx_to_t(audio_end_idx)))
+    audio_end = min(hard_audio_cap, max(raw_end + 0.12, idx_to_t(audio_end_idx)))
 
     # --- 3. Video stare edge refinement (avoid jarring camera cuts at the end!) ---
     raw_video_cap = min(
@@ -265,13 +265,25 @@ def measure_exported_mp3_edges(mp3_path: Path) -> dict[str, Any]:
     tail_max_db = float(np.max(tail_last_160))
     tail_mean_db = float(np.mean(tail_last_160))
 
-    # Detect trailing "rebound" spike: energy drops low then spikes back up near the end
+    # Detect a REAL trailing noise spike:
+    # Energy must decay into ambient floor (< speech_p80 - 18dB) for >= 2 consecutive frames,
+    # AND THEN rebound strongly (> speech_p80 - 12dB and > trough + 10dB) in the final 100ms,
+    # AND NOT already be cleanly faded to silence at the very end (last 40ms > speech_p80 - 20dB).
+    # This avoids false positives on natural final stop-consonants (/t/, /k/) that fade cleanly to -50dB.
     trailing_spike = False
     if len(rms_db) >= 20:
-        mid_end = rms_db[-16:-6]
-        end_end = rms_db[-6:]
-        if float(np.min(mid_end)) < speech_p80 - 16.0 and float(np.max(end_end)) > float(np.min(mid_end)) + 9.0:
-            trailing_spike = True
+        final_40_db = float(np.mean(rms_db[-2:]))
+        if final_40_db > speech_p80 - 20.0:
+            pre_tail = rms_db[-14:-5]  # -280ms..-100ms
+            end_tail = rms_db[-5:]     # last 100ms
+            trough = float(np.min(pre_tail))
+            peak_end = float(np.max(end_tail))
+            if (
+                trough < speech_p80 - 18.0
+                and peak_end > speech_p80 - 12.0
+                and peak_end > trough + 10.0
+            ):
+                trailing_spike = True
 
     # Detect excessive dead silence at the end (> 320ms below speech_p80 - 22dB)
     quiet_frames_at_end = 0

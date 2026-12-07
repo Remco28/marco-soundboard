@@ -42,6 +42,17 @@ Cast:
 - *"Fix 1 in `audit.py` (`trimmed_trailing_words`) only trims genuinely extra trailing words."* — **Wrong.** When `base.en` misheard the final 1–2 words of an intended phrase (`in hand`), `last_hit` stopped early and Fix 1 chopped off the end of the phrase itself. Fixed by gating Fix 1 on `recall >= 0.90` plus a hard `raw_end + 0.06` floor.
 - *"Checking `mother nature is the true artist` matched Marco's signature Mother Nature line."* — **Wrong.** He says *"Mother Nature is **a** true artist"* and *"Mother Nature is, without question, the true artist"*, so our pattern missed all 3 full lines and only caught 2-word *"Mother Nature"* fragments.
 - *"`bestQualityScore` showed each group's highest score."* — **Wrong.** `export.py` read `variations[0]["qualityScore"]`, which was stale whenever an older starred take sat at `#1`.
+- *"Our `trailing_noise_spike` detector only fired on real kitchen clanks."* — **Wrong (caught by Disposition Auditor `gemini-4-neon-medium`).** Comparing `min(rms[-16:-6])` against `max(rms[-6:])` false-positived on natural English stop-consonants (`/t/`, `/k/` in *"that"*, *"artist"*, *"architect"*) even when the final 100ms faded cleanly to `-50 dB`…`-71 dB`! Fixed in `trim.py` by requiring an actual loud ending (`final_40_db > speech_p80 - 20dB` and peak `> speech_p80 - 12dB`), plus `>= 50ms` leading pad and `>= 120ms` trailing decay floor + label-overlap ranking in `audit.py`.
+
+### Disposition Auditor Check & Resolution (`r1-disposition-auditor-gemini-4-neon-medium.md`)
+- Auditor (`gemini-4-neon-medium`, fenced `agy` run) blocked stop on `5e27f4d` after catching:
+  1. `trailing_noise_spike` jump (`4 -> 18` active takes, `WARN` `6 -> 19`), traced empirically via RMS tail inspection to stop-consonant false positives + tight trailing floor on `its-your-choice`.
+  2. Off-label Take #1 promotion on `little-bit-of-understanding` (`"So we understand what's happening,"` ahead of `"a little bit of understanding"`).
+  3. Three lightly tracked MEDIUM items (`gem-to-turn-something-so-humble`, `perfection` Take #2 caption typo, `its-your-choice` regression).
+- **Resolution verified after fix pass:**
+  - Audit summary improved from **37 PASS / 20 WARN / 1 REVIEW** (`5e27f4d`) → **53 PASS / 3 WARN / 0 REVIEW** (`avg_overall: 96.6`, `avg_loopability: 99.4`, **0 trailing spikes**, **40/56 notificationReady**).
+  - `little-bit-of-understanding` now leads with `"a little bit of understanding"` (98.8 / 100 loop); `mother-nature` leads with `"Mother Nature is a true artist."` (99.4 / 100 loop); `its-your-choice` recovered to 96.4 / 100 loop (`notificationReady: true`).
+  - Only 3 non-PASS clips remain — all 100.0 loopability, zero edge issues, minor `base.en` British-accent ASR quirks — meeting the stop condition (all verified HIGH/MEDIUM audio & edge issues resolved; remaining items are human taste decisions in `review-loop/report.html`).
 
 ## Mistakes the next author will make
 - Adding a new Whisper round-trip trim heuristic without guarding against `recall < 0.90` or clamping to `raw_end` will silently truncate the end of phrases with soft British endings (`"in hand"`, `"acidity"`).
