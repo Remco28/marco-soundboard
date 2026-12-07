@@ -1,0 +1,355 @@
+{
+  "phrases": [
+    {
+      "id": "think-about-it",
+      "label": "Think about it",
+      "category": "Philosophy",
+      "patterns": [
+        "think about it",
+        "just think about it",
+        "you think about it"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.85,
+      "priority": "core"
+    },
+    {
+      "id": "its-as-simple-as-that",
+      "label": "It's as simple as that",
+      "category": "Simplicity",
+      "patterns": [
+        "it's as simple as that",
+        "its as simple as that",
+        "it is as simple as that",
+        "as simple as that"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.85,
+      "priority": "core"
+    },
+    {
+      "id": "its-your-choice",
+      "label": "It's your choice",
+      "category": "Choice",
+      "patterns": [
+        "it's your choice",
+        "its your choice",
+        "it is your choice",
+        "your choice"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.9,
+      "priority": "core"
+    },
+    {
+      "id": "the-choice-is-yours",
+      "label": "The choice is yours",
+      "category": "Choice",
+      "patterns": [
+        "the choice is yours",
+        "choice is yours"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.9,
+      "priority": "core"
+    },
+    {
+      "id": "there-we-are",
+      "label": "There we are",
+      "category": "Finish",
+      "patterns": [
+        "there we are",
+        "and there we are"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.75,
+      "priority": "core"
+    },
+    {
+      "id": "its-simple",
+      "label": "It's simple",
+      "category": "Simplicity",
+      "patterns": [
+        "it's very simple",
+        "its very simple",
+        "very simple",
+        "it's simple",
+        "its simple",
+        "it is simple",
+        "it's so simple",
+        "so simple"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.8,
+      "priority": "core"
+    },
+    {
+      "id": "and-there-we-have-it",
+      "label": "And there we have it",
+      "category": "Finish",
+      "patterns": [
+        "and there we have it",
+        "there we have it"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.8,
+      "priority": "core"
+    },
+    {
+      "id": "removing-water-acidity",
+      "label": "By removing the water, we remove the acidity",
+      "category": "Technique",
+      "patterns": [
+        "by removing the water content through the cooking you remove the acidity",
+        "by removing the water we remove the acidity",
+        "by removing the water you remove the acidity",
+        "removing the water we remove the acidity",
+        "removing the water you remove the acidity",
+        "remove the water we remove the acidity",
+        "remove the acidity"
+      ],
+      "pad_before": 0.2,
+      "pad_after": 0.9,
+      "priority": "core"
+    },
+    {
+      "id": "perfection-little-things",
+      "label": "Perfection is a lot of little things done well",
+      "category": "Philosophy",
+      "patterns": [
+        "perfection is a lot of little things done well",
+        "perfection is lots of little things done well",
+        "perfection is lots of little things and well",
+        "perfection is lots of little things are well",
+        "perfection is lots of little things as well",
+        "perfection is a lot of little things",
+        "perfection is lots of little things",
+        "lot of little things done well",
+        "lots of little things done well",
+        "little things done well"
+      ],
+      "pad_before": 0.2,
+      "pad_after": 0.95,
+      "priority": "core"
+    },
+    {
+      "id": "method-creates-flavor",
+      "label": "Method creates flavour",
+      "category": "Technique",
+      "patterns": [
+        "method creates flavor",
+        "method creates flavour",
+        "method that creates flavor",
+        "method that creates flavour",
+        "creates flavor",
+        "creates flavour"
+      ],
+      "pad_before": 0.2,
+      "pad_after": 0.9,
+      "priority": "core"
+    },
+    {
+      "id": "its-about-the-eating",
+      "label": "It's about the eating",
+      "category": "Philosophy",
+      "patterns": [
+        "it's all about the eating at the end of the day",
+        "its all about the eating at the end of the day",
+        "it's all about the eating",
+        "its all about the eating",
+        "it's about the eating",
+        "its about the eating",
+        "it is about the eating",
+        "all about the eating",
+        "about the eating"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.85,
+      "priority": "core"
+    },
+    {
+      "id": "think-about-the-job-at-hand",
+      "label": "Think about the job in hand",
+      "category": "Philosophy",
+      "patterns": [
+        "think about the job at hand",
+        "think about the job in hand",
+        "the job at hand",
+        "the job in hand",
+        "job at hand",
+        "job in hand"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.9,
+      "priority": "core"
+    },
+    {
+      "id": "dont-be-mean",
+      "label": "Meanness & Generosity",
+      "category": "Philosophy",
+      "patterns": [
+        "there's nothing worse than meanness in my eyes in the world of gastronomy",
+        "theres nothing worse than meanness in my eyes",
+        "nothing worse than meanness",
+        "generosity should be your presentation",
+        "one thing i hate is meanness",
+        "don't be shy don't be mean",
+        "dont be shy dont be mean",
+        "never be shy always be generous",
+        "by being generous",
+        "don't be mean",
+        "dont be mean",
+        "never be mean",
+        "not being mean",
+        "no meanness",
+        "meanness",
+        "being mean",
+        "too mean",
+        "so mean",
+        "be generous not mean",
+        "always be generous",
+        "be generous"
+      ],
+      "pad_before": 0.2,
+      "pad_after": 0.9,
+      "priority": "core"
+    },
+    {
+      "id": "little-bit-of-understanding",
+      "label": "Just a little bit of understanding",
+      "category": "Philosophy",
+      "patterns": [
+        "just a little bit of thought and understanding",
+        "just a little bit of understanding",
+        "all it takes is a little bit of understanding",
+        "a little bit of understanding",
+        "little bit of understanding",
+        "because of method and understanding",
+        "method and understanding",
+        "thought and understanding",
+        "so we understand what's happening",
+        "so we understand whats happening",
+        "understanding"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.65,
+      "priority": "core"
+    },
+    {
+      "id": "knorr-stock-pot",
+      "label": "Knorr Stock Pot",
+      "category": "Knorr",
+      "patterns": [
+        "knorr stock pot",
+        "knorr stock cube",
+        "knorr chicken stock pot",
+        "knorr beef stock pot",
+        "knorr vegetable stock pot",
+        "knorr rich beef stock pot",
+        "nor stock pot",
+        "nor stock cube"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.75,
+      "priority": "bonus"
+    },
+    {
+      "id": "lets-be-honest",
+      "label": "Let's be honest",
+      "category": "Philosophy",
+      "patterns": [
+        "let's be honest",
+        "lets be honest",
+        "let us be honest"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.8,
+      "priority": "bonus"
+    },
+    {
+      "id": "intense",
+      "label": "Intense",
+      "category": "Intensity",
+      "patterns": [
+        "so intense",
+        "very intense",
+        "intense flavor",
+        "intense flavour",
+        "intensify"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.8,
+      "priority": "bonus"
+    },
+    {
+      "id": "mother-nature",
+      "label": "Mother Nature is the true artist",
+      "category": "Philosophy",
+      "patterns": [
+        "mother nature is the true artist",
+        "mother nature",
+        "true artist"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.85,
+      "priority": "bonus"
+    },
+    {
+      "id": "delicious",
+      "label": "Delicious / Magnificent",
+      "category": "Reactions",
+      "patterns": [
+        "magnificent",
+        "absolutely delicious",
+        "so delicious",
+        "extraordinary"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.75,
+      "priority": "bonus"
+    },
+    {
+      "id": "olive-oil",
+      "label": "Olive oil",
+      "category": "Ingredients",
+      "patterns": [
+        "extra virgin olive oil",
+        "a little olive oil",
+        "good olive oil",
+        "olive oil"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.7,
+      "priority": "bonus"
+    },
+    {
+      "id": "dont-be-frightened",
+      "label": "Don't be frightened",
+      "category": "Philosophy",
+      "patterns": [
+        "don't be frightened",
+        "dont be frightened",
+        "never be frightened",
+        "don't be afraid",
+        "dont be afraid"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.8,
+      "priority": "bonus"
+    },
+    {
+      "id": "make-it-your-own",
+      "label": "Make it your own",
+      "category": "Choice",
+      "patterns": [
+        "make it your own",
+        "do it your way",
+        "up to you",
+        "it's up to you"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.8,
+      "priority": "bonus"
+    }
+  ]
+}

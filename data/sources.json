@@ -1,0 +1,37 @@
+{
+  "defaults": {
+    "sleep_interval_sec": 3,
+    "max_sleep_interval_sec": 6,
+    "video_max_height": 720
+  },
+  "videos": [
+    {
+      "id": "SucmIpub4tQ",
+      "url": "https://www.youtube.com/watch?v=SucmIpub4tQ",
+      "batch": 1,
+      "enabled": true,
+      "notes": "Starter batch video 1"
+    },
+    {
+      "id": "2W06fwhSYPw",
+      "url": "https://www.youtube.com/watch?v=2W06fwhSYPw",
+      "batch": 1,
+      "enabled": true,
+      "notes": "Starter batch video 2"
+    },
+    {
+      "id": "hAjd2f19A4s",
+      "url": "https://www.youtube.com/watch?v=hAjd2f19A4s",
+      "batch": 1,
+      "enabled": true,
+      "notes": "Starter batch video 3"
+    },
+    {
+      "id": "jIN-87ZbyLw",
+      "url": "https://www.youtube.com/watch?v=jIN-87ZbyLw",
+      "batch": 2,
+      "enabled": true,
+      "notes": "Batch 2 video 1"
+    }
+  ]
+}

@@ -1,0 +1,1962 @@
+{
+  "rounds": 2,
+  "total_clips_audited": 60,
+  "total_auto_fixes": 42,
+  "summary": {
+    "pass": 54,
+    "warn": 6,
+    "review": 0,
+    "avg_overall": 94.7,
+    "avg_loopability": 94.8
+  },
+  "clips": [
+    {
+      "id": "think-about-the-job-at-hand__SucmIpub4tQ_0181_d0f182",
+      "phrase_label": "Think about the job in hand",
+      "expected_text": "think about the job in hand.",
+      "heard_text": "to think about the job.",
+      "overall": 66.5,
+      "clarity": 76.5,
+      "loopability": 45.0,
+      "memeability": 65.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.84,
+        "speech_p80_db": -13.2,
+        "lead_rms_db": -35.8,
+        "tail_mean_db": -21.2,
+        "tail_max_db": -12.6,
+        "trailing_silence_sec": 0.02,
+        "trailing_spike": true,
+        "leading_bleed": false,
+        "loopability_score": 45.0,
+        "edge_issues": [
+          "trailing_noise_spike",
+          "abrupt_hot_ending"
+        ]
+      },
+      "match": {
+        "recall": 0.667,
+        "precision": 1.0,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "think-about-the-job-at-hand__jIN-87ZbyLw_0169_142918",
+      "phrase_label": "Think about the job in hand",
+      "expected_text": "think about the job in hand.",
+      "heard_text": "to think about the job.",
+      "overall": 66.9,
+      "clarity": 77.5,
+      "loopability": 45.0,
+      "memeability": 65.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.84,
+        "speech_p80_db": -13.2,
+        "lead_rms_db": -39.0,
+        "tail_mean_db": -21.1,
+        "tail_max_db": -12.9,
+        "trailing_silence_sec": 0.02,
+        "trailing_spike": true,
+        "leading_bleed": false,
+        "loopability_score": 45.0,
+        "edge_issues": [
+          "trailing_noise_spike",
+          "abrupt_hot_ending"
+        ]
+      },
+      "match": {
+        "recall": 0.667,
+        "precision": 1.0,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "gem-and-the-truth-is-very-few-people-pan__SucmIpub4tQ_0340_66da0a",
+      "phrase_label": "And the truth is, very few people panic correctly",
+      "expected_text": "And the truth is, very few people panic correctly.",
+      "heard_text": "And the truth is, thank you people.",
+      "overall": 70.7,
+      "clarity": 71.4,
+      "loopability": 65.0,
+      "memeability": 65.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.16,
+        "speech_p80_db": -11.8,
+        "lead_rms_db": -74.7,
+        "tail_mean_db": -45.2,
+        "tail_max_db": -19.0,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": true,
+        "leading_bleed": false,
+        "loopability_score": 65.0,
+        "edge_issues": [
+          "trailing_noise_spike"
+        ]
+      },
+      "match": {
+        "recall": 0.556,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305",
+      "phrase_label": "The truth is, I look at peeling as an art form",
+      "expected_text": "The truth is, I look at peeling as an art form.",
+      "heard_text": "The truth is, I look at peeling, isn't it?",
+      "overall": 72.2,
+      "clarity": 77.0,
+      "loopability": 80.0,
+      "memeability": 45.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.3,
+        "speech_p80_db": -13.5,
+        "lead_rms_db": -79.3,
+        "tail_mean_db": -20.1,
+        "tail_max_db": -14.7,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 80.0,
+        "edge_issues": [
+          "abrupt_hot_ending"
+        ]
+      },
+      "match": {
+        "recall": 0.636,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 2
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "mother-nature__SucmIpub4tQ_0370_3a505e",
+      "phrase_label": "Mother Nature is the true artist",
+      "expected_text": "Mother Nature",
+      "heard_text": "Mother Nature.",
+      "overall": 86.1,
+      "clarity": 81.8,
+      "loopability": 100.0,
+      "memeability": 70.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.6,
+        "speech_p80_db": -13.5,
+        "lead_rms_db": -34.2,
+        "tail_mean_db": -27.5,
+        "tail_max_db": -17.0,
+        "trailing_silence_sec": 0.02,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "olive-oil__2W06fwhSYPw_0511_25a81d",
+      "phrase_label": "Olive oil",
+      "expected_text": "olive oil,",
+      "heard_text": "A little olive oil.",
+      "overall": 87.0,
+      "clarity": 84.4,
+      "loopability": 100.0,
+      "memeability": 70.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 11.13,
+        "speech_p80_db": -27.6,
+        "lead_rms_db": -75.5,
+        "tail_mean_db": -76.5,
+        "tail_max_db": -39.9,
+        "trailing_silence_sec": 0.1,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 0.5,
+        "extra_leading": 2,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__2W06fwhSYPw_0064_209f4e",
+      "phrase_label": "There we are",
+      "expected_text": "There we are.",
+      "heard_text": "There we are.",
+      "overall": 88.3,
+      "clarity": 96.5,
+      "loopability": 65.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.74,
+        "speech_p80_db": -19.1,
+        "lead_rms_db": -44.0,
+        "tail_mean_db": -45.7,
+        "tail_max_db": -38.1,
+        "trailing_silence_sec": 0.08,
+        "trailing_spike": true,
+        "leading_bleed": false,
+        "loopability_score": 65.0,
+        "edge_issues": [
+          "trailing_noise_spike"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "its-as-simple-as-that__SucmIpub4tQ_0237_8b0db0",
+      "phrase_label": "It's as simple as that",
+      "expected_text": "It's as simple as that.",
+      "heard_text": "It's as simple as that.",
+      "overall": 88.7,
+      "clarity": 97.6,
+      "loopability": 65.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.13,
+        "speech_p80_db": -19.1,
+        "lead_rms_db": -70.6,
+        "tail_mean_db": -56.1,
+        "tail_max_db": -48.6,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": true,
+        "leading_bleed": false,
+        "loopability_score": 65.0,
+        "edge_issues": [
+          "trailing_noise_spike"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227",
+      "phrase_label": "Still a little bit of acidity",
+      "expected_text": "Still a little bit of acidity.",
+      "heard_text": "Still a little bit of a...",
+      "overall": 88.8,
+      "clarity": 85.1,
+      "loopability": 80.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.2,
+        "speech_p80_db": -14.6,
+        "lead_rms_db": -52.8,
+        "tail_mean_db": -23.5,
+        "tail_max_db": -15.4,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 80.0,
+        "edge_issues": [
+          "abrupt_hot_ending"
+        ]
+      },
+      "match": {
+        "recall": 0.833,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "mother-nature__SucmIpub4tQ_0183_dd1955",
+      "phrase_label": "Mother Nature is the true artist",
+      "expected_text": "Mother Nature",
+      "heard_text": "Mother nature.",
+      "overall": 90.4,
+      "clarity": 93.9,
+      "loopability": 100.0,
+      "memeability": 70.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.5,
+        "speech_p80_db": -13.0,
+        "lead_rms_db": -37.8,
+        "tail_mean_db": -25.6,
+        "tail_max_db": -14.8,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "think-about-it__SucmIpub4tQ_0151_85420f",
+      "phrase_label": "Think about it",
+      "expected_text": "think about it.",
+      "heard_text": "Think about it.",
+      "overall": 90.9,
+      "clarity": 99.0,
+      "loopability": 80.0,
+      "memeability": 100.0,
+      "visual": 72.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.79,
+        "speech_p80_db": -40.7,
+        "lead_rms_db": -78.5,
+        "tail_mean_db": -43.5,
+        "tail_max_db": -34.2,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 80.0,
+        "edge_issues": [
+          "abrupt_hot_ending"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "little-bit-of-understanding__SucmIpub4tQ_0261_366a34",
+      "phrase_label": "Just a little bit of understanding",
+      "expected_text": "understanding.",
+      "heard_text": "understanding.",
+      "overall": 92.3,
+      "clarity": 88.7,
+      "loopability": 100.0,
+      "memeability": 85.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.77,
+        "speech_p80_db": -12.3,
+        "lead_rms_db": -32.6,
+        "tail_mean_db": -54.7,
+        "tail_max_db": -46.4,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-about-the-eating__hAjd2f19A4s_0127_972b19",
+      "phrase_label": "It's about the eating",
+      "expected_text": "It's all about the eating at the end of the day.",
+      "heard_text": "It's all about the eating up in the day.",
+      "overall": 92.5,
+      "clarity": 78.7,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.9,
+        "speech_p80_db": -22.1,
+        "lead_rms_db": -72.9,
+        "tail_mean_db": -43.2,
+        "tail_max_db": -39.2,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.727,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "perfection-little-things__jIN-87ZbyLw_0142_741845",
+      "phrase_label": "Perfection is a lot of little things done well",
+      "expected_text": "Perfection is lots of little things are well.",
+      "heard_text": "Protection is lots of little things and well.",
+      "overall": 92.7,
+      "clarity": 79.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.11,
+        "speech_p80_db": -15.1,
+        "lead_rms_db": -74.0,
+        "tail_mean_db": -87.0,
+        "tail_max_db": -45.2,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.75,
+        "precision": 1.0,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5",
+      "phrase_label": "Now also some beautiful Iranian walnuts",
+      "expected_text": "Now also some beautiful Iranian walnuts.",
+      "heard_text": "Now also some beautiful aerating walnuts.",
+      "overall": 93.8,
+      "clarity": 82.4,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.97,
+        "speech_p80_db": -12.0,
+        "lead_rms_db": -76.2,
+        "tail_mean_db": -63.5,
+        "tail_max_db": -48.0,
+        "trailing_silence_sec": 0.28,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.833,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5",
+      "phrase_label": "We're all taught patience is a virtue",
+      "expected_text": "We're all taught patience is a virtue.",
+      "heard_text": "We're all taught patience as a virtue.",
+      "overall": 94.7,
+      "clarity": 84.8,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.57,
+        "speech_p80_db": -14.6,
+        "lead_rms_db": -79.9,
+        "tail_mean_db": -53.6,
+        "tail_max_db": -48.2,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.857,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-your-choice__2W06fwhSYPw_0633_181b6d",
+      "phrase_label": "It's your choice",
+      "expected_text": "your choice.",
+      "heard_text": "and your choice.",
+      "overall": 95.1,
+      "clarity": 87.6,
+      "loopability": 98.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.44,
+        "speech_p80_db": -17.5,
+        "lead_rms_db": -31.9,
+        "tail_mean_db": -62.0,
+        "tail_max_db": -56.2,
+        "trailing_silence_sec": 0.4,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 98.0,
+        "edge_issues": [
+          "long_trailing_tail_0.4s"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 0.667,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04",
+      "phrase_label": "There's something rather beautiful about reconstructing",
+      "expected_text": "There's something rather beautiful about reconstructing.",
+      "heard_text": "There's something rather beautiful about reconstructing.",
+      "overall": 95.2,
+      "clarity": 97.5,
+      "loopability": 86.8,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.65,
+        "speech_p80_db": -13.7,
+        "lead_rms_db": -81.0,
+        "tail_mean_db": -73.4,
+        "tail_max_db": -50.1,
+        "trailing_silence_sec": 0.68,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 86.8,
+        "edge_issues": [
+          "long_trailing_tail_0.68s"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "perfection-little-things__SucmIpub4tQ_0154_6703d5",
+      "phrase_label": "Perfection is a lot of little things done well",
+      "expected_text": "Perfection is lots of little things and well",
+      "heard_text": "Protection is lots of little things and well.",
+      "overall": 95.4,
+      "clarity": 86.8,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.36,
+        "speech_p80_db": -14.2,
+        "lead_rms_db": -79.8,
+        "tail_mean_db": -51.9,
+        "tail_max_db": -28.4,
+        "trailing_silence_sec": 0.08,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.875,
+        "precision": 1.0,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__2W06fwhSYPw_0688_b921fc",
+      "phrase_label": "There we are",
+      "expected_text": "There we are.",
+      "heard_text": "Oh, there we are.",
+      "overall": 95.5,
+      "clarity": 87.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.3,
+        "speech_p80_db": -16.4,
+        "lead_rms_db": -35.8,
+        "tail_mean_db": -56.4,
+        "tail_max_db": -48.6,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 0.75,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "little-bit-of-understanding__jIN-87ZbyLw_0567_4d2aae",
+      "phrase_label": "Just a little bit of understanding",
+      "expected_text": "just a little bit of thought and understanding.",
+      "heard_text": "which is a little bit of thought and understanding.",
+      "overall": 95.9,
+      "clarity": 88.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.66,
+        "speech_p80_db": -16.7,
+        "lead_rms_db": -80.3,
+        "tail_mean_db": -61.6,
+        "tail_max_db": -48.7,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.875,
+        "precision": 0.889,
+        "extra_leading": 2,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "dont-be-mean__jIN-87ZbyLw_0056_f4e7ba",
+      "phrase_label": "Meanness & Generosity",
+      "expected_text": "By being generous.",
+      "heard_text": "by being generous.",
+      "overall": 96.1,
+      "clarity": 93.2,
+      "loopability": 94.8,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.58,
+        "speech_p80_db": -17.0,
+        "lead_rms_db": -78.2,
+        "tail_mean_db": -58.5,
+        "tail_max_db": -50.6,
+        "trailing_silence_sec": 0.48,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 94.8,
+        "edge_issues": [
+          "long_trailing_tail_0.48s"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "removing-water-acidity__hAjd2f19A4s_0058_9edf66",
+      "phrase_label": "By removing the water, we remove the acidity",
+      "expected_text": "by removing the water content through the cooking you remove the acidity.",
+      "heard_text": "By removing the water content through the cooking, you remove the acidity.",
+      "overall": 96.2,
+      "clarity": 98.3,
+      "loopability": 89.2,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.32,
+        "speech_p80_db": -13.9,
+        "lead_rms_db": -34.6,
+        "tail_mean_db": -96.0,
+        "tail_max_db": -65.6,
+        "trailing_silence_sec": 0.62,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 89.2,
+        "edge_issues": [
+          "long_trailing_tail_0.62s"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "dont-be-mean__SucmIpub4tQ_0414_f95518",
+      "phrase_label": "Meanness & Generosity",
+      "expected_text": "One thing I hate is meanness.",
+      "heard_text": "One thing I hate is meanness.",
+      "overall": 96.9,
+      "clarity": 99.0,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 72.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.24,
+        "speech_p80_db": -13.3,
+        "lead_rms_db": -62.2,
+        "tail_mean_db": -59.0,
+        "tail_max_db": -46.9,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "method-creates-flavor__hAjd2f19A4s_0178_888878",
+      "phrase_label": "Method creates flavour",
+      "expected_text": "method creates flavor.",
+      "heard_text": "Method creates flavour.",
+      "overall": 96.9,
+      "clarity": 91.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.16,
+        "speech_p80_db": -18.5,
+        "lead_rms_db": -77.0,
+        "tail_mean_db": -60.7,
+        "tail_max_db": -53.9,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "mother-nature__jIN-87ZbyLw_0172_abf1e1",
+      "phrase_label": "Mother Nature is the true artist",
+      "expected_text": "Mother Nature",
+      "heard_text": "Mother nature.",
+      "overall": 96.9,
+      "clarity": 91.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.66,
+        "speech_p80_db": -13.4,
+        "lead_rms_db": -38.5,
+        "tail_mean_db": -41.6,
+        "tail_max_db": -26.0,
+        "trailing_silence_sec": 0.12,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "little-bit-of-understanding__hAjd2f19A4s_0383_d0ecd9",
+      "phrase_label": "Just a little bit of understanding",
+      "expected_text": "because of method and understanding.",
+      "heard_text": "because of method and understanding.",
+      "overall": 97.3,
+      "clarity": 92.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.57,
+        "speech_p80_db": -18.3,
+        "lead_rms_db": -63.3,
+        "tail_mean_db": -62.4,
+        "tail_max_db": -48.3,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23",
+      "phrase_label": "To turn something so humble into something so elegant and delicious",
+      "expected_text": "To turn something so humble into something so elegant and delicious.",
+      "heard_text": "To turn something so humble is something so elegant and delicious.",
+      "overall": 97.5,
+      "clarity": 92.9,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.87,
+        "speech_p80_db": -13.4,
+        "lead_rms_db": -80.2,
+        "tail_mean_db": -64.5,
+        "tail_max_db": -45.5,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.909,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "mother-nature__SucmIpub4tQ_0320_3ebf4a",
+      "phrase_label": "Mother Nature is the true artist",
+      "expected_text": "Mother Nature",
+      "heard_text": "Mother Nature.",
+      "overall": 97.6,
+      "clarity": 93.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.68,
+        "speech_p80_db": -13.8,
+        "lead_rms_db": -61.4,
+        "tail_mean_db": -30.2,
+        "tail_max_db": -20.2,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "dont-be-mean__SucmIpub4tQ_0410_e886ec",
+      "phrase_label": "Meanness & Generosity",
+      "expected_text": "always be generous.",
+      "heard_text": "Always be generous.",
+      "overall": 97.8,
+      "clarity": 98.8,
+      "loopability": 94.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.5,
+        "speech_p80_db": -15.5,
+        "lead_rms_db": -42.4,
+        "tail_mean_db": -55.3,
+        "tail_max_db": -47.5,
+        "trailing_silence_sec": 0.5,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 94.0,
+        "edge_issues": [
+          "long_trailing_tail_0.5s"
+        ]
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-and-all-the-flavour-stays-within-it__2W06fwhSYPw_0341_45881e",
+      "phrase_label": "And all the flavour stays within it",
+      "expected_text": "And all the flavour stays within it.",
+      "heard_text": "And all the flavour stays within it.",
+      "overall": 97.9,
+      "clarity": 94.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.51,
+        "speech_p80_db": -14.4,
+        "lead_rms_db": -78.7,
+        "tail_mean_db": -86.2,
+        "tail_max_db": -43.6,
+        "trailing_silence_sec": 0.26,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "and-there-we-have-it__2W06fwhSYPw_0719_0b95d9",
+      "phrase_label": "And there we have it",
+      "expected_text": "there we have it.",
+      "heard_text": "So there we have it.",
+      "overall": 98.0,
+      "clarity": 94.4,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.58,
+        "speech_p80_db": -17.7,
+        "lead_rms_db": -35.4,
+        "tail_mean_db": -66.0,
+        "tail_max_db": -48.3,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 0.8,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-and-that-s-what-an-artist-is-in-the-__SucmIpub4tQ_0291_fcf5af",
+      "phrase_label": "And that's what an artist is, in the kitchen",
+      "expected_text": "And that's what an artist is, in the kitchen.",
+      "heard_text": "And that's what an artist is in the kitchen.",
+      "overall": 98.0,
+      "clarity": 94.3,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.01,
+        "speech_p80_db": -16.8,
+        "lead_rms_db": -79.5,
+        "tail_mean_db": -89.6,
+        "tail_max_db": -50.9,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-as-you-can-see-i-ve-left-it-quite-co__2W06fwhSYPw_0536_8b496b",
+      "phrase_label": "As you can see I've left it quite coarse for the simple",
+      "expected_text": "As you can see I've left it quite coarse for the simple",
+      "heard_text": "As you can see, I've left it quite coarse, for the simple...",
+      "overall": 98.1,
+      "clarity": 94.5,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.58,
+        "speech_p80_db": -12.7,
+        "lead_rms_db": -78.4,
+        "tail_mean_db": -32.4,
+        "tail_max_db": -9.1,
+        "trailing_silence_sec": 0.02,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-simple__jIN-87ZbyLw_0023_197dba",
+      "phrase_label": "It's simple",
+      "expected_text": "Very simple.",
+      "heard_text": "Very simple.",
+      "overall": 98.2,
+      "clarity": 95.0,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.3,
+        "speech_p80_db": -15.7,
+        "lead_rms_db": -75.9,
+        "tail_mean_db": -64.9,
+        "tail_max_db": -52.9,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "mother-nature__SucmIpub4tQ_0297_5b21c5",
+      "phrase_label": "Mother Nature is the true artist",
+      "expected_text": "Mother Nature",
+      "heard_text": "Mother Nature.",
+      "overall": 98.3,
+      "clarity": 95.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.91,
+        "speech_p80_db": -14.4,
+        "lead_rms_db": -80.7,
+        "tail_mean_db": -37.5,
+        "tail_max_db": -31.0,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "little-bit-of-understanding__hAjd2f19A4s_0454_770bd0",
+      "phrase_label": "Just a little bit of understanding",
+      "expected_text": "a little bit of understanding",
+      "heard_text": "It's a little bit of understanding.",
+      "overall": 98.4,
+      "clarity": 95.5,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.28,
+        "speech_p80_db": -15.2,
+        "lead_rms_db": -35.8,
+        "tail_mean_db": -29.1,
+        "tail_max_db": -20.4,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 0.833,
+        "extra_leading": 1,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-the-truth-is-i-look-at-peeling-as-an__jIN-87ZbyLw_0151_f51aac",
+      "phrase_label": "The truth is, I look at peeling as an art form",
+      "expected_text": "The truth is, I look at peeling as an art form.",
+      "heard_text": "The truth is, I look at Peeling as an art form.",
+      "overall": 98.5,
+      "clarity": 95.6,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 4.95,
+        "speech_p80_db": -15.0,
+        "lead_rms_db": -80.9,
+        "tail_mean_db": -68.8,
+        "tail_max_db": -42.0,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__jIN-87ZbyLw_0077_4f8f85",
+      "phrase_label": "There we are",
+      "expected_text": "there we are.",
+      "heard_text": "There we are.",
+      "overall": 98.6,
+      "clarity": 96.0,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.32,
+        "speech_p80_db": -23.7,
+        "lead_rms_db": -62.1,
+        "tail_mean_db": -33.1,
+        "tail_max_db": -27.3,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "little-bit-of-understanding__hAjd2f19A4s_0160_867000",
+      "phrase_label": "Just a little bit of understanding",
+      "expected_text": "So we understand what's happening,",
+      "heard_text": "So we understand what's happening.",
+      "overall": 98.7,
+      "clarity": 96.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.54,
+        "speech_p80_db": -14.8,
+        "lead_rms_db": -75.3,
+        "tail_mean_db": -53.9,
+        "tail_max_db": -43.6,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "and-there-we-have-it__2W06fwhSYPw_0692_a325fa",
+      "phrase_label": "And there we have it",
+      "expected_text": "there we have it,",
+      "heard_text": "There we have it.",
+      "overall": 98.9,
+      "clarity": 96.8,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.02,
+        "speech_p80_db": -13.8,
+        "lead_rms_db": -33.3,
+        "tail_mean_db": -62.2,
+        "tail_max_db": -51.8,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-as-simple-as-that__hAjd2f19A4s_0391_8485a2",
+      "phrase_label": "It's as simple as that",
+      "expected_text": "It's as simple as that.",
+      "heard_text": "It's as simple as that.",
+      "overall": 98.9,
+      "clarity": 96.8,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.48,
+        "speech_p80_db": -22.4,
+        "lead_rms_db": -78.6,
+        "tail_mean_db": -60.9,
+        "tail_max_db": -53.7,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "and-there-we-have-it__jIN-87ZbyLw_0550_5856a2",
+      "phrase_label": "And there we have it",
+      "expected_text": "And there we have it,",
+      "heard_text": "And there we have it.",
+      "overall": 99.1,
+      "clarity": 97.5,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.75,
+        "speech_p80_db": -14.7,
+        "lead_rms_db": -79.9,
+        "tail_mean_db": -53.6,
+        "tail_max_db": -47.2,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "dont-be-mean__hAjd2f19A4s_0698_6f7739",
+      "phrase_label": "Meanness & Generosity",
+      "expected_text": "Don't be shy, don't be mean.",
+      "heard_text": "Don't be shy, don't be mean.",
+      "overall": 99.1,
+      "clarity": 97.3,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.22,
+        "speech_p80_db": -16.8,
+        "lead_rms_db": -77.1,
+        "tail_mean_db": -60.2,
+        "tail_max_db": -51.8,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "dont-be-mean__jIN-87ZbyLw_0060_c32699",
+      "phrase_label": "Meanness & Generosity",
+      "expected_text": "There's nothing worse than meanness in my eyes in the world of gastronomy.",
+      "heard_text": "There's nothing worse than meanness in my eyes in the world of gastronomy",
+      "overall": 99.1,
+      "clarity": 97.5,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 5.22,
+        "speech_p80_db": -13.6,
+        "lead_rms_db": -80.7,
+        "tail_mean_db": -72.9,
+        "tail_max_db": -27.8,
+        "trailing_silence_sec": 0.1,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-simple__jIN-87ZbyLw_0055_36f46b",
+      "phrase_label": "It's simple",
+      "expected_text": "It's very simple.",
+      "heard_text": "It's very simple.",
+      "overall": 99.1,
+      "clarity": 97.4,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.03,
+        "speech_p80_db": -16.9,
+        "lead_rms_db": -79.9,
+        "tail_mean_db": -59.7,
+        "tail_max_db": -54.2,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b",
+      "phrase_label": "Once again, it's a job of patience",
+      "expected_text": "Once again, it's a job of patience.",
+      "heard_text": "Once again, it's a job of patience.",
+      "overall": 99.1,
+      "clarity": 97.3,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.55,
+        "speech_p80_db": -14.6,
+        "lead_rms_db": -78.3,
+        "tail_mean_db": -58.1,
+        "tail_max_db": -49.8,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-about-the-eating__hAjd2f19A4s_0679_6312a9",
+      "phrase_label": "It's about the eating",
+      "expected_text": "It's about the eating.",
+      "heard_text": "It's about the eating.",
+      "overall": 99.2,
+      "clarity": 97.8,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.51,
+        "speech_p80_db": -21.2,
+        "lead_rms_db": -37.7,
+        "tail_mean_db": -49.3,
+        "tail_max_db": -39.2,
+        "trailing_silence_sec": 0.12,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__2W06fwhSYPw_0397_34207d",
+      "phrase_label": "There we are",
+      "expected_text": "there we are,",
+      "heard_text": "There we are.",
+      "overall": 99.2,
+      "clarity": 97.8,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.79,
+        "speech_p80_db": -18.4,
+        "lead_rms_db": -75.1,
+        "tail_mean_db": -31.3,
+        "tail_max_db": -21.8,
+        "trailing_silence_sec": 0.0,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-simple__2W06fwhSYPw_0316_ca2fe9",
+      "phrase_label": "It's simple",
+      "expected_text": "It's simple",
+      "heard_text": "It's simple.",
+      "overall": 99.3,
+      "clarity": 97.9,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.05,
+        "speech_p80_db": -15.2,
+        "lead_rms_db": -80.7,
+        "tail_mean_db": -63.1,
+        "tail_max_db": -55.7,
+        "trailing_silence_sec": 0.24,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-simple__hAjd2f19A4s_0442_968c2c",
+      "phrase_label": "It's simple",
+      "expected_text": "it's very simple.",
+      "heard_text": "It's very simple.",
+      "overall": 99.3,
+      "clarity": 98.0,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.11,
+        "speech_p80_db": -16.8,
+        "lead_rms_db": -32.8,
+        "tail_mean_db": -42.3,
+        "tail_max_db": -32.7,
+        "trailing_silence_sec": 0.1,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__hAjd2f19A4s_0144_bd97a1",
+      "phrase_label": "There we are",
+      "expected_text": "There we are.",
+      "heard_text": "There we are.",
+      "overall": 99.3,
+      "clarity": 98.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.86,
+        "speech_p80_db": -19.3,
+        "lead_rms_db": -53.4,
+        "tail_mean_db": -32.9,
+        "tail_max_db": -23.1,
+        "trailing_silence_sec": 0.02,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "and-there-we-have-it__2W06fwhSYPw_0350_7651f0",
+      "phrase_label": "And there we have it",
+      "expected_text": "and there we have it.",
+      "heard_text": "And there we have it.",
+      "overall": 99.4,
+      "clarity": 98.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 3.67,
+        "speech_p80_db": -20.0,
+        "lead_rms_db": -78.8,
+        "tail_mean_db": -52.4,
+        "tail_max_db": -37.3,
+        "trailing_silence_sec": 0.1,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "perfection-little-things__hAjd2f19A4s_0109_eefda4",
+      "phrase_label": "Perfection is a lot of little things done well",
+      "expected_text": "perfection is lots of little things done well.",
+      "heard_text": "Perfection is lots of little things done well.",
+      "overall": 99.4,
+      "clarity": 98.3,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.8,
+        "speech_p80_db": -20.6,
+        "lead_rms_db": -59.4,
+        "tail_mean_db": -51.2,
+        "tail_max_db": -46.3,
+        "trailing_silence_sec": 0.26,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-simple__hAjd2f19A4s_0023_ef0768",
+      "phrase_label": "It's simple",
+      "expected_text": "It's simple.",
+      "heard_text": "It's simple.",
+      "overall": 99.5,
+      "clarity": 98.5,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.19,
+        "speech_p80_db": -16.5,
+        "lead_rms_db": -83.8,
+        "tail_mean_db": -64.6,
+        "tail_max_db": -55.1,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "think-about-it__hAjd2f19A4s_0404_274de6",
+      "phrase_label": "Think about it",
+      "expected_text": "Think about it.",
+      "heard_text": "Think about it.",
+      "overall": 99.5,
+      "clarity": 98.7,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.9,
+        "speech_p80_db": -24.9,
+        "lead_rms_db": -71.5,
+        "tail_mean_db": -51.3,
+        "tail_max_db": -46.7,
+        "trailing_silence_sec": 0.08,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-as-simple-as-that__hAjd2f19A4s_0267_b6d6c5",
+      "phrase_label": "It's as simple as that",
+      "expected_text": "it's as simple as that.",
+      "heard_text": "It's as simple as that.",
+      "overall": 99.6,
+      "clarity": 98.9,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.3,
+        "speech_p80_db": -23.9,
+        "lead_rms_db": -80.6,
+        "tail_mean_db": -53.5,
+        "tail_max_db": -44.7,
+        "trailing_silence_sec": 0.1,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-as-simple-as-that__hAjd2f19A4s_0028_e3e74f",
+      "phrase_label": "It's as simple as that",
+      "expected_text": "It's as simple as that.",
+      "heard_text": "It's as simple as that.",
+      "overall": 99.7,
+      "clarity": 99.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.35,
+        "speech_p80_db": -17.7,
+        "lead_rms_db": -80.7,
+        "tail_mean_db": -61.6,
+        "tail_max_db": -49.2,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "its-as-simple-as-that__jIN-87ZbyLw_0557_39ccd6",
+      "phrase_label": "It's as simple as that",
+      "expected_text": "It's as simple as that.",
+      "heard_text": "It's as simple as that.",
+      "overall": 99.7,
+      "clarity": 99.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.36,
+        "speech_p80_db": -28.2,
+        "lead_rms_db": -80.3,
+        "tail_mean_db": -54.2,
+        "tail_max_db": -45.2,
+        "trailing_silence_sec": 0.14,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-the-truth-is-i-m-just-the-architect__SucmIpub4tQ_0294_fd731a",
+      "phrase_label": "The truth is, I'm just the architect",
+      "expected_text": "The truth is, I'm just the architect.",
+      "heard_text": "The truth is, I'm just the architect.",
+      "overall": 99.7,
+      "clarity": 99.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.05,
+        "speech_p80_db": -15.1,
+        "lead_rms_db": -82.2,
+        "tail_mean_db": -59.9,
+        "tail_max_db": -50.2,
+        "trailing_silence_sec": 0.18,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    }
+  ]
+}

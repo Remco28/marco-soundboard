@@ -1,0 +1,19 @@
+# Raw downloads & local processing caches (too large for git)
+work/
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+web/.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
