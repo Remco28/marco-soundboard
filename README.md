@@ -10,14 +10,15 @@ Built as a static web app ready for **GitHub Pages**, backed by a resumable Pyth
 
 ## Features
 
-- **Dedicated Video Stage ("Marco Cam"):** Watch Marco's intense stare as he delivers each line, or switch to **Audio-Only Mode** (with optional rapid-fire **Overlap** mode).
-- **Multiple Variations per Saying:** Click a saying repeatedly to cycle through different takes across videos, randomize takes, or pick a specific `#1 / #2 / #3` take directly.
+- **Pure Marco Fine-Dining Design:** Starched 1995 London linen, cast-iron ink, and Michelin Guide crimson, built around Marco's actual values (**The Marco Code**) and interactive kitchen lore (hand back or reclaim his **3 Michelin Stars**, **Throw pan at Gordon**, and **Add Knorr stock pot**).
+- **Dedicated Video Stage ("The Pass"):** Watch Marco's intense stare as he delivers each line, or switch to **Audio** mode (with optional rapid-fire **Overlap** mode).
+- **Multiple Variations per Saying (Top 5 Active + Reserve Vault):** Click a saying repeatedly to cycle through takes, randomize takes, or pick a specific take number directly. Valid extras beyond the 5-take cap stay safely stored in `data/clips.json` as `reserve`.
 - **Phone Notifications & Shareable Clips:** Every take exports as:
-  - `.mp3` — cleaned & loudness-normalized audio (Android notification / universal)
+  - `.mp3` — cleaned & energy-trimmed audio (Android notification / universal)
   - `.m4r` — iPhone ringtone / text-tone format
-  - `.mp4` — lightweight H.264 video with cleaned audio + stare padding
-- **Automated Quality Scoring & Audio Cleanup:** Measures speech clarity and kitchen background noise per clip and applies configurable `ffmpeg` cleanup presets (`gentle`, `standard`, `kitchen_heavy`, `raw`).
-- **Built-in Curate / Prune Studio:** Toggle **Curate / Prune** in the web app to audition all takes side-by-side, star winners, cut weak takes, switch cleanup presets, and download an updated `clips.json`.
+  - `.mp4` — lightweight H.264 video with cleaned audio and a silent stare finish
+- **Automated Quality Audit (`marco audit`):** Round-trip Whisper clarity verification, edge loopability scoring, cross-video duplicate detection, and automatic `Tone ready` tagging.
+- **Built-in Curate / Prune Studio:** Toggle **Curate** in the header to audition takes side-by-side, inspect Clarity/Loop/Meme/Visual scores, star winners, cut weak takes, switch cleanup presets, and download an updated `clips.json`.
 
 ---
 

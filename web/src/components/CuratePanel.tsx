@@ -42,47 +42,45 @@ export function CuratePanel({
   }
 
   return (
-    <section aria-label="Curate and Prune Studio">
-      <div className="curate-banner">
+    <section aria-label="Audition and prune studio">
+      <div className="curate-bar">
         <div>
-          <strong style={{ fontSize: 15, color: '#ecc474' }}>
-            Audition &amp; Prune Studio
-          </strong>
-          <div style={{ fontSize: 13, color: '#cbc4b8', marginTop: 4 }}>
-            Compare every take side-by-side, star the best deliveries, mark weak takes as{' '}
-            <strong>Cut</strong>, or tweak audio cleanup presets. Then download{' '}
-            <code>clips.json</code>, replace <code>data/clips.json</code>, and run{' '}
-            <code>uv run marco export</code>.
-          </div>
-          <div style={{ fontSize: 12, color: '#9e988d', marginTop: 6 }}>
-            ★ Starred: <strong>{starredCount}</strong> · Keep: <strong>{keepCount}</strong> · Cut:{' '}
+          <h2 className="curate-heading">Audition and prune studio</h2>
+          <p className="curate-desc">
+            Compare takes side by side, star the strongest deliveries, mark weak takes as Cut, or
+            switch audio cleanup presets. Export clips.json, place it at data/clips.json, and run
+            uv run marco export.
+          </p>
+          <p className="phrase-meta tabular" style={{ margin: '6px 0 0' }}>
+            Starred: <strong>{starredCount}</strong> · Keep: <strong>{keepCount}</strong> · Cut:{' '}
             <strong>{cutCount}</strong>
-          </div>
+          </p>
         </div>
 
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          <button type="button" className="btn btn-sm" onClick={onResetOverrides}>
-            <RotateCcw size={14} /> Reset Local Edits
+          <button type="button" className="btn" onClick={onResetOverrides}>
+            <RotateCcw size={14} /> Reset local edits
           </button>
-          <button type="button" className="btn btn-gold btn-sm" onClick={onExportClipsJson}>
-            <Download size={14} /> Download Updated clips.json
+          <button type="button" className="btn btn-primary" onClick={onExportClipsJson}>
+            <Download size={14} /> Download clips.json
           </button>
         </div>
       </div>
 
-      <div className="curate-list">
+      <div className="curate-groups">
         {phrases.map((phrase) => (
           <div key={phrase.id} className="curate-group">
-            <div className="curate-group-header">
+            <div className="curate-group-head">
               <div>
                 <h3 className="curate-group-title">“{phrase.label}”</h3>
-                <span style={{ fontSize: 12, color: '#9e988d' }}>
-                  {phrase.category} · {phrase.variationCount} variation
-                  {phrase.variationCount === 1 ? '' : 's'}
+                <span className="phrase-meta tabular">
+                  {phrase.category} · {phrase.variationCount}{' '}
+                  {phrase.variationCount === 1 ? 'active take' : 'active takes'}
+                  {phrase.reserveCount ? ` · ${phrase.reserveCount} in reserve` : ''}
                 </span>
               </div>
-              <span className="badge badge-gold">
-                Top Score {phrase.bestQualityScore.toFixed(0)}
+              <span className="phrase-meta tabular">
+                Top score <strong>{phrase.bestQualityScore.toFixed(0)}</strong>
               </span>
             </div>
 
@@ -94,44 +92,37 @@ export function CuratePanel({
               return (
                 <div
                   key={v.id}
-                  className={`curate-take-row ${effStatus === 'cut' ? 'cut' : ''} ${
+                  className={`curate-row ${effStatus === 'cut' ? 'cut' : ''} ${
                     isCurrent ? 'playing' : ''
                   }`}
                 >
                   <button
                     type="button"
-                    className="btn btn-gold btn-sm"
+                    className="btn btn-primary"
                     onClick={() => onPlayVariation(phrase, v)}
                   >
-                    <Play size={13} fill="currentColor" /> Take #{v.takeNumber}
+                    <Play size={13} fill="currentColor" /> Take {v.takeNumber}
                   </button>
 
                   <div style={{ minWidth: 0 }}>
-                    <div style={{ fontSize: 13.5, fontWeight: 500 }}>
+                    <div style={{ fontWeight: 600 }}>
                       “{v.spokenText}”{' '}
-                      <span style={{ color: '#9e988d', fontSize: 12 }}>
-                        ({(v.audioDuration ?? v.duration).toFixed(1)}s audio / {v.duration.toFixed(1)}s video · Score{' '}
-                        {v.qualityScore.toFixed(0)})
+                      <span className="phrase-meta tabular" style={{ fontWeight: 400 }}>
+                        ({(v.audioDuration ?? v.duration).toFixed(1)}s audio /{' '}
+                        {v.duration.toFixed(1)}s video · Score {v.qualityScore.toFixed(0)})
                       </span>
                     </div>
                     {v.audit && (
-                      <div style={{ fontSize: 11.5, color: '#cbc4b8', marginTop: 2 }}>
-                        Clarity <strong>{v.audit.clarity.toFixed(0)}</strong> · Loop{' '}
-                        <strong>{v.audit.loopability.toFixed(0)}</strong> · Meme{' '}
-                        <strong>{v.audit.memeability.toFixed(0)}</strong> · Visual{' '}
-                        <strong>{v.audit.visual.toFixed(0)}</strong>
-                        {v.audit.issues.length > 0 && (
-                          <span style={{ color: '#e8a85a' }}>
-                            {' '}
-                            · {v.audit.issues.join(', ')}
-                          </span>
-                        )}
+                      <div className="phrase-meta tabular" style={{ marginTop: 2 }}>
+                        Clarity {v.audit.clarity.toFixed(0)} · Loop{' '}
+                        {v.audit.loopability.toFixed(0)} · Meme {v.audit.memeability.toFixed(0)} ·
+                        Visual {v.audit.visual.toFixed(0)}
+                        {v.audit.issues.length > 0 ? ` · ${v.audit.issues.join(', ')}` : ''}
                       </div>
                     )}
                     <div
+                      className="phrase-meta"
                       style={{
-                        fontSize: 12,
-                        color: '#9e988d',
                         marginTop: 2,
                         overflow: 'hidden',
                         textOverflow: 'ellipsis',
@@ -143,10 +134,9 @@ export function CuratePanel({
                     </div>
                   </div>
 
-                  <div className="curate-controls">
+                  <div className="curate-actions">
                     <select
-                      className="select-pill"
-                      style={{ padding: '4px 8px', fontSize: 12 }}
+                      className="select-control"
                       value={effPreset}
                       onChange={(e) =>
                         onUpdateOverride(v.id, {
@@ -164,7 +154,7 @@ export function CuratePanel({
 
                     <button
                       type="button"
-                      className={`status-btn ${effStatus === 'starred' ? 'starred' : ''}`}
+                      className={`state-btn ${effStatus === 'starred' ? 'starred' : ''}`}
                       onClick={() => onUpdateOverride(v.id, { status: 'starred' })}
                       title="Star as best take"
                     >
@@ -174,7 +164,7 @@ export function CuratePanel({
 
                     <button
                       type="button"
-                      className={`status-btn ${effStatus === 'keep' ? 'keep' : ''}`}
+                      className={`state-btn ${effStatus === 'keep' ? 'keep' : ''}`}
                       onClick={() => onUpdateOverride(v.id, { status: 'keep' })}
                       title="Keep variation"
                     >
@@ -183,9 +173,9 @@ export function CuratePanel({
 
                     <button
                       type="button"
-                      className={`status-btn ${effStatus === 'cut' ? 'cut' : ''}`}
+                      className={`state-btn ${effStatus === 'cut' ? 'cut' : ''}`}
                       onClick={() => onUpdateOverride(v.id, { status: 'cut' })}
-                      title="Cut (prune from board)"
+                      title="Cut from board"
                     >
                       <Trash2 size={12} /> Cut
                     </button>

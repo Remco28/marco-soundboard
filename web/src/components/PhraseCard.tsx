@@ -1,4 +1,4 @@
-import { Bell, Download, Play, Star, Volume2 } from 'lucide-react';
+import { Download } from 'lucide-react';
 import type { ClipVariation, PhraseGroup } from '../types';
 
 interface PhraseCardProps {
@@ -20,84 +20,63 @@ export function PhraseCard({
 }: PhraseCardProps) {
   const activeTake =
     phrase.variations.find((v) => v.id === activeVariationId) ?? phrase.variations[0];
-  const isThisCardActive = phrase.variations.some((v) => v.id === activeVariationId);
+  const isThisActive = phrase.variations.some((v) => v.id === activeVariationId);
+  const dur = (activeTake.audioDuration ?? activeTake.duration).toFixed(1);
 
   return (
-    <article className={`phrase-card ${isThisCardActive ? 'active' : ''}`}>
+    <article className={`phrase-tile ${isThisActive && isPlaying ? 'playing' : ''}`}>
       <button
         type="button"
-        className="phrase-card-main"
+        className="phrase-trigger"
         onClick={() => onPlayPhrase(phrase)}
         title={`Play "${phrase.label}"`}
       >
-        <div className="phrase-thumb-wrap">
+        <div className="phrase-frame">
           <img
-            className="phrase-thumb"
+            className="phrase-img"
             src={activeTake.media.poster}
             alt={phrase.label}
             loading="lazy"
           />
-          <div className="phrase-thumb-overlay">
-            <span className="badge">{phrase.category}</span>
-            {phrase.variationCount > 1 && (
-              <span className="badge badge-gold">{phrase.variationCount} takes</span>
-            )}
-          </div>
-          <span className="play-pill-indicator" aria-hidden="true">
-            {isThisCardActive && isPlaying ? <Volume2 size={16} /> : <Play size={16} fill="currentColor" />}
-          </span>
         </div>
 
-        <div className="phrase-content">
-          <h3 className="phrase-label">“{phrase.label}”</h3>
-          <div className="phrase-submeta">
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-              {(activeTake.audioDuration ?? activeTake.duration).toFixed(1)}s
-              {activeTake.notificationReady && (
-                <span
-                  title="Crisp & under 3s — great for phone notifications"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: 2, color: '#ecc474' }}
-                >
-                  <Bell size={11} /> Tone
-                </span>
-              )}
-            </span>
-            <span>Score {phrase.bestQualityScore.toFixed(0)}</span>
+        <div className="phrase-copy">
+          <h3 className="phrase-quote">“{phrase.label}”</h3>
+          <div className="phrase-meta tabular">
+            {phrase.category} · {phrase.variationCount}{' '}
+            {phrase.variationCount === 1 ? 'take' : 'takes'} · {dur}s
+            {activeTake.notificationReady && (
+              <>
+                {' · '}
+                <span className="tone-text">Tone ready</span>
+              </>
+            )}
           </div>
         </div>
       </button>
 
-      <div className="phrase-footer">
-        <div className="take-chips" aria-label="Variations">
-          {phrase.variations.slice(0, 6).map((v) => (
+      <div className="phrase-controls">
+        <div className="take-strip tabular" aria-label="Variations">
+          {phrase.variations.map((v) => (
             <button
               key={v.id}
               type="button"
-              className={`take-chip ${activeVariationId === v.id ? 'active' : ''}`}
+              className={`take-btn ${activeVariationId === v.id ? 'active' : ''}`}
               onClick={() => onPlaySpecificVariation(phrase, v)}
-              title={`Take #${v.takeNumber} · Score ${v.qualityScore.toFixed(0)} (${v.audioNotes})`}
+              title={`Take ${v.takeNumber} (Score ${v.qualityScore.toFixed(0)})`}
             >
-              {v.status === 'starred' && (
-                <Star size={10} fill="currentColor" style={{ marginRight: 2, verticalAlign: -1 }} />
-              )}
-              #{v.takeNumber}
+              {v.takeNumber}
             </button>
           ))}
-          {phrase.variations.length > 6 && (
-            <span style={{ fontSize: 11, color: '#9e988d', paddingLeft: 2 }}>
-              +{phrase.variations.length - 6}
-            </span>
-          )}
         </div>
 
         <button
           type="button"
-          className="btn btn-icon"
+          className="btn btn-ghost"
           onClick={() => onOpenDownload(phrase, activeTake)}
-          title="Download MP3, iPhone M4R, or MP4 Video"
           aria-label={`Download ${phrase.label}`}
         >
-          <Download size={14} />
+          <Download size={14} /> Save
         </button>
       </div>
     </article>

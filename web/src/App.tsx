@@ -9,6 +9,8 @@ import {
 } from 'lucide-react';
 import { CuratePanel } from './components/CuratePanel';
 import { DownloadModal } from './components/DownloadModal';
+import { MarcoCodeSection } from './components/MarcoCodeSection';
+import { MichelinStarIcon } from './components/MarcoIcons';
 import { PhraseCard } from './components/PhraseCard';
 import { VideoStage } from './components/VideoStage';
 import type {
@@ -22,9 +24,34 @@ import type {
 
 const CURATION_STORAGE_KEY = 'marco_soundboard_curation_v1';
 
+const PAN_QUIPS = [
+  'I did not make Gordon Ramsay cry. He made himself cry. That was his choice.',
+  'If you cannot fry an onion, how can you begin to cook?',
+  'There is nothing worse than meanness in the world of gastronomy.',
+  'No technical ability required. Just a little bit of understanding.',
+  'Touch every dish with your eyes. Think about the job in hand.',
+];
+
+const STOCK_POT_QUIPS = [
+  'One Knorr stock pot in the pan. Or two. It is your choice.',
+  'Method creates flavour. A rich stock pot does not hurt either.',
+  'Concentrate the flavour. Remove the water, remove the acidity.',
+  'Never be shy, always be generous with your seasoning.',
+];
+
 export default function App() {
   const [manifest, setManifest] = useState<SoundboardManifest | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState<boolean>(false);
+
+  // Pure Marco interactive lore state
+  const [starsReturned, setStarsReturned] = useState<boolean>(false);
+  const [panTossCount, setPanTossCount] = useState<number>(0);
+  const [panTossToken, setPanTossToken] = useState<number>(0);
+  const [stockPotCount, setStockPotCount] = useState<number>(0);
+  const [serviceRemark, setServiceRemark] = useState<string>(
+    'Three Michelin stars earned at thirty-three. Click the stars above to hand them back.'
+  );
 
   // Playback settings
   const [playbackMode, setPlaybackMode] = useState<PlaybackMode>('video');
@@ -56,10 +83,14 @@ export default function App() {
     }
   });
 
-  // Track next variation index per phrase for 'cycle' mode
   const cycleIndexRef = useRef<Record<string, number>>({});
-  // Track playing Audio elements for audio-only mode
   const activeAudiosRef = useRef<Set<HTMLAudioElement>>(new Set());
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     fetch('./data/soundboard.json')
@@ -67,14 +98,12 @@ export default function App() {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json() as Promise<SoundboardManifest>;
       })
-      .then((data) => {
-        setManifest(data);
-      })
+      .then((data) => setManifest(data))
       .catch((err: unknown) => {
         setError(
           err instanceof Error
             ? err.message
-            : 'Failed to load soundboard data. Run `uv run marco export` first.'
+            : 'Failed to load soundboard data. Run uv run marco export first.'
         );
       });
   }, []);
@@ -119,7 +148,6 @@ export default function App() {
         audio.addEventListener('pause', cleanup);
         audio.play().catch(cleanup);
       } else {
-        // VideoStage handles video+audio playback automatically via playToken
         stopAllAudio();
       }
     },
@@ -150,6 +178,66 @@ export default function App() {
     },
     [pickVariationForPhrase, triggerPlay]
   );
+
+  const playFromIds = useCallback(
+    (preferredIds: string[]) => {
+      if (!manifest || manifest.phrases.length === 0) return;
+      const pool = manifest.phrases.filter((p) => preferredIds.includes(p.id));
+      const list = pool.length > 0 ? pool : manifest.phrases;
+      const chosen = list[Math.floor(Math.random() * list.length)];
+      handlePlayPhrase(chosen);
+    },
+    [manifest, handlePlayPhrase]
+  );
+
+  const handleToggleStars = useCallback(() => {
+    setStarsReturned((prev) => {
+      const next = !prev;
+      if (next) {
+        setServiceRemark(
+          'December 1999: all three Michelin stars handed back. Cooking for yourself now.'
+        );
+        playFromIds(['think-about-it', 'its-your-choice', 'its-as-simple-as-that']);
+      } else {
+        setServiceRemark(
+          'Three Michelin stars reclaimed at The Oak Room. Back on the solid top.'
+        );
+        playFromIds(['perfection-little-things', 'and-there-we-have-it']);
+      }
+      return next;
+    });
+  }, [playFromIds]);
+
+  const handleThrowPan = useCallback(() => {
+    setPanTossCount((c) => {
+      const next = c + 1;
+      setServiceRemark(PAN_QUIPS[(next - 1) % PAN_QUIPS.length]);
+      return next;
+    });
+    setPanTossToken((t) => t + 1);
+    playFromIds([
+      'think-about-it',
+      'its-your-choice',
+      'dont-be-mean',
+      'think-about-the-job-at-hand',
+      'its-as-simple-as-that',
+    ]);
+  }, [playFromIds]);
+
+  const handleAddStockPot = useCallback(() => {
+    setStockPotCount((c) => {
+      const next = c + 1;
+      setServiceRemark(STOCK_POT_QUIPS[(next - 1) % STOCK_POT_QUIPS.length]);
+      return next;
+    });
+    playFromIds([
+      'method-creates-flavor',
+      'removing-water-acidity',
+      'its-simple',
+      'its-your-choice',
+      'olive-oil',
+    ]);
+  }, [playFromIds]);
 
   const handleReplay = useCallback(() => {
     if (activePhrase && activeVariation) {
@@ -190,7 +278,6 @@ export default function App() {
     triggerPlay(phrase, variation);
   }, [filteredPhrases, manifest, triggerPlay]);
 
-  // Keyboard shortcut: 'r' for Random Marco when not typing in an input
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName;
@@ -249,7 +336,7 @@ export default function App() {
     const payload = {
       schema_version: 1,
       instructions:
-        "Exported from Marco Soundboard Audition Studio. Place at data/clips.json and run `uv run marco export`.",
+        'Exported from Marco Soundboard Audition Studio. Place at data/clips.json and run uv run marco export.',
       clips: flatClips,
     };
 
@@ -265,191 +352,226 @@ export default function App() {
   }, [manifest, overrides]);
 
   return (
-    <div className="app-shell">
-      <header className="top-header">
-        <div className="brand">
-          <span className="brand-eyebrow">Michelin-Grade Soundboard</span>
-          <h1 className="brand-title">Marco Pierre White</h1>
-          <p className="brand-subtitle">
-            “It&apos;s your choice.”{' '}
-            {manifest && (
-              <span style={{ fontStyle: 'normal', fontSize: 13, fontFamily: 'var(--font-sans)' }}>
-                · {manifest.stats.phraseCount} sayings · {manifest.stats.clipCount} takes ·{' '}
-                {manifest.stats.sourceVideoCount} videos
+    <>
+      <header className={`masthead ${scrolled ? 'scrolled' : ''}`}>
+        <div className="masthead-inner">
+          <div className="wordmark-group">
+            <h1 className="wordmark">Marco Pierre White</h1>
+            <button
+              type="button"
+              className={`michelin-btn ${starsReturned ? 'returned' : ''}`}
+              onClick={handleToggleStars}
+              title={
+                starsReturned
+                  ? 'Click to reclaim the 3 Michelin stars'
+                  : 'Click to hand back the 3 Michelin stars (1999)'
+              }
+            >
+              <span className="michelin-stars">
+                <MichelinStarIcon filled={!starsReturned} />
+                <MichelinStarIcon filled={!starsReturned} />
+                <MichelinStarIcon filled={!starsReturned} />
               </span>
-            )}
-          </p>
-        </div>
-
-        <div className="header-controls">
-          <div className="segmented" role="group" aria-label="Playback Mode">
-            <button
-              type="button"
-              className={playbackMode === 'video' ? 'active' : ''}
-              onClick={() => {
-                stopAllAudio();
-                setPlaybackMode('video');
-              }}
-            >
-              <Video size={14} /> Video + Audio
-            </button>
-            <button
-              type="button"
-              className={playbackMode === 'audio' ? 'active' : ''}
-              onClick={() => setPlaybackMode('audio')}
-            >
-              <Volume2 size={14} /> Audio Only
+              <span>{starsReturned ? 'Stars returned' : '3 stars'}</span>
             </button>
           </div>
 
-          <button
-            type="button"
-            className="btn btn-gold"
-            onClick={handleRandomMarco}
-            title="Play a random Marco clip (Shortcut: R)"
-          >
-            <Shuffle size={14} /> Random Marco
-          </button>
+          <div className="nav-controls">
+            <div className="segmented" role="group" aria-label="Playback mode">
+              <button
+                type="button"
+                className={playbackMode === 'video' ? 'active' : ''}
+                onClick={() => {
+                  stopAllAudio();
+                  setPlaybackMode('video');
+                }}
+              >
+                <Video size={14} /> Video
+              </button>
+              <button
+                type="button"
+                className={playbackMode === 'audio' ? 'active' : ''}
+                onClick={() => setPlaybackMode('audio')}
+              >
+                <Volume2 size={14} /> Audio
+              </button>
+            </div>
 
-          <button
-            type="button"
-            className={`btn ${curateMode ? 'btn-active' : ''}`}
-            onClick={() => setCurateMode((m) => !m)}
-            title="Compare all variations, star winners, and prune weak takes"
-          >
-            <SlidersHorizontal size={14} /> {curateMode ? 'Back to Board' : 'Curate / Prune'}
-          </button>
+            <button
+              type="button"
+              className={`btn ${curateMode ? 'btn-active' : ''}`}
+              onClick={() => setCurateMode((m) => !m)}
+            >
+              <SlidersHorizontal size={14} /> {curateMode ? 'Board' : 'Curate'}
+            </button>
+
+            <button
+              type="button"
+              className="btn btn-primary"
+              onClick={handleRandomMarco}
+              title="Play a random Marco clip (Shortcut: R)"
+            >
+              <Shuffle size={14} /> Random Marco
+            </button>
+          </div>
         </div>
       </header>
 
-      {error && (
-        <div className="curate-banner" style={{ borderColor: '#d95d5d' }}>
-          <div>
-            <strong>Could not load soundboard manifest:</strong> {error}
+      <div className="page-shell">
+        {starsReturned && (
+          <div className="stars-notice" role="status">
+            <span>
+              Three Michelin stars returned (1999). You are no longer being judged by inspectors who
+              know less than you.
+            </span>
+            <button type="button" className="btn" onClick={handleToggleStars}>
+              Reclaim stars
+            </button>
           </div>
-        </div>
-      )}
+        )}
 
-      {!manifest && !error && (
-        <div style={{ padding: '40px 0', color: '#9e988d', textAlign: 'center' }}>
-          Loading Marco&apos;s kitchen...
-        </div>
-      )}
+        {error && (
+          <div className="stars-notice" role="alert">
+            <span>Could not load soundboard manifest: {error}</span>
+          </div>
+        )}
 
-      {manifest && (
-        <div className="workspace-layout">
-          <VideoStage
-            phrase={activePhrase}
-            variation={activeVariation}
-            playbackMode={playbackMode}
-            playToken={playToken}
-            isPlaying={isPlaying}
-            onPlayingChange={setIsPlaying}
-            onReplay={handleReplay}
-            onNextVariation={handleNextVariation}
-            onOpenDownload={(phrase, variation) => setDownloadTarget({ phrase, variation })}
-          />
+        {!manifest && !error && (
+          <div style={{ padding: '48px 0', color: '#52545a', textAlign: 'center' }}>
+            Preparing the solid top...
+          </div>
+        )}
 
-          <main>
-            <div className="toolbar">
-              <div className="toolbar-top">
-                <div className="search-box">
-                  <Search size={16} />
-                  <input
-                    className="search-input"
-                    type="search"
-                    placeholder="Search sayings, quotes, or video titles..."
-                    value={search}
-                    onChange={(e) => setSearch(e.target.value)}
-                  />
+        {manifest && (
+          <>
+            <div className="workspace-grid">
+              <VideoStage
+                phrase={activePhrase}
+                variation={activeVariation}
+                playbackMode={playbackMode}
+                playToken={playToken}
+                isPlaying={isPlaying}
+                panTossCount={panTossCount}
+                panTossToken={panTossToken}
+                stockPotCount={stockPotCount}
+                serviceRemark={serviceRemark}
+                onPlayingChange={setIsPlaying}
+                onReplay={handleReplay}
+                onNextVariation={handleNextVariation}
+                onOpenDownload={(phrase, variation) => setDownloadTarget({ phrase, variation })}
+                onThrowPan={handleThrowPan}
+                onAddStockPot={handleAddStockPot}
+              />
+
+              <main className="board-column">
+                <div className="board-intro">
+                  <h2 className="board-heading">Soundboard menu</h2>
+                  <p className="board-summary tabular">
+                    {manifest.stats.phraseCount} sayings · {manifest.stats.clipCount} curated takes
+                    · {manifest.stats.sourceVideoCount} videos
+                  </p>
                 </div>
 
-                <select
-                  className="select-pill"
-                  value={variationMode}
-                  onChange={(e) => setVariationMode(e.target.value as VariationMode)}
-                  aria-label="Variation selection mode"
-                  title="How clicking a saying chooses among multiple takes"
-                >
-                  <option value="cycle">Takes: Cycle Each Click</option>
-                  <option value="random">Takes: Random Variation</option>
-                  <option value="best">Takes: Best Take Only</option>
-                </select>
+                <div className="toolbar">
+                  <div className="toolbar-row">
+                    <div className="search-wrap">
+                      <Search size={16} />
+                      <input
+                        className="search-input"
+                        type="search"
+                        placeholder="Search sayings, quotes, or videos..."
+                        value={search}
+                        onChange={(e) => setSearch(e.target.value)}
+                      />
+                    </div>
 
-                {playbackMode === 'audio' && (
-                  <button
-                    type="button"
-                    className={`btn btn-sm ${overlapAudio ? 'btn-active' : ''}`}
-                    onClick={() => setOverlapAudio((v) => !v)}
-                    title="Allow overlapping soundbites when rapidly clicking buttons"
-                  >
-                    <Layers size={14} /> Overlap: {overlapAudio ? 'On' : 'Off'}
-                  </button>
+                    <select
+                      className="select-control"
+                      value={variationMode}
+                      onChange={(e) => setVariationMode(e.target.value as VariationMode)}
+                      aria-label="Variation selection mode"
+                    >
+                      <option value="cycle">Takes: cycle each click</option>
+                      <option value="random">Takes: random take</option>
+                      <option value="best">Takes: best take only</option>
+                    </select>
+
+                    {playbackMode === 'audio' && (
+                      <button
+                        type="button"
+                        className={`btn ${overlapAudio ? 'btn-active' : ''}`}
+                        onClick={() => setOverlapAudio((v) => !v)}
+                        title="Allow overlapping soundbites when rapidly clicking buttons"
+                      >
+                        <Layers size={14} /> Overlap {overlapAudio ? 'on' : 'off'}
+                      </button>
+                    )}
+                  </div>
+
+                  <div className="course-tabs" role="tablist" aria-label="Courses">
+                    {['All', ...manifest.categories].map((cat) => (
+                      <button
+                        key={cat}
+                        type="button"
+                        className={`course-tab ${category === cat ? 'active' : ''}`}
+                        onClick={() => setCategory(cat)}
+                      >
+                        {cat === 'All' ? 'All courses' : cat}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                {curateMode ? (
+                  <CuratePanel
+                    phrases={filteredPhrases}
+                    overrides={overrides}
+                    activeVariationId={activeVariation?.id ?? null}
+                    onPlayVariation={triggerPlay}
+                    onUpdateOverride={handleUpdateOverride}
+                    onResetOverrides={() => setOverrides({})}
+                    onExportClipsJson={handleExportClipsJson}
+                  />
+                ) : filteredPhrases.length === 0 ? (
+                  <div style={{ padding: '48px 16px', textAlign: 'center', color: '#52545a' }}>
+                    No sayings match “{search}”.
+                  </div>
+                ) : (
+                  <div className="phrase-grid">
+                    {filteredPhrases.map((phrase) => (
+                      <PhraseCard
+                        key={phrase.id}
+                        phrase={phrase}
+                        activeVariationId={activeVariation?.id ?? null}
+                        isPlaying={isPlaying}
+                        onPlayPhrase={handlePlayPhrase}
+                        onPlaySpecificVariation={triggerPlay}
+                        onOpenDownload={(p, v) => setDownloadTarget({ phrase: p, variation: v })}
+                      />
+                    ))}
+                  </div>
                 )}
-              </div>
-
-              <div className="category-pills" role="tablist" aria-label="Categories">
-                {['All', ...manifest.categories].map((cat) => (
-                  <button
-                    key={cat}
-                    type="button"
-                    className={`pill ${category === cat ? 'active' : ''}`}
-                    onClick={() => setCategory(cat)}
-                  >
-                    {cat}
-                  </button>
-                ))}
-              </div>
+              </main>
             </div>
 
-            {curateMode ? (
-              <CuratePanel
-                phrases={filteredPhrases}
-                overrides={overrides}
-                activeVariationId={activeVariation?.id ?? null}
-                onPlayVariation={triggerPlay}
-                onUpdateOverride={handleUpdateOverride}
-                onResetOverrides={() => setOverrides({})}
-                onExportClipsJson={handleExportClipsJson}
-              />
-            ) : filteredPhrases.length === 0 ? (
-              <div style={{ padding: '48px 16px', textAlign: 'center', color: '#9e988d' }}>
-                No Marco sayings match “{search}”.
-              </div>
-            ) : (
-              <div className="soundboard-grid">
-                {filteredPhrases.map((phrase) => (
-                  <PhraseCard
-                    key={phrase.id}
-                    phrase={phrase}
-                    activeVariationId={activeVariation?.id ?? null}
-                    isPlaying={isPlaying}
-                    onPlayPhrase={handlePlayPhrase}
-                    onPlaySpecificVariation={triggerPlay}
-                    onOpenDownload={(p, v) => setDownloadTarget({ phrase: p, variation: v })}
-                  />
+            {!curateMode && (
+              <MarcoCodeSection phrases={manifest.phrases} onPlayPhrase={handlePlayPhrase} />
+            )}
+
+            <footer className="site-footer">
+              <span>Press R anywhere for a random Marco delivery.</span>
+              <div className="sources-links">
+                <span>Sources:</span>
+                {manifest.sources.map((src) => (
+                  <a key={src.id} href={src.url} target="_blank" rel="noreferrer">
+                    {src.title}
+                  </a>
                 ))}
               </div>
-            )}
-          </main>
-        </div>
-      )}
-
-      {manifest && (
-        <footer className="site-footer">
-          <span>
-            Tip: Press <kbd>R</kbd> anytime for a random Marco delivery.
-          </span>
-          <div className="sources-list">
-            <span>Sources:</span>
-            {manifest.sources.map((src) => (
-              <a key={src.id} href={src.url} target="_blank" rel="noreferrer">
-                {src.title}
-              </a>
-            ))}
-          </div>
-        </footer>
-      )}
+            </footer>
+          </>
+        )}
+      </div>
 
       {downloadTarget && (
         <DownloadModal
@@ -458,6 +580,6 @@ export default function App() {
           onClose={() => setDownloadTarget(null)}
         />
       )}
-    </div>
+    </>
   );
 }
