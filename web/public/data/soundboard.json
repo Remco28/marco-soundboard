@@ -2,9 +2,9 @@
   "title": "Marco Pierre White Soundboard",
   "subtitle": "The choice is yours.",
   "stats": {
-    "phraseCount": 26,
-    "clipCount": 57,
-    "sourceVideoCount": 5
+    "phraseCount": 33,
+    "clipCount": 72,
+    "sourceVideoCount": 7
   },
   "categories": [
     "Choice",
@@ -12,6 +12,7 @@
     "Finish",
     "Ingredients",
     "Philosophy",
+    "Reactions",
     "Simplicity",
     "Technique"
   ],
@@ -45,6 +46,18 @@
       "title": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
       "channel": "BBC Maestro",
       "url": "https://www.youtube.com/watch?v=SucmIpub4tQ"
+    },
+    {
+      "id": "a0Q27_6l1bU",
+      "title": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "channel": "BBC Maestro",
+      "url": "https://www.youtube.com/watch?v=a0Q27_6l1bU"
+    },
+    {
+      "id": "5CozySQ1Roc",
+      "title": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "channel": "BBC Maestro",
+      "url": "https://www.youtube.com/watch?v=5CozySQ1Roc"
     }
   ],
   "phrases": [
@@ -246,7 +259,7 @@
       "category": "Simplicity",
       "priority": "core",
       "variationCount": 5,
-      "reserveCount": 0,
+      "reserveCount": 2,
       "bestQualityScore": 99.2,
       "defaultPoster": "media/posters/its-simple__2W06fwhSYPw_0316_ca2fe9.jpg",
       "variations": [
@@ -438,7 +451,7 @@
       "category": "Philosophy",
       "priority": "core",
       "variationCount": 5,
-      "reserveCount": 4,
+      "reserveCount": 5,
       "bestQualityScore": 99.1,
       "defaultPoster": "media/posters/dont-be-mean__SucmIpub4tQ_0414_f95518.jpg",
       "variations": [
@@ -598,7 +611,7 @@
           "duration": 1.99,
           "audioDuration": 1.6,
           "cleanupPreset": "standard",
-          "qualityScore": 91.1,
+          "qualityScore": 90.9,
           "audioNotes": "Clean studio/voice audio",
           "notificationReady": false,
           "audit": {
@@ -824,7 +837,7 @@
       "category": "Finish",
       "priority": "core",
       "variationCount": 5,
-      "reserveCount": 6,
+      "reserveCount": 12,
       "bestQualityScore": 98.6,
       "defaultPoster": "media/posters/there-we-are__hAjd2f19A4s_0144_bd97a1.jpg",
       "variations": [
@@ -937,61 +950,23 @@
           }
         },
         {
-          "id": "there-we-are__2W06fwhSYPw_0064_209f4e",
+          "id": "there-we-are__a0Q27_6l1bU_0701_474e5b",
           "takeNumber": 4,
           "status": "keep",
           "spokenText": "There we are.",
-          "contextText": "\u2026caviar, let's remove the nose, and let's skin the aubergine. There we are. Just follow the line, there's always going to be a\u2026",
-          "start": 64.92,
-          "audioEnd": 66.16,
-          "end": 66.46,
-          "duration": 1.54,
-          "audioDuration": 1.24,
+          "contextText": "\u2026of parsley, parsley, mushrooms, onions, garlic, they work wonderfully well. There we are. And that's Risotto of mushrooms, family style. And just a\u2026",
+          "start": 701.22,
+          "audioEnd": 702.24,
+          "end": 702.67,
+          "duration": 1.45,
+          "audioDuration": 1.02,
           "cleanupPreset": "gentle",
-          "qualityScore": 97.5,
+          "qualityScore": 98.3,
           "audioNotes": "Clean studio/voice audio; Quiet source (will boost)",
           "notificationReady": true,
           "audit": {
-            "overall": 97.4,
-            "clarity": 94.9,
-            "loopability": 97.2,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "There we are.",
-            "issues": [
-              "long_trailing_tail_0.42s"
-            ]
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=64s",
-          "media": {
-            "audio": "media/audio/there-we-are__2W06fwhSYPw_0064_209f4e.mp3",
-            "ringtone": "media/ringtones/there-we-are__2W06fwhSYPw_0064_209f4e.m4r",
-            "video": "media/video/there-we-are__2W06fwhSYPw_0064_209f4e.mp4",
-            "poster": "media/posters/there-we-are__2W06fwhSYPw_0064_209f4e.jpg"
-          }
-        },
-        {
-          "id": "there-we-are__jIN-87ZbyLw_0034_840aa4",
-          "takeNumber": 5,
-          "status": "keep",
-          "spokenText": "There we are.",
-          "contextText": "\u2026just remove some of the roots, just turn the tips. There we are. Just put a slight bevel on it. How do you\u2026",
-          "start": 34.7,
-          "audioEnd": 35.58,
-          "end": 35.92,
-          "duration": 1.22,
-          "audioDuration": 0.88,
-          "cleanupPreset": "gentle",
-          "qualityScore": 97.0,
-          "audioNotes": "Clean studio/voice audio; Quiet source (will boost)",
-          "notificationReady": true,
-          "audit": {
-            "overall": 97.4,
-            "clarity": 92.6,
+            "overall": 98.4,
+            "clarity": 95.5,
             "loopability": 100.0,
             "memeability": 100.0,
             "visual": 100.0,
@@ -999,15 +974,51 @@
             "heard_text": "There we are.",
             "issues": []
           },
-          "videoId": "jIN-87ZbyLw",
-          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoId": "a0Q27_6l1bU",
+          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=34s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=701s",
           "media": {
-            "audio": "media/audio/there-we-are__jIN-87ZbyLw_0034_840aa4.mp3",
-            "ringtone": "media/ringtones/there-we-are__jIN-87ZbyLw_0034_840aa4.m4r",
-            "video": "media/video/there-we-are__jIN-87ZbyLw_0034_840aa4.mp4",
-            "poster": "media/posters/there-we-are__jIN-87ZbyLw_0034_840aa4.jpg"
+            "audio": "media/audio/there-we-are__a0Q27_6l1bU_0701_474e5b.mp3",
+            "ringtone": "media/ringtones/there-we-are__a0Q27_6l1bU_0701_474e5b.m4r",
+            "video": "media/video/there-we-are__a0Q27_6l1bU_0701_474e5b.mp4",
+            "poster": "media/posters/there-we-are__a0Q27_6l1bU_0701_474e5b.jpg"
+          }
+        },
+        {
+          "id": "there-we-are__5CozySQ1Roc_0510_193634",
+          "takeNumber": 5,
+          "status": "keep",
+          "spokenText": "And there we are,",
+          "contextText": "\u2026my dinners at home, in the pan so nothing's lost. And there we are, cod with lentils and wild mushrooms. Simple, straightforward, but the\u2026",
+          "start": 510.25,
+          "audioEnd": 511.87,
+          "end": 512.28,
+          "duration": 2.03,
+          "audioDuration": 1.62,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.3,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 98.8,
+            "clarity": 96.7,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "And there we are.",
+            "issues": []
+          },
+          "videoId": "5CozySQ1Roc",
+          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=510s",
+          "media": {
+            "audio": "media/audio/there-we-are__5CozySQ1Roc_0510_193634.mp3",
+            "ringtone": "media/ringtones/there-we-are__5CozySQ1Roc_0510_193634.m4r",
+            "video": "media/video/there-we-are__5CozySQ1Roc_0510_193634.mp4",
+            "poster": "media/posters/there-we-are__5CozySQ1Roc_0510_193634.jpg"
           }
         }
       ]
@@ -1200,6 +1211,250 @@
             "ringtone": "media/ringtones/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.m4r",
             "video": "media/video/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.mp4",
             "poster": "media/posters/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "removing-water-acidity",
+      "label": "By removing the water, we remove the acidity",
+      "category": "Technique",
+      "priority": "core",
+      "variationCount": 3,
+      "reserveCount": 0,
+      "bestQualityScore": 99.3,
+      "defaultPoster": "media/posters/removing-water-acidity__hAjd2f19A4s_0058_9edf66.jpg",
+      "variations": [
+        {
+          "id": "removing-water-acidity__hAjd2f19A4s_0058_9edf66",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "by removing the water content through the cooking you remove the acidity.",
+          "contextText": "\u2026onions? One, so the water is released from immediately and by removing the water content through the cooking you remove the acidity. Now let's get started with the cooking. In with the\u2026",
+          "start": 58.34,
+          "audioEnd": 62.14,
+          "end": 62.55,
+          "duration": 4.21,
+          "audioDuration": 3.8,
+          "cleanupPreset": "gentle",
+          "qualityScore": 99.3,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 99.4,
+            "clarity": 98.2,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "By removing the water content through the cooking, you remove the acidity.",
+            "issues": []
+          },
+          "videoId": "hAjd2f19A4s",
+          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=58s",
+          "media": {
+            "audio": "media/audio/removing-water-acidity__hAjd2f19A4s_0058_9edf66.mp3",
+            "ringtone": "media/ringtones/removing-water-acidity__hAjd2f19A4s_0058_9edf66.m4r",
+            "video": "media/video/removing-water-acidity__hAjd2f19A4s_0058_9edf66.mp4",
+            "poster": "media/posters/removing-water-acidity__hAjd2f19A4s_0058_9edf66.jpg"
+          }
+        },
+        {
+          "id": "removing-water-acidity__a0Q27_6l1bU_0074_fd5625",
+          "takeNumber": 2,
+          "status": "keep",
+          "spokenText": "remove the acidity",
+          "contextText": "\u2026remove the water content. Because by removing the water content, remove the acidity and then we have the natural sweetness and the flavour\u2026",
+          "start": 74.18,
+          "audioEnd": 75.82,
+          "end": 75.9,
+          "duration": 1.72,
+          "audioDuration": 1.64,
+          "cleanupPreset": "gentle",
+          "qualityScore": 96.2,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 96.4,
+            "clarity": 89.7,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "Remove the acidity.",
+            "issues": []
+          },
+          "videoId": "a0Q27_6l1bU",
+          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=74s",
+          "media": {
+            "audio": "media/audio/removing-water-acidity__a0Q27_6l1bU_0074_fd5625.mp3",
+            "ringtone": "media/ringtones/removing-water-acidity__a0Q27_6l1bU_0074_fd5625.m4r",
+            "video": "media/video/removing-water-acidity__a0Q27_6l1bU_0074_fd5625.mp4",
+            "poster": "media/posters/removing-water-acidity__a0Q27_6l1bU_0074_fd5625.jpg"
+          }
+        },
+        {
+          "id": "removing-water-acidity__a0Q27_6l1bU_0162_43b4a7",
+          "takeNumber": 3,
+          "status": "keep",
+          "spokenText": "remove the acidity.",
+          "contextText": "\u2026is to remove the alcohol. By removing the alcohol, we remove the acidity. We have that natural sweetness of the dry white wine.\u2026",
+          "start": 162.76,
+          "audioEnd": 163.78,
+          "end": 163.91,
+          "duration": 1.15,
+          "audioDuration": 1.02,
+          "cleanupPreset": "standard",
+          "qualityScore": 82.9,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 80.7,
+            "clarity": 69.9,
+            "loopability": 100.0,
+            "memeability": 65.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "Remove the assistant.",
+            "issues": [
+              "low_phrase_match"
+            ]
+          },
+          "videoId": "a0Q27_6l1bU",
+          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=162s",
+          "media": {
+            "audio": "media/audio/removing-water-acidity__a0Q27_6l1bU_0162_43b4a7.mp3",
+            "ringtone": "media/ringtones/removing-water-acidity__a0Q27_6l1bU_0162_43b4a7.m4r",
+            "video": "media/video/removing-water-acidity__a0Q27_6l1bU_0162_43b4a7.mp4",
+            "poster": "media/posters/removing-water-acidity__a0Q27_6l1bU_0162_43b4a7.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "season-to-the-max",
+      "label": "If you don't season to the max, it's underseasoned",
+      "category": "Technique",
+      "priority": "core",
+      "variationCount": 3,
+      "reserveCount": 0,
+      "bestQualityScore": 98.4,
+      "defaultPoster": "media/posters/season-to-the-max__SucmIpub4tQ_0111_237af0.jpg",
+      "variations": [
+        {
+          "id": "season-to-the-max__SucmIpub4tQ_0111_237af0",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "Season everything to the max.",
+          "contextText": "\u2026of what it's meant to taste of. Always season hard. Season everything to the max. If you don't season to the max, then you've under\u2026",
+          "start": 111.22,
+          "audioEnd": 112.94,
+          "end": 113.19,
+          "duration": 1.97,
+          "audioDuration": 1.72,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.4,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 98.4,
+            "clarity": 95.4,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "Season everything to the max.",
+            "issues": []
+          },
+          "videoId": "SucmIpub4tQ",
+          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=111s",
+          "media": {
+            "audio": "media/audio/season-to-the-max__SucmIpub4tQ_0111_237af0.mp3",
+            "ringtone": "media/ringtones/season-to-the-max__SucmIpub4tQ_0111_237af0.m4r",
+            "video": "media/video/season-to-the-max__SucmIpub4tQ_0111_237af0.mp4",
+            "poster": "media/posters/season-to-the-max__SucmIpub4tQ_0111_237af0.jpg"
+          }
+        },
+        {
+          "id": "season-to-the-max__5CozySQ1Roc_0172_439f90",
+          "takeNumber": 2,
+          "status": "keep",
+          "spokenText": "season to the max",
+          "contextText": "\u2026that through, a little bit more pepper, if you don't season to the max then it's under put them on the board so the\u2026",
+          "start": 172.35,
+          "audioEnd": 173.61,
+          "end": 173.69,
+          "duration": 1.34,
+          "audioDuration": 1.26,
+          "cleanupPreset": "gentle",
+          "qualityScore": 92.5,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 92.3,
+            "clarity": 78.0,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "Season to the next.",
+            "issues": []
+          },
+          "videoId": "5CozySQ1Roc",
+          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=172s",
+          "media": {
+            "audio": "media/audio/season-to-the-max__5CozySQ1Roc_0172_439f90.mp3",
+            "ringtone": "media/ringtones/season-to-the-max__5CozySQ1Roc_0172_439f90.m4r",
+            "video": "media/video/season-to-the-max__5CozySQ1Roc_0172_439f90.mp4",
+            "poster": "media/posters/season-to-the-max__5CozySQ1Roc_0172_439f90.jpg"
+          }
+        },
+        {
+          "id": "season-to-the-max__SucmIpub4tQ_0114_946ab2",
+          "takeNumber": 3,
+          "status": "keep",
+          "spokenText": "season to the max,",
+          "contextText": "\u2026season hard. Season everything to the max. If you don't season to the max, then you've under -seasoned. Taste, taste, taste, season, season, season.\u2026",
+          "start": 114.24,
+          "audioEnd": 115.18,
+          "end": 115.53,
+          "duration": 1.29,
+          "audioDuration": 0.94,
+          "cleanupPreset": "standard",
+          "qualityScore": 78.6,
+          "audioNotes": "Moderate kitchen ambience",
+          "notificationReady": false,
+          "audit": {
+            "overall": 77.6,
+            "clarity": 61.1,
+            "loopability": 100.0,
+            "memeability": 65.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "Tease into the max.",
+            "issues": [
+              "low_phrase_match"
+            ]
+          },
+          "videoId": "SucmIpub4tQ",
+          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=114s",
+          "media": {
+            "audio": "media/audio/season-to-the-max__SucmIpub4tQ_0114_946ab2.mp3",
+            "ringtone": "media/ringtones/season-to-the-max__SucmIpub4tQ_0114_946ab2.m4r",
+            "video": "media/video/season-to-the-max__SucmIpub4tQ_0114_946ab2.mp4",
+            "poster": "media/posters/season-to-the-max__SucmIpub4tQ_0114_946ab2.jpg"
           }
         }
       ]
@@ -1464,54 +1719,6 @@
       ]
     },
     {
-      "id": "removing-water-acidity",
-      "label": "By removing the water, we remove the acidity",
-      "category": "Technique",
-      "priority": "core",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 99.3,
-      "defaultPoster": "media/posters/removing-water-acidity__hAjd2f19A4s_0058_9edf66.jpg",
-      "variations": [
-        {
-          "id": "removing-water-acidity__hAjd2f19A4s_0058_9edf66",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "by removing the water content through the cooking you remove the acidity.",
-          "contextText": "\u2026onions? One, so the water is released from immediately and by removing the water content through the cooking you remove the acidity. Now let's get started with the cooking. In with the\u2026",
-          "start": 58.34,
-          "audioEnd": 62.14,
-          "end": 62.55,
-          "duration": 4.21,
-          "audioDuration": 3.8,
-          "cleanupPreset": "gentle",
-          "qualityScore": 99.3,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 99.4,
-            "clarity": 98.2,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "By removing the water content through the cooking, you remove the acidity.",
-            "issues": []
-          },
-          "videoId": "hAjd2f19A4s",
-          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=58s",
-          "media": {
-            "audio": "media/audio/removing-water-acidity__hAjd2f19A4s_0058_9edf66.mp3",
-            "ringtone": "media/ringtones/removing-water-acidity__hAjd2f19A4s_0058_9edf66.m4r",
-            "video": "media/video/removing-water-acidity__hAjd2f19A4s_0058_9edf66.mp4",
-            "poster": "media/posters/removing-water-acidity__hAjd2f19A4s_0058_9edf66.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "method-creates-flavor",
       "label": "Method creates flavour",
       "category": "Technique",
@@ -1555,6 +1762,54 @@
             "ringtone": "media/ringtones/method-creates-flavor__hAjd2f19A4s_0178_888878.m4r",
             "video": "media/video/method-creates-flavor__hAjd2f19A4s_0178_888878.mp4",
             "poster": "media/posters/method-creates-flavor__hAjd2f19A4s_0178_888878.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "never-forget-that",
+      "label": "Never forget that",
+      "category": "Philosophy",
+      "priority": "core",
+      "variationCount": 1,
+      "reserveCount": 0,
+      "bestQualityScore": 95.1,
+      "defaultPoster": "media/posters/never-forget-that__5lMiyNUlxAw_0292_93b84a.jpg",
+      "variations": [
+        {
+          "id": "never-forget-that__5lMiyNUlxAw_0292_93b84a",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "never forget",
+          "contextText": "\u2026tagliatelle with a rago of beef, bolognese, very simple, but never forget not too much sauce working through, working through, working through\u2026",
+          "start": 293.0,
+          "audioEnd": 293.68,
+          "end": 293.76,
+          "duration": 0.76,
+          "audioDuration": 0.68,
+          "cleanupPreset": "standard",
+          "qualityScore": 95.1,
+          "audioNotes": "Moderate kitchen ambience; Lower speech clarity",
+          "notificationReady": true,
+          "audit": {
+            "overall": 97.9,
+            "clarity": 94.1,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "Never forget.",
+            "issues": []
+          },
+          "videoId": "5lMiyNUlxAw",
+          "videoTitle": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5lMiyNUlxAw&t=293s",
+          "media": {
+            "audio": "media/audio/never-forget-that__5lMiyNUlxAw_0292_93b84a.mp3",
+            "ringtone": "media/ringtones/never-forget-that__5lMiyNUlxAw_0292_93b84a.m4r",
+            "video": "media/video/never-forget-that__5lMiyNUlxAw_0292_93b84a.mp4",
+            "poster": "media/posters/never-forget-that__5lMiyNUlxAw_0292_93b84a.jpg"
           }
         }
       ]
@@ -1852,18 +2107,128 @@
     },
     {
       "id": "olive-oil",
-      "label": "Olive oil",
+      "label": "A little bit of oil",
       "category": "Ingredients",
       "priority": "bonus",
-      "variationCount": 1,
+      "variationCount": 5,
       "reserveCount": 0,
-      "bestQualityScore": 93.4,
-      "defaultPoster": "media/posters/olive-oil__2W06fwhSYPw_0519_daea60.jpg",
+      "bestQualityScore": 98.5,
+      "defaultPoster": "media/posters/olive-oil__5CozySQ1Roc_0485_938ce6.jpg",
       "variations": [
         {
-          "id": "olive-oil__2W06fwhSYPw_0519_daea60",
+          "id": "olive-oil__5CozySQ1Roc_0485_938ce6",
           "takeNumber": 1,
           "status": "starred",
+          "spokenText": "A little bit of olive oil",
+          "contextText": "\u2026I didn't check. So let's dress them. There we are. A little bit of olive oil on the lentils, little crystal salt, a little balsamic or\u2026",
+          "start": 485.43,
+          "audioEnd": 486.97,
+          "end": 487.05,
+          "duration": 1.62,
+          "audioDuration": 1.54,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.5,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 99.1,
+            "clarity": 97.4,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "A little bit of olive oil.",
+            "issues": []
+          },
+          "videoId": "5CozySQ1Roc",
+          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=485s",
+          "media": {
+            "audio": "media/audio/olive-oil__5CozySQ1Roc_0485_938ce6.mp3",
+            "ringtone": "media/ringtones/olive-oil__5CozySQ1Roc_0485_938ce6.m4r",
+            "video": "media/video/olive-oil__5CozySQ1Roc_0485_938ce6.mp4",
+            "poster": "media/posters/olive-oil__5CozySQ1Roc_0485_938ce6.jpg"
+          }
+        },
+        {
+          "id": "olive-oil__jIN-87ZbyLw_0544_89a8df",
+          "takeNumber": 2,
+          "status": "keep",
+          "spokenText": "a little bit of olive oil.",
+          "contextText": "\u2026All the oil would be delicious, but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts,\u2026",
+          "start": 544.28,
+          "audioEnd": 550.32,
+          "end": 550.49,
+          "duration": 6.21,
+          "audioDuration": 6.04,
+          "cleanupPreset": "gentle",
+          "qualityScore": 97.6,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 97.5,
+            "clarity": 96.0,
+            "loopability": 100.0,
+            "memeability": 95.7,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "A little bit of olive oil.",
+            "issues": [
+              "long_for_soundbite"
+            ]
+          },
+          "videoId": "jIN-87ZbyLw",
+          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=544s",
+          "media": {
+            "audio": "media/audio/olive-oil__jIN-87ZbyLw_0544_89a8df.mp3",
+            "ringtone": "media/ringtones/olive-oil__jIN-87ZbyLw_0544_89a8df.m4r",
+            "video": "media/video/olive-oil__jIN-87ZbyLw_0544_89a8df.mp4",
+            "poster": "media/posters/olive-oil__jIN-87ZbyLw_0544_89a8df.jpg"
+          }
+        },
+        {
+          "id": "olive-oil__5CozySQ1Roc_0290_cd7567",
+          "takeNumber": 3,
+          "status": "keep",
+          "spokenText": "a little olive oil,",
+          "contextText": "\u2026cod frying. I'm warming the lentils. Now with the mushrooms, a little olive oil, a little seasoning, there you go, under the grill. She\u2026",
+          "start": 290.54,
+          "audioEnd": 292.94,
+          "end": 293.12,
+          "duration": 2.58,
+          "audioDuration": 2.4,
+          "cleanupPreset": "standard",
+          "qualityScore": 94.0,
+          "audioNotes": "Moderate kitchen ambience",
+          "notificationReady": true,
+          "audit": {
+            "overall": 95.9,
+            "clarity": 88.2,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "A little olive oil.",
+            "issues": []
+          },
+          "videoId": "5CozySQ1Roc",
+          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=290s",
+          "media": {
+            "audio": "media/audio/olive-oil__5CozySQ1Roc_0290_cd7567.mp3",
+            "ringtone": "media/ringtones/olive-oil__5CozySQ1Roc_0290_cd7567.m4r",
+            "video": "media/video/olive-oil__5CozySQ1Roc_0290_cd7567.mp4",
+            "poster": "media/posters/olive-oil__5CozySQ1Roc_0290_cd7567.jpg"
+          }
+        },
+        {
+          "id": "olive-oil__2W06fwhSYPw_0519_daea60",
+          "takeNumber": 4,
+          "status": "keep",
           "spokenText": "olive oil,",
           "contextText": "\u2026aubergine, just chiffonage our basil, and you'll see think pepper, olive oil, fresh tomato sauce, which you saw me make in the\u2026",
           "start": 519.37,
@@ -1894,6 +2259,92 @@
             "ringtone": "media/ringtones/olive-oil__2W06fwhSYPw_0519_daea60.m4r",
             "video": "media/video/olive-oil__2W06fwhSYPw_0519_daea60.mp4",
             "poster": "media/posters/olive-oil__2W06fwhSYPw_0519_daea60.jpg"
+          }
+        },
+        {
+          "id": "olive-oil__2W06fwhSYPw_0614_fb4eaf",
+          "takeNumber": 5,
+          "status": "keep",
+          "spokenText": "Tiny bit of olive oil.",
+          "contextText": "\u2026straightener. It's as simple as that. So there's our aubergines. Tiny bit of olive oil. Okay, now we take two to one, breadcrumbs and hard\u2026",
+          "start": 614.44,
+          "audioEnd": 616.1,
+          "end": 616.51,
+          "duration": 2.07,
+          "audioDuration": 1.66,
+          "cleanupPreset": "gentle",
+          "qualityScore": 93.4,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 93.3,
+            "clarity": 81.0,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "a bit of olive oil.",
+            "issues": []
+          },
+          "videoId": "2W06fwhSYPw",
+          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=614s",
+          "media": {
+            "audio": "media/audio/olive-oil__2W06fwhSYPw_0614_fb4eaf.mp3",
+            "ringtone": "media/ringtones/olive-oil__2W06fwhSYPw_0614_fb4eaf.m4r",
+            "video": "media/video/olive-oil__2W06fwhSYPw_0614_fb4eaf.mp4",
+            "poster": "media/posters/olive-oil__2W06fwhSYPw_0614_fb4eaf.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "delicious",
+      "label": "Delicious / Magnificent",
+      "category": "Reactions",
+      "priority": "bonus",
+      "variationCount": 1,
+      "reserveCount": 0,
+      "bestQualityScore": 83.3,
+      "defaultPoster": "media/posters/delicious__a0Q27_6l1bU_0413_0977fb.jpg",
+      "variations": [
+        {
+          "id": "delicious__a0Q27_6l1bU_0413_0977fb",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "so delicious,",
+          "contextText": "\u2026it's delicious, it stays in the glass. If it's not so delicious, it goes in the risotto. It's as simple as that.\u2026",
+          "start": 413.86,
+          "audioEnd": 414.48,
+          "end": 414.58,
+          "duration": 0.72,
+          "audioDuration": 0.62,
+          "cleanupPreset": "kitchen_heavy",
+          "qualityScore": 83.3,
+          "audioNotes": "High background noise/sizzle",
+          "notificationReady": false,
+          "audit": {
+            "overall": 83.8,
+            "clarity": 75.0,
+            "loopability": 100.0,
+            "memeability": 70.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "So, a delicious.",
+            "issues": [
+              "very_short"
+            ]
+          },
+          "videoId": "a0Q27_6l1bU",
+          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=413s",
+          "media": {
+            "audio": "media/audio/delicious__a0Q27_6l1bU_0413_0977fb.mp3",
+            "ringtone": "media/ringtones/delicious__a0Q27_6l1bU_0413_0977fb.m4r",
+            "video": "media/video/delicious__a0Q27_6l1bU_0413_0977fb.mp4",
+            "poster": "media/posters/delicious__a0Q27_6l1bU_0413_0977fb.jpg"
           }
         }
       ]
@@ -2283,6 +2734,54 @@
       ]
     },
     {
+      "id": "gem-so-eating-it-is-optional",
+      "label": "So eating it is optional",
+      "category": "Discovered Gems",
+      "priority": "discovered",
+      "variationCount": 1,
+      "reserveCount": 0,
+      "bestQualityScore": 97.4,
+      "defaultPoster": "media/posters/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.jpg",
+      "variations": [
+        {
+          "id": "gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "So eating it is optional.",
+          "contextText": "to protect it. So eating it is optional. I like skin, some people don't. Just bring the",
+          "start": 321.79,
+          "audioEnd": 323.17,
+          "end": 323.42,
+          "duration": 1.63,
+          "audioDuration": 1.38,
+          "cleanupPreset": "gentle",
+          "qualityScore": 97.4,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 98.3,
+            "clarity": 95.2,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "So eating it is optional.",
+            "issues": []
+          },
+          "videoId": "5CozySQ1Roc",
+          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=321s",
+          "media": {
+            "audio": "media/audio/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.mp3",
+            "ringtone": "media/ringtones/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.m4r",
+            "video": "media/video/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.mp4",
+            "poster": "media/posters/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.jpg"
+          }
+        }
+      ]
+    },
+    {
       "id": "gem-now-also-some-beautiful-iranian-waln",
       "label": "Now also some beautiful Iranian walnuts",
       "category": "Discovered Gems",
@@ -2379,6 +2878,107 @@
       ]
     },
     {
+      "id": "gem-and-the-truth-is-i-didn-t-like-the-c",
+      "label": "And the truth is, I didn't like the cottachino",
+      "category": "Discovered Gems",
+      "priority": "discovered",
+      "variationCount": 1,
+      "reserveCount": 0,
+      "bestQualityScore": 91.3,
+      "defaultPoster": "media/posters/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.jpg",
+      "variations": [
+        {
+          "id": "gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "And the truth is, I didn't like the cottachino",
+          "contextText": "with cream potatoes, it was that simple. And the truth is, I didn't like the cottachino",
+          "start": 14.36,
+          "audioEnd": 16.96,
+          "end": 17.19,
+          "duration": 2.83,
+          "audioDuration": 2.6,
+          "cleanupPreset": "gentle",
+          "qualityScore": 91.3,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 90.3,
+            "clarity": 86.5,
+            "loopability": 100.0,
+            "memeability": 80.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "And the truth is, I didn't like the cotton cuters.",
+            "issues": [
+              "extra_trailing_words_2"
+            ]
+          },
+          "videoId": "5CozySQ1Roc",
+          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=14s",
+          "media": {
+            "audio": "media/audio/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.mp3",
+            "ringtone": "media/ringtones/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.m4r",
+            "video": "media/video/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.mp4",
+            "poster": "media/posters/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gem-there-s-a-simple-rule-when-making-th",
+      "label": "There's a simple rule when making these ottos",
+      "category": "Discovered Gems",
+      "priority": "discovered",
+      "variationCount": 1,
+      "reserveCount": 0,
+      "bestQualityScore": 89.6,
+      "defaultPoster": "media/posters/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.jpg",
+      "variations": [
+        {
+          "id": "gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "There's a simple rule when making these ottos.",
+          "contextText": "Now we add the washed rice. There's a simple rule when making these ottos.",
+          "start": 120.38,
+          "audioEnd": 126.0,
+          "end": 126.29,
+          "duration": 5.91,
+          "audioDuration": 5.62,
+          "cleanupPreset": "gentle",
+          "qualityScore": 89.6,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 89.0,
+            "clarity": 83.7,
+            "loopability": 100.0,
+            "memeability": 79.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "There's a simple rule when making these all two.",
+            "issues": [
+              "long_for_soundbite",
+              "extra_trailing_words_2"
+            ]
+          },
+          "videoId": "a0Q27_6l1bU",
+          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=120s",
+          "media": {
+            "audio": "media/audio/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.mp3",
+            "ringtone": "media/ringtones/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.m4r",
+            "video": "media/video/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.mp4",
+            "poster": "media/posters/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.jpg"
+          }
+        }
+      ]
+    },
+    {
       "id": "gem-we-re-all-taught-patience-is-a-virtu",
       "label": "We're all taught patience is a virtue",
       "category": "Discovered Gems",
@@ -2424,6 +3024,57 @@
             "ringtone": "media/ringtones/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.m4r",
             "video": "media/video/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.mp4",
             "poster": "media/posters/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gem-very-delicate-but-full-of-flavor",
+      "label": "Very delicate, but full of flavor",
+      "category": "Discovered Gems",
+      "priority": "discovered",
+      "variationCount": 1,
+      "reserveCount": 0,
+      "bestQualityScore": 72.4,
+      "defaultPoster": "media/posters/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.jpg",
+      "variations": [
+        {
+          "id": "gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "Very delicate, but full of flavor.",
+          "contextText": "pass, and squeeze in all the juice. Very delicate, but full of flavor. Okay, there's",
+          "start": 29.9,
+          "audioEnd": 31.94,
+          "end": 31.94,
+          "duration": 2.04,
+          "audioDuration": 2.04,
+          "cleanupPreset": "standard",
+          "qualityScore": 72.4,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 67.4,
+            "clarity": 39.8,
+            "loopability": 100.0,
+            "memeability": 65.0,
+            "visual": 72.0,
+            "notification_ready": false,
+            "heard_text": "pre-telicant that's on the flavor.",
+            "issues": [
+              "low_phrase_match",
+              "trailing_scene_cut"
+            ]
+          },
+          "videoId": "a0Q27_6l1bU",
+          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=29s",
+          "media": {
+            "audio": "media/audio/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.mp3",
+            "ringtone": "media/ringtones/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.m4r",
+            "video": "media/video/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.mp4",
+            "poster": "media/posters/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.jpg"
           }
         }
       ]

@@ -39,6 +39,20 @@
       "batch": 3,
       "enabled": true,
       "notes": "The secret to perfect pasta"
+    },
+    {
+      "id": "5CozySQ1Roc",
+      "url": "https://www.youtube.com/watch?v=5CozySQ1Roc",
+      "batch": 4,
+      "enabled": true,
+      "notes": "Batch 4 videos"
+    },
+    {
+      "id": "a0Q27_6l1bU",
+      "url": "https://www.youtube.com/watch?v=a0Q27_6l1bU",
+      "batch": 4,
+      "enabled": true,
+      "notes": "Batch 4 videos"
     }
   ]
 }

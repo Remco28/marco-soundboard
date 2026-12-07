@@ -103,13 +103,17 @@
         "by removing the water content through the cooking you remove the acidity",
         "by removing the water we remove the acidity",
         "by removing the water you remove the acidity",
+        "remove the water content reduce the acidity",
+        "removing the water content reduce the acidity",
+        "remove the water content we reduce the acidity",
         "removing the water we remove the acidity",
         "removing the water you remove the acidity",
         "remove the water we remove the acidity",
-        "remove the acidity"
+        "remove the acidity",
+        "reduce the acidity"
       ],
       "pad_before": 0.2,
-      "pad_after": 0.9,
+      "pad_after": 0.65,
       "priority": "core"
     },
     {
@@ -239,6 +243,37 @@
       "priority": "core"
     },
     {
+      "id": "season-to-the-max",
+      "label": "If you don't season to the max, it's underseasoned",
+      "category": "Technique",
+      "patterns": [
+        "if you don't season to the max it's underseasoned",
+        "if you dont season to the max its underseasoned",
+        "if you don't season to the max it is underseasoned",
+        "always season hard season everything to the max",
+        "season everything to the max",
+        "season to the max",
+        "it's underseasoned",
+        "its underseasoned",
+        "underseasoned"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.65,
+      "priority": "core"
+    },
+    {
+      "id": "never-forget-that",
+      "label": "Never forget that",
+      "category": "Philosophy",
+      "patterns": [
+        "never forget that",
+        "never forget"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.65,
+      "priority": "core"
+    },
+    {
       "id": "knorr-stock-pot",
       "label": "Knorr Stock Pot",
       "category": "Knorr",
@@ -316,16 +351,20 @@
     },
     {
       "id": "olive-oil",
-      "label": "Olive oil",
+      "label": "A little bit of oil",
       "category": "Ingredients",
       "patterns": [
         "extra virgin olive oil",
+        "a little bit of olive oil",
         "a little olive oil",
+        "tiny bit of olive oil",
         "good olive oil",
+        "a little bit of oil",
+        "little bit of oil",
         "olive oil"
       ],
       "pad_before": 0.15,
-      "pad_after": 0.7,
+      "pad_after": 0.55,
       "priority": "bonus"
     },
     {

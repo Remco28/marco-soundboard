@@ -1,15 +1,47 @@
 {
   "rounds": 2,
-  "total_clips_audited": 57,
-  "total_auto_fixes": 13,
+  "total_clips_audited": 72,
+  "total_auto_fixes": 27,
   "summary": {
-    "pass": 54,
-    "warn": 3,
+    "pass": 66,
+    "warn": 6,
     "review": 0,
-    "avg_overall": 96.7,
-    "avg_loopability": 99.4
+    "avg_overall": 95.4,
+    "avg_loopability": 99.6
   },
   "clips": [
+    {
+      "id": "gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41",
+      "phrase_label": "Very delicate, but full of flavor",
+      "expected_text": "Very delicate, but full of flavor.",
+      "heard_text": "pre-telicant that's on the flavor.",
+      "overall": 67.4,
+      "clarity": 39.8,
+      "loopability": 100.0,
+      "memeability": 65.0,
+      "visual": 72.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.04,
+        "speech_p80_db": -13.8,
+        "lead_rms_db": -56.0,
+        "tail_mean_db": -58.2,
+        "tail_max_db": -49.8,
+        "trailing_silence_sec": 0.2,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.167,
+        "precision": 1.0,
+        "extra_leading": 4,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
     {
       "id": "mother-nature__SucmIpub4tQ_0225_3587ed",
       "phrase_label": "Mother Nature is the true artist",
@@ -36,6 +68,38 @@
       "match": {
         "recall": 0.5,
         "precision": 0.667,
+        "extra_leading": 2,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "season-to-the-max__SucmIpub4tQ_0114_946ab2",
+      "phrase_label": "If you don't season to the max, it's underseasoned",
+      "expected_text": "season to the max,",
+      "heard_text": "Tease into the max.",
+      "overall": 77.6,
+      "clarity": 61.1,
+      "loopability": 100.0,
+      "memeability": 65.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.94,
+        "speech_p80_db": -13.7,
+        "lead_rms_db": -33.8,
+        "tail_mean_db": -27.6,
+        "tail_max_db": -16.8,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.5,
+        "precision": 1.0,
         "extra_leading": 2,
         "extra_trailing": 0
       },
@@ -107,6 +171,134 @@
       "verdict": "WARN"
     },
     {
+      "id": "removing-water-acidity__a0Q27_6l1bU_0162_43b4a7",
+      "phrase_label": "By removing the water, we remove the acidity",
+      "expected_text": "remove the acidity.",
+      "heard_text": "Remove the assistant.",
+      "overall": 80.7,
+      "clarity": 69.9,
+      "loopability": 100.0,
+      "memeability": 65.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.02,
+        "speech_p80_db": -12.4,
+        "lead_rms_db": -29.8,
+        "tail_mean_db": -49.1,
+        "tail_max_db": -29.5,
+        "trailing_silence_sec": 0.14,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.667,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 1
+      },
+      "actions_taken": [],
+      "verdict": "WARN"
+    },
+    {
+      "id": "delicious__a0Q27_6l1bU_0413_0977fb",
+      "phrase_label": "Delicious / Magnificent",
+      "expected_text": "so delicious,",
+      "heard_text": "So, a delicious.",
+      "overall": 83.8,
+      "clarity": 75.0,
+      "loopability": 100.0,
+      "memeability": 70.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.62,
+        "speech_p80_db": -13.5,
+        "lead_rms_db": -59.8,
+        "tail_mean_db": -28.2,
+        "tail_max_db": -19.8,
+        "trailing_silence_sec": 0.06,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 0.667,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa",
+      "phrase_label": "There's a simple rule when making these ottos",
+      "expected_text": "There's a simple rule when making these ottos.",
+      "heard_text": "There's a simple rule when making these all two.",
+      "overall": 89.0,
+      "clarity": 83.7,
+      "loopability": 100.0,
+      "memeability": 79.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 5.62,
+        "speech_p80_db": -14.3,
+        "lead_rms_db": -41.0,
+        "tail_mean_db": -73.4,
+        "tail_max_db": -27.0,
+        "trailing_silence_sec": 0.08,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.875,
+        "precision": 0.889,
+        "extra_leading": 0,
+        "extra_trailing": 2
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771",
+      "phrase_label": "And the truth is, I didn't like the cottachino",
+      "expected_text": "And the truth is, I didn't like the cottachino",
+      "heard_text": "And the truth is, I didn't like the cotton cuters.",
+      "overall": 90.3,
+      "clarity": 86.5,
+      "loopability": 100.0,
+      "memeability": 80.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.6,
+        "speech_p80_db": -16.3,
+        "lead_rms_db": -84.0,
+        "tail_mean_db": -38.3,
+        "tail_max_db": -24.6,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.889,
+        "precision": 0.9,
+        "extra_leading": 0,
+        "extra_trailing": 2
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
       "id": "dont-be-mean__jIN-87ZbyLw_0058_f471ee",
       "phrase_label": "Meanness & Generosity",
       "expected_text": "Generosity should be your presentation.",
@@ -173,6 +365,38 @@
       "verdict": "PASS"
     },
     {
+      "id": "season-to-the-max__5CozySQ1Roc_0172_439f90",
+      "phrase_label": "If you don't season to the max, it's underseasoned",
+      "expected_text": "season to the max",
+      "heard_text": "Season to the next.",
+      "overall": 92.3,
+      "clarity": 78.0,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.26,
+        "speech_p80_db": -15.4,
+        "lead_rms_db": -29.9,
+        "tail_mean_db": -26.4,
+        "tail_max_db": -15.3,
+        "trailing_silence_sec": 0.02,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.75,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 1
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
       "id": "little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6",
       "phrase_label": "Just a little bit of understanding",
       "expected_text": "Just a little bit of understanding,",
@@ -231,6 +455,38 @@
         "recall": 1.0,
         "precision": 0.5,
         "extra_leading": 2,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "olive-oil__2W06fwhSYPw_0614_fb4eaf",
+      "phrase_label": "A little bit of oil",
+      "expected_text": "Tiny bit of olive oil.",
+      "heard_text": "a bit of olive oil.",
+      "overall": 93.3,
+      "clarity": 81.0,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.66,
+        "speech_p80_db": -13.7,
+        "lead_rms_db": -32.0,
+        "tail_mean_db": -28.4,
+        "tail_max_db": -9.6,
+        "trailing_silence_sec": 0.06,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 0.8,
+        "precision": 1.0,
+        "extra_leading": 1,
         "extra_trailing": 0
       },
       "actions_taken": [],
@@ -365,6 +621,38 @@
       "verdict": "PASS"
     },
     {
+      "id": "olive-oil__5CozySQ1Roc_0290_cd7567",
+      "phrase_label": "A little bit of oil",
+      "expected_text": "a little olive oil,",
+      "heard_text": "A little olive oil.",
+      "overall": 95.9,
+      "clarity": 88.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 2.4,
+        "speech_p80_db": -14.7,
+        "lead_rms_db": -43.6,
+        "tail_mean_db": -31.0,
+        "tail_max_db": -21.2,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
       "id": "and-there-we-have-it__2W06fwhSYPw_0350_7651f0",
       "phrase_label": "And there we have it",
       "expected_text": "and there we have it.",
@@ -416,6 +704,38 @@
         "tail_mean_db": -29.4,
         "tail_max_db": -10.1,
         "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "removing-water-acidity__a0Q27_6l1bU_0074_fd5625",
+      "phrase_label": "By removing the water, we remove the acidity",
+      "expected_text": "remove the acidity",
+      "heard_text": "Remove the acidity.",
+      "overall": 96.4,
+      "clarity": 89.7,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.64,
+        "speech_p80_db": -13.5,
+        "lead_rms_db": -79.3,
+        "tail_mean_db": -49.3,
+        "tail_max_db": -39.0,
+        "trailing_silence_sec": 0.16,
         "trailing_spike": false,
         "leading_bleed": false,
         "loopability_score": 100.0,
@@ -527,57 +847,23 @@
       "verdict": "PASS"
     },
     {
-      "id": "there-we-are__2W06fwhSYPw_0064_209f4e",
-      "phrase_label": "There we are",
-      "expected_text": "There we are.",
-      "heard_text": "There we are.",
-      "overall": 97.4,
-      "clarity": 94.9,
-      "loopability": 97.2,
-      "memeability": 100.0,
-      "visual": 100.0,
-      "edge": {
-        "ok": true,
-        "duration_sec": 1.24,
-        "speech_p80_db": -17.3,
-        "lead_rms_db": -64.3,
-        "tail_mean_db": -54.3,
-        "tail_max_db": -45.9,
-        "trailing_silence_sec": 0.42,
-        "trailing_spike": false,
-        "leading_bleed": false,
-        "loopability_score": 97.2,
-        "edge_issues": [
-          "long_trailing_tail_0.42s"
-        ]
-      },
-      "match": {
-        "recall": 1.0,
-        "precision": 1.0,
-        "extra_leading": 0,
-        "extra_trailing": 0
-      },
-      "actions_taken": [],
-      "verdict": "PASS"
-    },
-    {
-      "id": "there-we-are__jIN-87ZbyLw_0034_840aa4",
-      "phrase_label": "There we are",
-      "expected_text": "There we are.",
-      "heard_text": "There we are.",
-      "overall": 97.4,
-      "clarity": 92.6,
+      "id": "olive-oil__jIN-87ZbyLw_0544_89a8df",
+      "phrase_label": "A little bit of oil",
+      "expected_text": "a little bit of olive oil.",
+      "heard_text": "A little bit of olive oil.",
+      "overall": 97.5,
+      "clarity": 96.0,
       "loopability": 100.0,
-      "memeability": 100.0,
+      "memeability": 95.7,
       "visual": 100.0,
       "edge": {
         "ok": true,
-        "duration_sec": 0.88,
-        "speech_p80_db": -17.9,
-        "lead_rms_db": -75.2,
-        "tail_mean_db": -41.0,
-        "tail_max_db": -26.8,
-        "trailing_silence_sec": 0.04,
+        "duration_sec": 6.04,
+        "speech_p80_db": -18.7,
+        "lead_rms_db": -44.5,
+        "tail_mean_db": -67.4,
+        "tail_max_db": -35.1,
+        "trailing_silence_sec": 0.12,
         "trailing_spike": false,
         "leading_bleed": false,
         "loopability_score": 100.0,
@@ -642,6 +928,38 @@
         "tail_mean_db": -42.0,
         "tail_max_db": -25.6,
         "trailing_silence_sec": 0.06,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "never-forget-that__5lMiyNUlxAw_0292_93b84a",
+      "phrase_label": "Never forget that",
+      "expected_text": "never forget",
+      "heard_text": "Never forget.",
+      "overall": 97.9,
+      "clarity": 94.1,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 0.68,
+        "speech_p80_db": -12.8,
+        "lead_rms_db": -69.2,
+        "tail_mean_db": -45.5,
+        "tail_max_db": -27.0,
+        "trailing_silence_sec": 0.1,
         "trailing_spike": false,
         "leading_bleed": false,
         "loopability_score": 100.0,
@@ -817,6 +1135,38 @@
       "verdict": "PASS"
     },
     {
+      "id": "gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22",
+      "phrase_label": "So eating it is optional",
+      "expected_text": "So eating it is optional.",
+      "heard_text": "So eating it is optional.",
+      "overall": 98.3,
+      "clarity": 95.2,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.38,
+        "speech_p80_db": -18.1,
+        "lead_rms_db": -52.0,
+        "tail_mean_db": -40.9,
+        "tail_max_db": -33.5,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
       "id": "little-bit-of-understanding__hAjd2f19A4s_0160_867000",
       "phrase_label": "Just a little bit of understanding",
       "expected_text": "So we understand what's happening,",
@@ -833,6 +1183,70 @@
         "lead_rms_db": -76.2,
         "tail_mean_db": -49.7,
         "tail_max_db": -32.9,
+        "trailing_silence_sec": 0.14,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "season-to-the-max__SucmIpub4tQ_0111_237af0",
+      "phrase_label": "If you don't season to the max, it's underseasoned",
+      "expected_text": "Season everything to the max.",
+      "heard_text": "Season everything to the max.",
+      "overall": 98.4,
+      "clarity": 95.4,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.72,
+        "speech_p80_db": -14.5,
+        "lead_rms_db": -77.9,
+        "tail_mean_db": -30.3,
+        "tail_max_db": -16.7,
+        "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__a0Q27_6l1bU_0701_474e5b",
+      "phrase_label": "There we are",
+      "expected_text": "There we are.",
+      "heard_text": "There we are.",
+      "overall": 98.4,
+      "clarity": 95.5,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.02,
+        "speech_p80_db": -16.4,
+        "lead_rms_db": -74.9,
+        "tail_mean_db": -51.4,
+        "tail_max_db": -37.5,
         "trailing_silence_sec": 0.14,
         "trailing_spike": false,
         "leading_bleed": false,
@@ -962,6 +1376,38 @@
         "tail_mean_db": -28.1,
         "tail_max_db": -20.1,
         "trailing_silence_sec": 0.04,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "there-we-are__5CozySQ1Roc_0510_193634",
+      "phrase_label": "There we are",
+      "expected_text": "And there we are,",
+      "heard_text": "And there we are.",
+      "overall": 98.8,
+      "clarity": 96.7,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.62,
+        "speech_p80_db": -14.9,
+        "lead_rms_db": -82.8,
+        "tail_mean_db": -55.2,
+        "tail_max_db": -43.0,
+        "trailing_silence_sec": 0.2,
         "trailing_spike": false,
         "leading_bleed": false,
         "loopability_score": 100.0,
@@ -1154,6 +1600,38 @@
         "tail_mean_db": -36.2,
         "tail_max_db": -28.0,
         "trailing_silence_sec": 0.02,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "olive-oil__5CozySQ1Roc_0485_938ce6",
+      "phrase_label": "A little bit of oil",
+      "expected_text": "A little bit of olive oil",
+      "heard_text": "A little bit of olive oil.",
+      "overall": 99.1,
+      "clarity": 97.4,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.54,
+        "speech_p80_db": -14.1,
+        "lead_rms_db": -78.0,
+        "tail_mean_db": -66.2,
+        "tail_max_db": -57.9,
+        "trailing_silence_sec": 0.2,
         "trailing_spike": false,
         "leading_bleed": false,
         "loopability_score": 100.0,
