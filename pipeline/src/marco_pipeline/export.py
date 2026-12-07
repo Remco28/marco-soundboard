@@ -302,7 +302,7 @@ def export_all(force: bool = False) -> dict[str, Any]:
                 "priority": lead.get("priority", "core"),
                 "variationCount": len(variations),
                 "reserveCount": reserve_counts.get(phrase_id, 0),
-                "bestQualityScore": variations[0]["qualityScore"],
+                "bestQualityScore": max(v["qualityScore"] for v in variations),
                 "defaultPoster": variations[0]["media"]["poster"],
                 "variations": variations,
             }

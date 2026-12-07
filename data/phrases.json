@@ -286,12 +286,15 @@
       "label": "Mother Nature is the true artist",
       "category": "Philosophy",
       "patterns": [
+        "mother nature is without question the true artist",
         "mother nature is the true artist",
+        "mother nature is a true artist",
+        "think about what mother nature created",
         "mother nature",
         "true artist"
       ],
       "pad_before": 0.15,
-      "pad_after": 0.85,
+      "pad_after": 0.65,
       "priority": "bonus"
     },
     {

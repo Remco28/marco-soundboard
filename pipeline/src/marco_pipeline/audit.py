@@ -242,25 +242,31 @@ def audit_clips(
                 clip_start = float(clip["start"])
                 clip_end = float(clip["end"])
 
-                # Fix 1: Extra trailing words caught in round-trip Whisper! Trim audio_end right after expected phrase!
-                if match["extra_trailing"] >= 1 and len(rt["words"]) > match["extra_trailing"]:
+                # Fix 1: Extra trailing words caught in round-trip Whisper!
+                # ONLY trim when full phrase recall >= 0.90 (so we never chop off a misheard final word!)
+                # and never trim earlier than raw_end + 0.06s.
+                raw_end_floor = float(clip.get("raw_end", clip_start + 0.5)) + 0.06
+                if (
+                    match["recall"] >= 0.90
+                    and match["extra_trailing"] >= 1
+                    and len(rt["words"]) > match["extra_trailing"]
+                ):
                     keep_count = len(rt["words"]) - match["extra_trailing"]
                     last_good_rel_end = rt["words"][keep_count - 1]["end"]
-                    new_audio_end = round(clip_start + last_good_rel_end + 0.08, 3)
+                    new_audio_end = round(max(raw_end_floor, clip_start + last_good_rel_end + 0.08), 3)
                     if new_audio_end < audio_end - 0.06 and new_audio_end > clip_start + 0.45:
                         clip["audio_end"] = new_audio_end
-                        # Also pull video end in so stare doesn't include next sentence
                         clip["end"] = round(min(clip_end, new_audio_end + 0.28), 3)
                         actions_taken.append(f"trimmed_trailing_words({audio_end:.2f}->{new_audio_end:.2f})")
 
-                # Fix 2: Trailing noise spike or long silent tail on exported MP3
+                # Fix 2: Trailing noise spike or long silent tail on exported MP3 (never clip raw_end!)
                 elif edge.get("trailing_spike") or edge.get("trailing_silence_sec", 0) > 0.35:
-                    trim_by = 0.14 if edge.get("trailing_spike") else max(0.12, edge["trailing_silence_sec"] - 0.18)
-                    new_audio_end = round(audio_end - trim_by, 3)
-                    if new_audio_end > clip_start + 0.45:
+                    trim_by = 0.12 if edge.get("trailing_spike") else max(0.10, edge["trailing_silence_sec"] - 0.18)
+                    new_audio_end = round(max(raw_end_floor, audio_end - trim_by), 3)
+                    if new_audio_end < audio_end - 0.04 and new_audio_end > clip_start + 0.45:
                         clip["audio_end"] = new_audio_end
-                        clip["end"] = round(min(clip_end, new_audio_end + 0.32), 3)
-                        actions_taken.append(f"trimmed_trailing_noise(-{trim_by:.2f}s)")
+                        clip["end"] = round(min(clip_end, new_audio_end + 0.30), 3)
+                        actions_taken.append(f"trimmed_trailing_noise(-{audio_end - new_audio_end:.2f}s)")
 
                 # Fix 3: Scene cut inside trailing video stare
                 if tail_cuts:
@@ -338,32 +344,77 @@ def audit_clips(
                 }
             )
 
-        # Apply per-phrase active cap (default 5): keep top N active, move valid extras to 'reserve'
-        # so all versions remain safely stored in data/clips.json for future use!
+        # Audio-first ordering, single-word demotion, and 5-take active cap (valid extras -> 'reserve')
         if auto_fix and max_active_per_phrase > 0:
             by_phrase: dict[str, list[dict[str, Any]]] = {}
             for c in clips:
                 if c.get("status", "keep") in ("starred", "keep"):
                     by_phrase.setdefault(c["phrase_id"], []).append(c)
             for pid, items in by_phrase.items():
-                if len(items) <= max_active_per_phrase:
-                    continue
-                # Sort by starred first, then audit overall / quality score descending
-                items.sort(
-                    key=lambda x: (
-                        0 if x.get("status") == "starred" else 1,
-                        -float(x.get("audit", {}).get("overall", x.get("quality", {}).get("quality_score", 0))),
+                # Rank cleanly by: no trailing spike > multi-word (if multi-word takes exist) > audit overall
+                has_multiword = any(len(normalize_phrase(x.get("spoken_text", ""))) > 1 for x in items)
+
+                def _rank_key(x: dict[str, Any]) -> tuple[int, int, float]:
+                    aud = x.get("audit") or {}
+                    issues = aud.get("issues") or []
+                    spiky = 1 if "trailing_noise_spike" in issues or "abrupt_hot_ending" in issues else 0
+                    single_frag = (
+                        1
+                        if has_multiword and len(normalize_phrase(x.get("spoken_text", ""))) <= 1
+                        else 0
                     )
-                )
-                # Ensure #1 is starred, top N stay active, rest move to 'reserve'
-                items[0]["status"] = "starred"
-                for extra in items[max_active_per_phrase:]:
-                    if extra.get("status") != "reserve":
-                        extra["status"] = "reserve"
-                        extra["notes"] = (
-                            extra.get("notes", "") + " [reserve: preserved beyond active cap]"
-                        ).strip()
-                        fixes_this_round += 1
+                    score = float(aud.get("overall", x.get("quality", {}).get("quality_score", 0)))
+                    return (spiky, single_frag, -score)
+
+                items.sort(key=_rank_key)
+
+                # Deduplicate cross-video reused footage (same phrase + >= 65% context overlap across videos)
+                kept_contexts: list[tuple[str, set[str]]] = []
+                deduped_active: list[dict[str, Any]] = []
+                for item in items:
+                    ctx_toks = set(normalize_phrase(item.get("context_text", "")))
+                    is_reused = False
+                    if len(ctx_toks) >= 6:
+                        for prev_vid, prev_toks in kept_contexts:
+                            if prev_vid != item["video_id"]:
+                                overlap = len(ctx_toks & prev_toks) / max(1, min(len(ctx_toks), len(prev_toks)))
+                                if overlap >= 0.65:
+                                    is_reused = True
+                                    break
+                    if is_reused:
+                        if item.get("status") != "reserve":
+                            item["status"] = "reserve"
+                            item["notes"] = (
+                                item.get("notes", "") + " [reserve: cross-video reused footage duplicate]"
+                            ).strip()
+                            fixes_this_round += 1
+                    else:
+                        kept_contexts.append((item["video_id"], ctx_toks))
+                        deduped_active.append(item)
+
+                # Re-star the single cleanest audio-first winner; demote stale stars on weaker takes
+                for idx, item in enumerate(deduped_active):
+                    if idx == 0:
+                        if item.get("status") != "starred":
+                            item["status"] = "starred"
+                    elif idx < max_active_per_phrase:
+                        # Demote single-word fragments into reserve if multi-word takes exist
+                        if has_multiword and len(normalize_phrase(item.get("spoken_text", ""))) <= 1:
+                            if item.get("status") != "reserve":
+                                item["status"] = "reserve"
+                                item["notes"] = (
+                                    item.get("notes", "") + " [reserve: single-word fragment]"
+                                ).strip()
+                                fixes_this_round += 1
+                        elif item.get("status") == "starred":
+                            item["status"] = "keep"
+                    else:
+                        if item.get("status") != "reserve":
+                            item["status"] = "reserve"
+                            item["notes"] = (
+                                item.get("notes", "") + " [reserve: preserved beyond active cap]"
+                            ).strip()
+                            fixes_this_round += 1
 
         CLIPS_FILE.write_text(json.dumps(clips_payload, indent=2) + "\n", encoding="utf-8")
         final_results = round_results

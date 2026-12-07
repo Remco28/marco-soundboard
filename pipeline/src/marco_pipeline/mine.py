@@ -111,12 +111,17 @@ def _flatten_words(transcript: dict[str, Any]) -> list[dict[str, Any]]:
             norm = normalize_token(w.get("word", ""))
             if not norm:
                 continue
+            w_start = float(w["start"])
+            w_end = float(w["end"])
+            # Guard against Whisper stretching a single word across long silent cooking pauses
+            if w_end - w_start > 2.2:
+                w_start = max(w_start, w_end - 0.75)
             flat.append(
                 {
                     "raw": w.get("word", "").strip(),
                     "norm": norm,
-                    "start": float(w["start"]),
-                    "end": float(w["end"]),
+                    "start": w_start,
+                    "end": w_end,
                     "prob": float(w.get("probability", 0.85)),
                     "seg_idx": seg_idx,
                     "seg_text": seg_text,
@@ -308,8 +313,15 @@ def _discover_bonus_gems(
                 continue
 
             sent_text = " ".join(w.get("word", "").strip() for w in sent).strip()
-            # Clean leading conjunctions/ellipsis-like fragments
+            # Clean leading conjunctions/ellipsis-like fragments and dangling clause endings
             if sent_text[0].islower() and not sent_text.lower().startswith(("it's", "that's", "you")):
+                continue
+            dangling_endings = (
+                "the", "a", "an", "for", "of", "to", "in", "on", "with", "and", "or", "but",
+                "is", "are", "was", "were", "very", "quite", "so", "for the simple",
+            )
+            cleaned_lower = sent_text.lower().rstrip(".,!?")
+            if any(cleaned_lower.endswith(" " + d) or cleaned_lower == d for d in dangling_endings):
                 continue
 
             slug_base = re.sub(r"[^a-z0-9]+", "-", sent_text.lower()).strip("-")[:36]
@@ -419,6 +431,8 @@ def mine_all(max_gems_per_video: int = 8) -> dict[str, Any]:
                     "video_title": meta["title"],
                     "video_channel": meta["channel"],
                     "video_url": meta["webpage_url"],
+                    "raw_start": h["raw_start"],
+                    "raw_end": h["raw_end"],
                     "start": h["start"],
                     "audio_end": h["audio_end"],
                     "end": h["end"],
@@ -455,6 +469,8 @@ def mine_all(max_gems_per_video: int = 8) -> dict[str, Any]:
                     "video_title": meta["title"],
                     "video_channel": meta["channel"],
                     "video_url": meta["webpage_url"],
+                    "raw_start": g["raw_start"],
+                    "raw_end": g["raw_end"],
                     "start": g["start"],
                     "audio_end": g["audio_end"],
                     "end": g["end"],
