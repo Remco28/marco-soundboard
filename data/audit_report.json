@@ -1,12 +1,12 @@
 {
   "rounds": 2,
-  "total_clips_audited": 56,
-  "total_auto_fixes": 39,
+  "total_clips_audited": 57,
+  "total_auto_fixes": 13,
   "summary": {
-    "pass": 53,
+    "pass": 54,
     "warn": 3,
     "review": 0,
-    "avg_overall": 96.6,
+    "avg_overall": 96.7,
     "avg_loopability": 99.4
   },
   "clips": [
@@ -1250,6 +1250,38 @@
         "tail_mean_db": -41.0,
         "tail_max_db": -35.6,
         "trailing_silence_sec": 0.06,
+        "trailing_spike": false,
+        "leading_bleed": false,
+        "loopability_score": 100.0,
+        "edge_issues": []
+      },
+      "match": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "extra_leading": 0,
+        "extra_trailing": 0
+      },
+      "actions_taken": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "and-there-we-have-it__5lMiyNUlxAw_0286_8bd355",
+      "phrase_label": "And there we have it",
+      "expected_text": "And there we have it,",
+      "heard_text": "And there we have it.",
+      "overall": 99.3,
+      "clarity": 97.9,
+      "loopability": 100.0,
+      "memeability": 100.0,
+      "visual": 100.0,
+      "edge": {
+        "ok": true,
+        "duration_sec": 1.16,
+        "speech_p80_db": -14.7,
+        "lead_rms_db": -83.9,
+        "tail_mean_db": -45.4,
+        "tail_max_db": -19.9,
+        "trailing_silence_sec": 0.08,
         "trailing_spike": false,
         "leading_bleed": false,
         "loopability_score": 100.0,

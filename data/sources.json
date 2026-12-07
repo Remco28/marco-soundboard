@@ -32,6 +32,13 @@
       "batch": 2,
       "enabled": true,
       "notes": "Batch 2 video 1"
+    },
+    {
+      "id": "5lMiyNUlxAw",
+      "url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "batch": 3,
+      "enabled": true,
+      "notes": "The secret to perfect pasta"
     }
   ]
 }

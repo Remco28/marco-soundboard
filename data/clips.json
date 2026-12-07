@@ -79,11 +79,56 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "keep",
       "notes": "",
       "audit": {
         "overall": 99.2,
         "clarity": 97.8,
+        "loopability": 100.0,
+        "memeability": 100.0,
+        "visual": 100.0,
+        "notification_ready": true,
+        "heard_text": "And there we have it.",
+        "issues": []
+      }
+    },
+    {
+      "id": "and-there-we-have-it__5lMiyNUlxAw_0286_8bd355",
+      "phrase_id": "and-there-we-have-it",
+      "phrase_label": "And there we have it",
+      "category": "Finish",
+      "priority": "core",
+      "matched_pattern": "and there we have it",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 286.18,
+      "raw_end": 287.12,
+      "start": 286.1,
+      "audio_end": 287.26,
+      "end": 287.67,
+      "duration": 1.57,
+      "audio_duration": 1.16,
+      "trim_reason": "tight_decay",
+      "spoken_text": "And there we have it,",
+      "context_text": "\u2026is there, and just fish with a bit of parmesan. And there we have it, a tagliatelle with a rago of beef, bolognese, very simple,\u2026",
+      "cleanup_preset": "gentle",
+      "quality": {
+        "quality_score": 98.7,
+        "whisper_confidence": 0.987,
+        "mean_volume_db": -19.4,
+        "max_volume_db": -5.3,
+        "dynamic_spread_db": 39.8,
+        "crest_factor_db": 14.1,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "starred",
+      "notes": "",
+      "audit": {
+        "overall": 99.3,
+        "clarity": 97.9,
         "loopability": 100.0,
         "memeability": 100.0,
         "visual": 100.0,
@@ -160,7 +205,7 @@
       "context_text": "\u2026within it. So we now pop that into the microwave. and there we have it. So there's the first stage of our aubergine caviar. So\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 95.3,
+        "quality_score": 95.5,
         "whisper_confidence": 0.826,
         "mean_volume_db": -29.9,
         "max_volume_db": -12.5,
@@ -230,6 +275,96 @@
       }
     },
     {
+      "id": "dont-be-mean__5lMiyNUlxAw_0013_c5930c",
+      "phrase_id": "dont-be-mean",
+      "phrase_label": "Meanness & Generosity",
+      "category": "Philosophy",
+      "priority": "core",
+      "matched_pattern": "be generous",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 13.26,
+      "raw_end": 13.98,
+      "start": 13.18,
+      "audio_end": 14.2,
+      "end": 14.53,
+      "duration": 1.35,
+      "audio_duration": 1.02,
+      "trim_reason": "tight_decay",
+      "spoken_text": "be generous.",
+      "context_text": "\u2026a generous amount of salt, no need for olive oil, be generous. Right, why waste time making pasta? In the kitchen put\u2026",
+      "cleanup_preset": "gentle",
+      "quality": {
+        "quality_score": 97.2,
+        "whisper_confidence": 0.967,
+        "mean_volume_db": -20.0,
+        "max_volume_db": -5.8,
+        "dynamic_spread_db": 26.3,
+        "crest_factor_db": 14.2,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "reserve",
+      "notes": "[reserve: preserved beyond active cap]",
+      "audit": {
+        "overall": 96.6,
+        "clarity": 90.2,
+        "loopability": 100.0,
+        "memeability": 100.0,
+        "visual": 100.0,
+        "notification_ready": true,
+        "heard_text": "Be Generous.",
+        "issues": []
+      }
+    },
+    {
+      "id": "dont-be-mean__5lMiyNUlxAw_0148_43447b",
+      "phrase_id": "dont-be-mean",
+      "phrase_label": "Meanness & Generosity",
+      "category": "Philosophy",
+      "priority": "core",
+      "matched_pattern": "don't be shy don't be mean",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 148.18,
+      "raw_end": 150.7,
+      "start": 148.2,
+      "audio_end": 150.84,
+      "end": 150.92,
+      "duration": 2.72,
+      "audio_duration": 2.64,
+      "trim_reason": "tight_decay",
+      "spoken_text": "don't be shy don't be mean",
+      "context_text": "\u2026basil you use lots of tomatoes use lots of basil don't be shy don't be mean you'll see the difference the intensity of flavor you could\u2026",
+      "cleanup_preset": "gentle",
+      "quality": {
+        "quality_score": 98.4,
+        "whisper_confidence": 0.957,
+        "mean_volume_db": -25.2,
+        "max_volume_db": -5.9,
+        "dynamic_spread_db": 32.0,
+        "crest_factor_db": 19.3,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "reserve",
+      "notes": "[reserve: cross-video reused footage duplicate]",
+      "audit": {
+        "overall": 98.9,
+        "clarity": 96.8,
+        "loopability": 100.0,
+        "memeability": 100.0,
+        "visual": 100.0,
+        "notification_ready": true,
+        "heard_text": "Don't be shy, don't be mean.",
+        "issues": []
+      }
+    },
+    {
       "id": "dont-be-mean__hAjd2f19A4s_0466_e37e6f",
       "phrase_id": "dont-be-mean",
       "phrase_label": "Meanness & Generosity",
@@ -252,7 +387,7 @@
       "context_text": "\u2026a generous amount of salt. No need for olive oil. Be generous. Okay in with the them. But by doing that you\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 96.7,
+        "quality_score": 97.0,
         "whisper_confidence": 0.978,
         "mean_volume_db": -19.3,
         "max_volume_db": -5.8,
@@ -342,7 +477,7 @@
       "context_text": "\u2026I give you that sense of occasion. It's very simple. By being generous. Generosity should be your presentation. There's nothing worse than meanness\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 96.8,
+        "quality_score": 96.1,
         "whisper_confidence": 0.973,
         "mean_volume_db": -26.2,
         "max_volume_db": -13.4,
@@ -522,7 +657,7 @@
       "context_text": "\u2026just to finish, some more salt and fresh herbs and be generous like they are in the south of France. So there\u2026",
       "cleanup_preset": "kitchen_heavy",
       "quality": {
-        "quality_score": 54.8,
+        "quality_score": 66.2,
         "whisper_confidence": 0.957,
         "mean_volume_db": -22.3,
         "max_volume_db": -12.5,
@@ -618,7 +753,7 @@
       "context_text": "\u2026Question why you do things. Why do we do them? It's all about the eating at the end of the day. The next stage is is add the herbs, thyme and\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 80.5,
+        "quality_score": 80.4,
         "whisper_confidence": 0.993,
         "mean_volume_db": -30.9,
         "max_volume_db": -10.0,
@@ -890,7 +1025,7 @@
       "context_text": "\u2026there to do is to make it taste more delicious. It's as simple as that. And chefs may think they're artists. And the truth is,\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 96.8,
+        "quality_score": 94.3,
         "whisper_confidence": 0.901,
         "mean_volume_db": -28.7,
         "max_volume_db": -12.1,
@@ -1095,6 +1230,53 @@
       }
     },
     {
+      "id": "its-simple__5lMiyNUlxAw_0291_72046a",
+      "phrase_id": "its-simple",
+      "phrase_label": "It's simple",
+      "category": "Simplicity",
+      "priority": "core",
+      "matched_pattern": "very simple",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 291.48,
+      "raw_end": 292.08,
+      "start": 291.4,
+      "audio_end": 292.22,
+      "end": 292.63,
+      "duration": 1.23,
+      "audio_duration": 0.82,
+      "trim_reason": "tight_decay",
+      "spoken_text": "very simple,",
+      "context_text": "\u2026have it, a tagliatelle with a rago of beef, bolognese, very simple, but never forget not too much sauce working through, working\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 74.7,
+        "whisper_confidence": 0.99,
+        "mean_volume_db": -29.4,
+        "max_volume_db": -11.9,
+        "dynamic_spread_db": 29.5,
+        "crest_factor_db": 17.5,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 25.6]",
+      "audit": {
+        "overall": 65.2,
+        "clarity": 25.6,
+        "loopability": 100.0,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "Face it.",
+        "issues": [
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
       "id": "its-simple__jIN-87ZbyLw_0023_197dba",
       "phrase_id": "its-simple",
       "phrase_label": "It's simple",
@@ -1230,6 +1412,53 @@
       }
     },
     {
+      "id": "little-bit-of-understanding__5lMiyNUlxAw_0000_083339",
+      "phrase_id": "little-bit-of-understanding",
+      "phrase_label": "Just a little bit of understanding",
+      "category": "Philosophy",
+      "priority": "core",
+      "matched_pattern": "all it takes is a little bit of understanding",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 0.0,
+      "raw_end": 2.04,
+      "start": 0.0,
+      "audio_end": 2.24,
+      "end": 2.32,
+      "duration": 2.32,
+      "audio_duration": 2.24,
+      "trim_reason": "tight_decay",
+      "spoken_text": "All it takes is a little bit of understanding",
+      "context_text": "All it takes is a little bit of understanding to make the most delicious food. The secret when you\u2026",
+      "cleanup_preset": "gentle",
+      "quality": {
+        "quality_score": 88.4,
+        "whisper_confidence": 0.934,
+        "mean_volume_db": -21.5,
+        "max_volume_db": -5.6,
+        "dynamic_spread_db": 30.7,
+        "crest_factor_db": 15.9,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "reserve",
+      "notes": "[reserve: cross-video reused footage duplicate]",
+      "audit": {
+        "overall": 83.9,
+        "clarity": 79.1,
+        "loopability": 100.0,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "Which takes us a little bit of understanding.",
+        "issues": [
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
       "id": "little-bit-of-understanding__hAjd2f19A4s_0160_867000",
       "phrase_id": "little-bit-of-understanding",
       "phrase_label": "Just a little bit of understanding",
@@ -1342,7 +1571,7 @@
       "context_text": "\u2026artist in the kitchen? Well, let me give you some understanding. A cook who works with his hands is a laborer,\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 92.1,
+        "quality_score": 91.0,
         "whisper_confidence": 0.999,
         "mean_volume_db": -25.4,
         "max_volume_db": -12.3,
@@ -1569,7 +1798,7 @@
       "context_text": "\u2026step is just to remove the skin. Into the water. Perfection is lots of little things are well. Even down to peeling something. The truth is, I look\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 94.9,
+        "quality_score": 93.8,
         "whisper_confidence": 0.875,
         "mean_volume_db": -27.3,
         "max_volume_db": -13.2,
@@ -1704,7 +1933,7 @@
       "context_text": "\u2026caviar, let's remove the nose, and let's skin the aubergine. There we are. Just follow the line, there's always going to be a\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 97.2,
+        "quality_score": 97.5,
         "whisper_confidence": 0.98,
         "mean_volume_db": -37.4,
         "max_volume_db": -18.9,
@@ -1841,7 +2070,7 @@
       "context_text": "\u2026choice. So add the cheese and mix the two together. There we are. And with the last bit of the cheese, mix the\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 77.2,
+        "quality_score": 94.8,
         "whisper_confidence": 0.976,
         "mean_volume_db": -39.9,
         "max_volume_db": -24.2,
@@ -1911,6 +2140,53 @@
       }
     },
     {
+      "id": "there-we-are__5lMiyNUlxAw_0158_0c91b4",
+      "phrase_id": "there-we-are",
+      "phrase_label": "There we are",
+      "category": "Finish",
+      "priority": "core",
+      "matched_pattern": "there we are",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 158.14,
+      "raw_end": 160.4,
+      "start": 158.06,
+      "audio_end": 160.46,
+      "end": 160.76,
+      "duration": 2.7,
+      "audio_duration": 2.48,
+      "trim_reason": "tight_decay",
+      "spoken_text": "There we are.",
+      "context_text": "\u2026you could be blindfolded and you know what you're eating. There we are. Season your water very well, no need for olive oil,\u2026",
+      "cleanup_preset": "gentle",
+      "quality": {
+        "quality_score": 92.4,
+        "whisper_confidence": 0.878,
+        "mean_volume_db": -34.0,
+        "max_volume_db": -10.7,
+        "dynamic_spread_db": 29.1,
+        "crest_factor_db": 23.3,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio; Quiet source (will boost)"
+      },
+      "status": "reserve",
+      "notes": "[reserve: preserved beyond active cap]",
+      "audit": {
+        "overall": 91.6,
+        "clarity": 97.5,
+        "loopability": 75.0,
+        "memeability": 100.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "There we are.",
+        "issues": [
+          "long_trailing_tail_1.64s"
+        ]
+      }
+    },
+    {
       "id": "there-we-are__2W06fwhSYPw_0439_80df4a",
       "phrase_id": "there-we-are",
       "phrase_label": "There we are",
@@ -1933,7 +2209,7 @@
       "context_text": "\u2026are, upside down. So there's our aubergines. Into the dish. There we are. Little seasoning. thing. Now the aubergine caviar. Can you see\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 82.9,
+        "quality_score": 91.9,
         "whisper_confidence": 0.928,
         "mean_volume_db": -44.4,
         "max_volume_db": -25.8,
@@ -1981,7 +2257,7 @@
       "context_text": "\u2026to crisp and the crust then you know it's ready. There we are. So there we have it, baked aubergine niswas. And just\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 94.2,
+        "quality_score": 91.3,
         "whisper_confidence": 0.825,
         "mean_volume_db": -27.7,
         "max_volume_db": -12.3,
@@ -2026,7 +2302,7 @@
       "context_text": "\u2026grate them. And the same again, grate the garlic. So there we are. So you may ask why do I grate the garlic.\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 85.3,
+        "quality_score": 89.1,
         "whisper_confidence": 0.958,
         "mean_volume_db": -22.9,
         "max_volume_db": -6.0,
@@ -2118,7 +2394,7 @@
       "context_text": "\u2026Use them in a stock. make a soup, they're delicious. There we are. So that is our sorry hearts. The next step is\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 83.6,
+        "quality_score": 88.1,
         "whisper_confidence": 0.847,
         "mean_volume_db": -46.0,
         "max_volume_db": -25.5,
@@ -2165,7 +2441,7 @@
       "context_text": "\u2026more pepper, a bit more salt, a bit more Then, there we are. Just once again made with the natural juices. No need\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 83.3,
+        "quality_score": 87.3,
         "whisper_confidence": 0.74,
         "mean_volume_db": -36.7,
         "max_volume_db": -13.2,
@@ -2212,7 +2488,7 @@
       "context_text": "\u2026people, not tease them. Not show off to them. Right, there we are. Just take that away. So the next thing we do,\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 72.5,
+        "quality_score": 86.6,
         "whisper_confidence": 0.995,
         "mean_volume_db": -46.0,
         "max_volume_db": -26.2,
@@ -2259,7 +2535,7 @@
       "context_text": "\u2026technical ability. Just a little bit of understanding, that's all. There we are. And again, just a little bit of parsley. Just to\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 70.6,
+        "quality_score": 84.9,
         "whisper_confidence": 0.872,
         "mean_volume_db": -47.7,
         "max_volume_db": -28.6,
@@ -2306,7 +2582,7 @@
       "context_text": "\u2026just having to brown. We're talking 60 seconds, 90 seconds. There we are, upside down. So there's our aubergines. Into the dish. There\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 66.1,
+        "quality_score": 80.8,
         "whisper_confidence": 0.589,
         "mean_volume_db": -38.8,
         "max_volume_db": -17.6,
@@ -2447,7 +2723,7 @@
       "context_text": "\u2026peel, they're rather clumsy, they lose the natural shape. So think about the job in hand. Think about what Mother Nature you created. One of the\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 95.0,
+        "quality_score": 98.5,
         "whisper_confidence": 0.983,
         "mean_volume_db": -24.3,
         "max_volume_db": -13.1,
@@ -2717,7 +2993,7 @@
       "context_text": "\u2026So think about the job in hand. Think about what Mother Nature you created. One of the secrets when it comes to\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 83.2,
+        "quality_score": 73.1,
         "whisper_confidence": 0.838,
         "mean_volume_db": -22.2,
         "max_volume_db": -13.2,
@@ -2812,7 +3088,7 @@
       "context_text": "\u2026And take our juicers and celery, a tiny bit of olive oil, and just a tiny bit of butter. In with your\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 73.2,
+        "quality_score": 98.2,
         "whisper_confidence": 0.963,
         "mean_volume_db": -25.4,
         "max_volume_db": -13.2,
@@ -2860,7 +3136,7 @@
       "context_text": "\u2026a little garlic. Okay. And a few little drops of olive oil, just mix it up, again it's about concentrating in the\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 72.3,
+        "quality_score": 98.1,
         "whisper_confidence": 0.967,
         "mean_volume_db": -31.9,
         "max_volume_db": -12.6,
@@ -2881,6 +3157,102 @@
         "heard_text": "on the phone.",
         "issues": [
           "abrupt_hot_ending",
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
+      "id": "olive-oil__5lMiyNUlxAw_0125_778697",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 125.54,
+      "raw_end": 126.28,
+      "start": 125.56,
+      "audio_end": 126.34,
+      "end": 126.64,
+      "duration": 1.08,
+      "audio_duration": 0.86,
+      "trim_reason": "tight_decay",
+      "spoken_text": "olive oil,",
+      "context_text": "\u2026Work your pasta through the sauce, right, time bit of olive oil, don't worry about a when you have pasta pomodoro with\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 75.6,
+        "whisper_confidence": 0.996,
+        "mean_volume_db": -22.1,
+        "max_volume_db": -6.2,
+        "dynamic_spread_db": 33.2,
+        "crest_factor_db": 15.9,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 22.7]",
+      "audit": {
+        "overall": 63.8,
+        "clarity": 22.7,
+        "loopability": 98.8,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "All in all.",
+        "issues": [
+          "long_trailing_tail_0.38s",
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
+      "id": "olive-oil__5lMiyNUlxAw_0168_5ec72e",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 168.4,
+      "raw_end": 169.14,
+      "start": 168.42,
+      "audio_end": 169.2,
+      "end": 169.49,
+      "duration": 1.07,
+      "audio_duration": 0.86,
+      "trim_reason": "tight_decay",
+      "spoken_text": "olive oil,",
+      "context_text": "\u2026we are. Season your water very well, no need for olive oil, pasta, fill, stir, in with your ragu. So you can\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 77.4,
+        "whisper_confidence": 0.994,
+        "mean_volume_db": -31.6,
+        "max_volume_db": -13.5,
+        "dynamic_spread_db": 27.9,
+        "crest_factor_db": 18.1,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio; Quiet source (will boost)"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 31.6]",
+      "audit": {
+        "overall": 66.7,
+        "clarity": 31.6,
+        "loopability": 98.0,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "I'll leave all.",
+        "issues": [
+          "long_trailing_tail_0.4s",
           "low_phrase_match"
         ]
       }
@@ -2908,7 +3280,7 @@
       "context_text": "\u2026your pasta through the sauce, right. A tiny bit of olive oil, don't worry about a bit of parmesan on the edge\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 75.7,
+        "quality_score": 97.3,
         "whisper_confidence": 0.997,
         "mean_volume_db": -21.7,
         "max_volume_db": -6.2,
@@ -2927,6 +3299,53 @@
         "visual": 100.0,
         "notification_ready": false,
         "heard_text": "All in all.",
+        "issues": [
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
+      "id": "olive-oil__5lMiyNUlxAw_0012_9db463",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 12.12,
+      "raw_end": 12.7,
+      "start": 12.14,
+      "audio_end": 12.92,
+      "end": 12.92,
+      "duration": 0.78,
+      "audio_duration": 0.78,
+      "trim_reason": "cut_before_trailing_transient+cut_before_scene_change",
+      "spoken_text": "olive oil,",
+      "context_text": "\u2026water with a generous amount of salt, no need for olive oil, be generous. Right, why waste time making pasta? In the\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 76.6,
+        "whisper_confidence": 0.991,
+        "mean_volume_db": -22.3,
+        "max_volume_db": -6.0,
+        "dynamic_spread_db": 28.5,
+        "crest_factor_db": 16.3,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 28.5]",
+      "audit": {
+        "overall": 66.2,
+        "clarity": 28.5,
+        "loopability": 100.0,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "I'll leave it all.",
         "issues": [
           "low_phrase_match"
         ]
@@ -2955,7 +3374,7 @@
       "context_text": "\u2026aubergine caviar. So you can see the plastic, all the olive oil, the seasoning has been dragged inside the aubergine. So Allow\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 75.0,
+        "quality_score": 95.5,
         "whisper_confidence": 0.987,
         "mean_volume_db": -27.9,
         "max_volume_db": -12.6,
@@ -3002,7 +3421,7 @@
       "context_text": "\u2026aubergine caviar? The flesh from the aubergines, a little garlic, olive oil, a little lemon juice, salt. Cook in the microwave for\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 75.5,
+        "quality_score": 94.9,
         "whisper_confidence": 0.99,
         "mean_volume_db": -24.6,
         "max_volume_db": -12.5,
@@ -3049,7 +3468,7 @@
       "context_text": "\u2026aubergine, just chiffonage our basil, and you'll see think pepper, olive oil, fresh tomato sauce, which you saw me make in the\u2026",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 93.1,
+        "quality_score": 93.4,
         "whisper_confidence": 0.887,
         "mean_volume_db": -30.0,
         "max_volume_db": -12.5,
@@ -3094,7 +3513,7 @@
       "context_text": "\u2026Now pomodoro it's very simple. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real technical ability yet required. What it takes\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 75.2,
+        "quality_score": 93.9,
         "whisper_confidence": 0.974,
         "mean_volume_db": -22.6,
         "max_volume_db": -6.1,
@@ -3113,6 +3532,101 @@
         "visual": 100.0,
         "notification_ready": false,
         "heard_text": "I'll leave you alone.",
+        "issues": [
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
+      "id": "olive-oil__5lMiyNUlxAw_0297_075e0c",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 297.48,
+      "raw_end": 297.86,
+      "start": 297.5,
+      "audio_end": 298.08,
+      "end": 298.11,
+      "duration": 0.61,
+      "audio_duration": 0.58,
+      "trim_reason": "cut_before_trailing_transient",
+      "spoken_text": "olive oil,",
+      "context_text": "\u2026sauce working through, working through, working through a bit of olive oil, a bit of parmesan, a bit of olive oil, a\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 67.9,
+        "whisper_confidence": 0.975,
+        "mean_volume_db": -29.1,
+        "max_volume_db": -14.2,
+        "dynamic_spread_db": 24.4,
+        "crest_factor_db": 14.9,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 17.1]",
+      "audit": {
+        "overall": 54.7,
+        "clarity": 17.1,
+        "loopability": 100.0,
+        "memeability": 35.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "All evil.",
+        "issues": [
+          "very_short",
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
+      "id": "olive-oil__5lMiyNUlxAw_0275_d5ef89",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 275.3,
+      "raw_end": 275.8,
+      "start": 275.32,
+      "audio_end": 276.16,
+      "end": 276.35,
+      "duration": 1.03,
+      "audio_duration": 0.84,
+      "trim_reason": "cut_before_trailing_transient",
+      "spoken_text": "olive oil,",
+      "context_text": "\u2026what we do now is work. OK. A bit of olive oil, a bit of sea is there, and just fish with\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 72.9,
+        "whisper_confidence": 0.958,
+        "mean_volume_db": -34.1,
+        "max_volume_db": -12.5,
+        "dynamic_spread_db": 23.8,
+        "crest_factor_db": 21.6,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio; Quiet source (will boost)"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 20.0]",
+      "audit": {
+        "overall": 63.2,
+        "clarity": 20.0,
+        "loopability": 100.0,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "Probably go.",
         "issues": [
           "low_phrase_match"
         ]
@@ -3141,7 +3655,7 @@
       "context_text": "\u2026Now let's get started with the cooking. In with the olive oil, the onions and the garlic. What we do is just\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 68.4,
+        "quality_score": 89.0,
         "whisper_confidence": 0.993,
         "mean_volume_db": -22.6,
         "max_volume_db": -6.1,
@@ -3189,7 +3703,7 @@
       "context_text": "\u2026water with a generous amount of salt. No need for olive oil. Be generous. Okay in with the them. But by doing\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 69.3,
+        "quality_score": 88.9,
         "whisper_confidence": 0.984,
         "mean_volume_db": -20.7,
         "max_volume_db": -6.1,
@@ -3262,6 +3776,53 @@
       }
     },
     {
+      "id": "olive-oil__5lMiyNUlxAw_0247_0d2594",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 247.66,
+      "raw_end": 248.28,
+      "start": 247.68,
+      "audio_end": 248.4,
+      "end": 248.83,
+      "duration": 1.15,
+      "audio_duration": 0.72,
+      "trim_reason": "cut_before_trailing_transient",
+      "spoken_text": "olive oil.",
+      "context_text": "\u2026really important. So drain the pasta. A tiny bit of olive oil. So, what we do now is work. OK. A bit\u2026",
+      "cleanup_preset": "standard",
+      "quality": {
+        "quality_score": 72.5,
+        "whisper_confidence": 0.923,
+        "mean_volume_db": -36.5,
+        "max_volume_db": -16.4,
+        "dynamic_spread_db": 18.8,
+        "crest_factor_db": 20.1,
+        "suggested_preset": "gentle",
+        "audio_notes": "Clean studio/voice audio; Quiet source (will boost)"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 24.7]",
+      "audit": {
+        "overall": 64.9,
+        "clarity": 24.7,
+        "loopability": 100.0,
+        "memeability": 65.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "I'm gonna go.",
+        "issues": [
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
       "id": "olive-oil__jIN-87ZbyLw_0296_d4dcf5",
       "phrase_id": "olive-oil",
       "phrase_label": "Olive oil",
@@ -3284,7 +3845,7 @@
       "context_text": "\u2026So there we have them, sous vide 'ed with the olive oil, lemon juice, a little crystal salt. Poached for about 30\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 64.7,
+        "quality_score": 80.7,
         "whisper_confidence": 0.991,
         "mean_volume_db": -21.8,
         "max_volume_db": -13.1,
@@ -3332,7 +3893,7 @@
       "context_text": "\u2026be delicious, but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts,\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 65.1,
+        "quality_score": 80.4,
         "whisper_confidence": 0.997,
         "mean_volume_db": -25.2,
         "max_volume_db": -13.0,
@@ -3380,7 +3941,7 @@
       "context_text": "\u2026simple as that. So there's our aubergines. Tiny bit of olive oil. Okay, now we take two to one, breadcrumbs and hard\u2026",
       "cleanup_preset": "standard",
       "quality": {
-        "quality_score": 63.8,
+        "quality_score": 78.4,
         "whisper_confidence": 0.994,
         "mean_volume_db": -23.6,
         "max_volume_db": -12.5,
@@ -3399,6 +3960,54 @@
         "visual": 100.0,
         "notification_ready": false,
         "heard_text": "All in all.",
+        "issues": [
+          "very_short",
+          "low_phrase_match"
+        ]
+      }
+    },
+    {
+      "id": "olive-oil__5lMiyNUlxAw_0298_3ea037",
+      "phrase_id": "olive-oil",
+      "phrase_label": "Olive oil",
+      "category": "Ingredients",
+      "priority": "bonus",
+      "matched_pattern": "olive oil",
+      "video_id": "5lMiyNUlxAw",
+      "video_title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "video_channel": "BBC Maestro",
+      "video_url": "https://www.youtube.com/watch?v=5lMiyNUlxAw",
+      "raw_start": 298.84,
+      "raw_end": 299.08,
+      "start": 298.86,
+      "audio_end": 299.22,
+      "end": 299.3,
+      "duration": 0.44,
+      "audio_duration": 0.36,
+      "trim_reason": "cut_at_local_trough",
+      "spoken_text": "olive oil,",
+      "context_text": "\u2026of olive oil, a bit of parmesan, a bit of olive oil, a bit of parmesan, keep on working it then you'll\u2026",
+      "cleanup_preset": "kitchen_heavy",
+      "quality": {
+        "quality_score": 63.0,
+        "whisper_confidence": 0.955,
+        "mean_volume_db": -41.2,
+        "max_volume_db": -26.4,
+        "dynamic_spread_db": 6.9,
+        "crest_factor_db": 14.8,
+        "suggested_preset": "kitchen_heavy",
+        "audio_notes": "High background noise/sizzle; Quiet source (will boost)"
+      },
+      "status": "cut",
+      "notes": "[auto-cut: low round-trip clarity 29.2]",
+      "audit": {
+        "overall": 59.0,
+        "clarity": 29.2,
+        "loopability": 100.0,
+        "memeability": 35.0,
+        "visual": 100.0,
+        "notification_ready": false,
+        "heard_text": "Stop it.",
         "issues": [
           "very_short",
           "low_phrase_match"
@@ -3746,7 +4355,7 @@
       "context_text": "to peeling something. The truth is, I look at peeling as an art form. Whether you're",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 95.4,
+        "quality_score": 96.2,
         "whisper_confidence": 0.956,
         "mean_volume_db": -27.9,
         "max_volume_db": -13.0,
@@ -3881,7 +4490,7 @@
       "context_text": "There's something rather beautiful about reconstructing.",
       "cleanup_preset": "gentle",
       "quality": {
-        "quality_score": 98.8,
+        "quality_score": 98.9,
         "whisper_confidence": 0.989,
         "mean_volume_db": -26.4,
         "max_volume_db": -12.9,

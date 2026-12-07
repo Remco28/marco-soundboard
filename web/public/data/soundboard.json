@@ -3,8 +3,8 @@
   "subtitle": "The choice is yours.",
   "stats": {
     "phraseCount": 26,
-    "clipCount": 56,
-    "sourceVideoCount": 4
+    "clipCount": 57,
+    "sourceVideoCount": 5
   },
   "categories": [
     "Choice",
@@ -27,6 +27,12 @@
       "title": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
       "channel": "BBC Maestro",
       "url": "https://www.youtube.com/watch?v=jIN-87ZbyLw"
+    },
+    {
+      "id": "5lMiyNUlxAw",
+      "title": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+      "channel": "BBC Maestro",
+      "url": "https://www.youtube.com/watch?v=5lMiyNUlxAw"
     },
     {
       "id": "hAjd2f19A4s",
@@ -432,7 +438,7 @@
       "category": "Philosophy",
       "priority": "core",
       "variationCount": 5,
-      "reserveCount": 2,
+      "reserveCount": 4,
       "bestQualityScore": 99.1,
       "defaultPoster": "media/posters/dont-be-mean__SucmIpub4tQ_0414_f95518.jpg",
       "variations": [
@@ -619,12 +625,206 @@
       ]
     },
     {
+      "id": "and-there-we-have-it",
+      "label": "And there we have it",
+      "category": "Finish",
+      "priority": "core",
+      "variationCount": 5,
+      "reserveCount": 0,
+      "bestQualityScore": 98.8,
+      "defaultPoster": "media/posters/and-there-we-have-it__5lMiyNUlxAw_0286_8bd355.jpg",
+      "variations": [
+        {
+          "id": "and-there-we-have-it__5lMiyNUlxAw_0286_8bd355",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "And there we have it,",
+          "contextText": "\u2026is there, and just fish with a bit of parmesan. And there we have it, a tagliatelle with a rago of beef, bolognese, very simple,\u2026",
+          "start": 286.1,
+          "audioEnd": 287.26,
+          "end": 287.67,
+          "duration": 1.57,
+          "audioDuration": 1.16,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.7,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 99.3,
+            "clarity": 97.9,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "And there we have it.",
+            "issues": []
+          },
+          "videoId": "5lMiyNUlxAw",
+          "videoTitle": "The secret to perfect pasta with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=5lMiyNUlxAw&t=286s",
+          "media": {
+            "audio": "media/audio/and-there-we-have-it__5lMiyNUlxAw_0286_8bd355.mp3",
+            "ringtone": "media/ringtones/and-there-we-have-it__5lMiyNUlxAw_0286_8bd355.m4r",
+            "video": "media/video/and-there-we-have-it__5lMiyNUlxAw_0286_8bd355.mp4",
+            "poster": "media/posters/and-there-we-have-it__5lMiyNUlxAw_0286_8bd355.jpg"
+          }
+        },
+        {
+          "id": "and-there-we-have-it__2W06fwhSYPw_0692_a325fa",
+          "takeNumber": 2,
+          "status": "keep",
+          "spokenText": "there we have it,",
+          "contextText": "\u2026crust then you know it's ready. There we are. So there we have it, baked aubergine niswas. And just to finish, some more salt\u2026",
+          "start": 692.12,
+          "audioEnd": 693.26,
+          "end": 693.48,
+          "duration": 1.36,
+          "audioDuration": 1.14,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.8,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 98.9,
+            "clarity": 96.9,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "There we have it.",
+            "issues": []
+          },
+          "videoId": "2W06fwhSYPw",
+          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=692s",
+          "media": {
+            "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.mp3",
+            "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.m4r",
+            "video": "media/video/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.mp4",
+            "poster": "media/posters/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.jpg"
+          }
+        },
+        {
+          "id": "and-there-we-have-it__jIN-87ZbyLw_0550_5856a2",
+          "takeNumber": 3,
+          "status": "keep",
+          "spokenText": "And there we have it,",
+          "contextText": "\u2026but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts, with a scent of Madeira.\u2026",
+          "start": 550.66,
+          "audioEnd": 552.28,
+          "end": 552.67,
+          "duration": 2.01,
+          "audioDuration": 1.62,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.7,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 99.2,
+            "clarity": 97.8,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "And there we have it.",
+            "issues": []
+          },
+          "videoId": "jIN-87ZbyLw",
+          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=550s",
+          "media": {
+            "audio": "media/audio/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.mp3",
+            "ringtone": "media/ringtones/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.m4r",
+            "video": "media/video/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.mp4",
+            "poster": "media/posters/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.jpg"
+          }
+        },
+        {
+          "id": "and-there-we-have-it__2W06fwhSYPw_0719_0b95d9",
+          "takeNumber": 4,
+          "status": "keep",
+          "spokenText": "there we have it.",
+          "contextText": "\u2026generous like they are in the south of France. So there we have it. Baked aubergine, Nisswhales. Delicious. If you'd like to serve a\u2026",
+          "start": 719.08,
+          "audioEnd": 722.76,
+          "end": 723.17,
+          "duration": 4.09,
+          "audioDuration": 3.68,
+          "cleanupPreset": "gentle",
+          "qualityScore": 97.6,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 98.1,
+            "clarity": 94.5,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "So there we have it.",
+            "issues": []
+          },
+          "videoId": "2W06fwhSYPw",
+          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=719s",
+          "media": {
+            "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.mp3",
+            "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.m4r",
+            "video": "media/video/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.mp4",
+            "poster": "media/posters/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.jpg"
+          }
+        },
+        {
+          "id": "and-there-we-have-it__2W06fwhSYPw_0350_7651f0",
+          "takeNumber": 5,
+          "status": "keep",
+          "spokenText": "and there we have it.",
+          "contextText": "\u2026within it. So we now pop that into the microwave. and there we have it. So there's the first stage of our aubergine caviar. So\u2026",
+          "start": 350.86,
+          "audioEnd": 353.76,
+          "end": 354.06,
+          "duration": 3.2,
+          "audioDuration": 2.9,
+          "cleanupPreset": "gentle",
+          "qualityScore": 95.5,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 96.0,
+            "clarity": 98.5,
+            "loopability": 88.4,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "And there we have it.",
+            "issues": [
+              "long_trailing_tail_0.64s"
+            ]
+          },
+          "videoId": "2W06fwhSYPw",
+          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=350s",
+          "media": {
+            "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.mp3",
+            "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.m4r",
+            "video": "media/video/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.mp4",
+            "poster": "media/posters/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.jpg"
+          }
+        }
+      ]
+    },
+    {
       "id": "there-we-are",
       "label": "There we are",
       "category": "Finish",
       "priority": "core",
       "variationCount": 5,
-      "reserveCount": 5,
+      "reserveCount": 6,
       "bestQualityScore": 98.6,
       "defaultPoster": "media/posters/there-we-are__hAjd2f19A4s_0144_bd97a1.jpg",
       "variations": [
@@ -748,7 +948,7 @@
           "duration": 1.54,
           "audioDuration": 1.24,
           "cleanupPreset": "gentle",
-          "qualityScore": 97.2,
+          "qualityScore": 97.5,
           "audioNotes": "Clean studio/voice audio; Quiet source (will boost)",
           "notificationReady": true,
           "audit": {
@@ -818,7 +1018,7 @@
       "category": "Philosophy",
       "priority": "core",
       "variationCount": 5,
-      "reserveCount": 1,
+      "reserveCount": 2,
       "bestQualityScore": 97.9,
       "defaultPoster": "media/posters/little-bit-of-understanding__hAjd2f19A4s_0454_770bd0.jpg",
       "variations": [
@@ -1000,164 +1200,6 @@
             "ringtone": "media/ringtones/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.m4r",
             "video": "media/video/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.mp4",
             "poster": "media/posters/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "and-there-we-have-it",
-      "label": "And there we have it",
-      "category": "Finish",
-      "priority": "core",
-      "variationCount": 4,
-      "reserveCount": 0,
-      "bestQualityScore": 98.8,
-      "defaultPoster": "media/posters/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.jpg",
-      "variations": [
-        {
-          "id": "and-there-we-have-it__jIN-87ZbyLw_0550_5856a2",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "And there we have it,",
-          "contextText": "\u2026but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts, with a scent of Madeira.\u2026",
-          "start": 550.66,
-          "audioEnd": 552.28,
-          "end": 552.67,
-          "duration": 2.01,
-          "audioDuration": 1.62,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.7,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 99.2,
-            "clarity": 97.8,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "And there we have it.",
-            "issues": []
-          },
-          "videoId": "jIN-87ZbyLw",
-          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=550s",
-          "media": {
-            "audio": "media/audio/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.mp3",
-            "ringtone": "media/ringtones/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.m4r",
-            "video": "media/video/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.mp4",
-            "poster": "media/posters/and-there-we-have-it__jIN-87ZbyLw_0550_5856a2.jpg"
-          }
-        },
-        {
-          "id": "and-there-we-have-it__2W06fwhSYPw_0692_a325fa",
-          "takeNumber": 2,
-          "status": "keep",
-          "spokenText": "there we have it,",
-          "contextText": "\u2026crust then you know it's ready. There we are. So there we have it, baked aubergine niswas. And just to finish, some more salt\u2026",
-          "start": 692.12,
-          "audioEnd": 693.26,
-          "end": 693.48,
-          "duration": 1.36,
-          "audioDuration": 1.14,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.8,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 98.9,
-            "clarity": 96.9,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "There we have it.",
-            "issues": []
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=692s",
-          "media": {
-            "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.mp3",
-            "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.m4r",
-            "video": "media/video/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.mp4",
-            "poster": "media/posters/and-there-we-have-it__2W06fwhSYPw_0692_a325fa.jpg"
-          }
-        },
-        {
-          "id": "and-there-we-have-it__2W06fwhSYPw_0719_0b95d9",
-          "takeNumber": 3,
-          "status": "keep",
-          "spokenText": "there we have it.",
-          "contextText": "\u2026generous like they are in the south of France. So there we have it. Baked aubergine, Nisswhales. Delicious. If you'd like to serve a\u2026",
-          "start": 719.08,
-          "audioEnd": 722.76,
-          "end": 723.17,
-          "duration": 4.09,
-          "audioDuration": 3.68,
-          "cleanupPreset": "gentle",
-          "qualityScore": 97.6,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 98.1,
-            "clarity": 94.5,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "So there we have it.",
-            "issues": []
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=719s",
-          "media": {
-            "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.mp3",
-            "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.m4r",
-            "video": "media/video/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.mp4",
-            "poster": "media/posters/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.jpg"
-          }
-        },
-        {
-          "id": "and-there-we-have-it__2W06fwhSYPw_0350_7651f0",
-          "takeNumber": 4,
-          "status": "keep",
-          "spokenText": "and there we have it.",
-          "contextText": "\u2026within it. So we now pop that into the microwave. and there we have it. So there's the first stage of our aubergine caviar. So\u2026",
-          "start": 350.86,
-          "audioEnd": 353.76,
-          "end": 354.06,
-          "duration": 3.2,
-          "audioDuration": 2.9,
-          "cleanupPreset": "gentle",
-          "qualityScore": 95.3,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 96.0,
-            "clarity": 98.5,
-            "loopability": 88.4,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "And there we have it.",
-            "issues": [
-              "long_trailing_tail_0.64s"
-            ]
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=350s",
-          "media": {
-            "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.mp3",
-            "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.m4r",
-            "video": "media/video/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.mp4",
-            "poster": "media/posters/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.jpg"
           }
         }
       ]
@@ -1393,7 +1435,7 @@
           "duration": 2.18,
           "audioDuration": 2.1,
           "cleanupPreset": "standard",
-          "qualityScore": 80.5,
+          "qualityScore": 80.4,
           "audioNotes": "Clean studio/voice audio; Quiet source (will boost)",
           "notificationReady": false,
           "audit": {
@@ -1815,7 +1857,7 @@
       "priority": "bonus",
       "variationCount": 1,
       "reserveCount": 0,
-      "bestQualityScore": 93.1,
+      "bestQualityScore": 93.4,
       "defaultPoster": "media/posters/olive-oil__2W06fwhSYPw_0519_daea60.jpg",
       "variations": [
         {
@@ -1830,7 +1872,7 @@
           "duration": 2.41,
           "audioDuration": 2.11,
           "cleanupPreset": "gentle",
-          "qualityScore": 93.1,
+          "qualityScore": 93.4,
           "audioNotes": "Clean studio/voice audio",
           "notificationReady": true,
           "audit": {
@@ -1911,7 +1953,7 @@
       "priority": "discovered",
       "variationCount": 1,
       "reserveCount": 0,
-      "bestQualityScore": 98.8,
+      "bestQualityScore": 98.9,
       "defaultPoster": "media/posters/gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04.jpg",
       "variations": [
         {
@@ -1926,7 +1968,7 @@
           "duration": 4.5,
           "audioDuration": 4.2,
           "cleanupPreset": "gentle",
-          "qualityScore": 98.8,
+          "qualityScore": 98.9,
           "audioNotes": "Clean studio/voice audio",
           "notificationReady": false,
           "audit": {
