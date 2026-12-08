@@ -150,13 +150,13 @@
       "video_url": "https://www.youtube.com/watch?v=2W06fwhSYPw",
       "raw_start": 719.06,
       "raw_end": 722.62,
-      "start": 719.08,
-      "audio_end": 722.76,
-      "end": 723.17,
-      "duration": 4.09,
-      "audio_duration": 3.68,
+      "start": 721.46,
+      "audio_end": 722.64,
+      "end": 723.02,
+      "duration": 1.56,
+      "audio_duration": 1.18,
       "trim_reason": "tight_decay",
-      "spoken_text": "there we have it.",
+      "spoken_text": "So there we have it.",
       "context_text": "\u2026generous like they are in the south of France. So there we have it. Baked aubergine, Nisswhales. Delicious. If you'd like to serve a\u2026",
       "cleanup_preset": "gentle",
       "quality": {
@@ -170,7 +170,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "only keep \"so there we have it\" [done: trimmed to 'So there we have it.']",
       "audit": {
         "overall": 98.1,
         "clarity": 94.5,
@@ -195,11 +195,11 @@
       "video_url": "https://www.youtube.com/watch?v=2W06fwhSYPw",
       "raw_start": 350.98,
       "raw_end": 353.7,
-      "start": 350.86,
-      "audio_end": 353.76,
-      "end": 354.06,
-      "duration": 3.2,
-      "audio_duration": 2.96,
+      "start": 351.52,
+      "audio_end": 352.72,
+      "end": 353.06,
+      "duration": 1.54,
+      "audio_duration": 1.2,
       "trim_reason": "cut_at_local_trough",
       "spoken_text": "and there we have it.",
       "context_text": "\u2026within it. So we now pop that into the microwave. and there we have it. So there's the first stage of our aubergine caviar. So\u2026",
@@ -215,7 +215,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "cut the bottle noise at the end [done: trimmed bottle noise at end]",
       "audit": {
         "overall": 96.0,
         "clarity": 98.5,
@@ -513,12 +513,12 @@
       "raw_start": 60.8,
       "raw_end": 65.06,
       "start": 60.74,
-      "audio_end": 65.24,
-      "end": 65.61,
-      "duration": 4.87,
-      "audio_duration": 4.5,
+      "audio_end": 62.86,
+      "end": 63.26,
+      "duration": 2.52,
+      "audio_duration": 2.12,
       "trim_reason": "cut_before_trailing_transient",
-      "spoken_text": "There's nothing worse than meanness in my eyes in the world of gastronomy.",
+      "spoken_text": "There's nothing worse than meanness.",
       "context_text": "\u2026very simple. By being generous. Generosity should be your presentation. There's nothing worse than meanness in my eyes in the world of gastronomy. We're there to feed people, not tease them. Not show\u2026",
       "cleanup_preset": "gentle",
       "quality": {
@@ -532,7 +532,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "cut the \"in my eyes in the world of gastronomy\" [done: trimmed 'in my eyes in the world of gastronomy']",
       "audit": {
         "overall": 99.0,
         "clarity": 97.1,
@@ -621,7 +621,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "keep",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 99.3,
@@ -741,11 +741,11 @@
       "video_url": "https://www.youtube.com/watch?v=hAjd2f19A4s",
       "raw_start": 679.08,
       "raw_end": 681.0,
-      "start": 679.1,
-      "audio_end": 681.38,
-      "end": 681.38,
-      "duration": 2.28,
-      "audio_duration": 2.28,
+      "start": 680.12,
+      "audio_end": 681.24,
+      "end": 681.48,
+      "duration": 1.36,
+      "audio_duration": 1.12,
       "trim_reason": "cut_at_local_trough+cut_before_scene_change",
       "spoken_text": "It's about the eating.",
       "context_text": "\u2026a bit of parmesan on the edge of your plate, It's about the eating. Always wipe it off and then basil. So when you\u2026",
@@ -761,7 +761,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "starred",
-      "notes": "",
+      "notes": "cut the grunting in the beginning [done: trimmed leading grunt]",
       "audit": {
         "overall": 96.7,
         "clarity": 98.5,
@@ -1334,15 +1334,15 @@
       "video_url": "https://www.youtube.com/watch?v=hAjd2f19A4s",
       "raw_start": 442.82,
       "raw_end": 443.98,
-      "start": 442.76,
-      "audio_end": 444.2,
-      "end": 444.53,
-      "duration": 1.77,
-      "audio_duration": 1.44,
+      "start": 443.12,
+      "audio_end": 444.1,
+      "end": 444.38,
+      "duration": 1.26,
+      "audio_duration": 0.98,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "it's very simple.",
       "context_text": "\u2026my childhood and that's the importance of food. Now pomodoro it's very simple. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real\u2026",
-      "cleanup_preset": "gentle",
+      "cleanup_preset": "standard",
       "quality": {
         "quality_score": 98.7,
         "whisper_confidence": 0.882,
@@ -1354,7 +1354,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "remove knife sounds [done: trimmed knife chops at start/end]",
       "audit": {
         "overall": 99.4,
         "clarity": 98.3,
@@ -1535,7 +1535,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio; Lower speech clarity"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 96.4,
@@ -2475,10 +2475,10 @@
       "raw_start": 402.48,
       "raw_end": 404.54,
       "start": 402.4,
-      "audio_end": 404.9,
-      "end": 405.09,
-      "duration": 2.69,
-      "audio_duration": 2.5,
+      "audio_end": 403.22,
+      "end": 403.6,
+      "duration": 1.2,
+      "audio_duration": 0.82,
       "trim_reason": "cut_at_local_trough",
       "spoken_text": "there we are,",
       "context_text": "\u2026Iranian walnuts. Just break them up, that must be enough, there we are, those are three hearts, let's try them out, wow, they're\u2026",
@@ -2494,7 +2494,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "cut the pan sounds [done: trimmed trailing pan clatter]",
       "audit": {
         "overall": 98.3,
         "clarity": 95.2,
@@ -2677,7 +2677,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio; Quiet source (will boost)"
       },
-      "status": "keep",
+      "status": "starred",
       "notes": "",
       "audit": {
         "overall": 99.1,
@@ -3237,7 +3237,7 @@
         "suggested_preset": "standard",
         "audio_notes": "Moderate kitchen ambience"
       },
-      "status": "starred",
+      "status": "keep",
       "notes": "",
       "audit": {
         "overall": 99.2,
@@ -3499,11 +3499,11 @@
       "video_url": "https://www.youtube.com/watch?v=SucmIpub4tQ",
       "raw_start": 151.36,
       "raw_end": 153.88,
-      "start": 151.38,
-      "audio_end": 154.0,
-      "end": 154.13,
-      "duration": 2.75,
-      "audio_duration": 2.62,
+      "start": 152.78,
+      "audio_end": 153.62,
+      "end": 153.95,
+      "duration": 1.17,
+      "audio_duration": 0.84,
       "trim_reason": "cut_at_local_trough",
       "spoken_text": "think about it.",
       "context_text": "\u2026but the most expensive ingredient of all is your time think about it. Perfection is lots of little things and well even down\u2026",
@@ -3519,7 +3519,7 @@
         "audio_notes": "Clean studio/voice audio; Quiet source (will boost)"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "cut silence in the beginning [done: trimmed leading 1.4s silence]",
       "audit": {
         "overall": 90.7,
         "clarity": 98.7,
@@ -3701,7 +3701,7 @@
         "suggested_preset": "kitchen_heavy",
         "audio_notes": "High background noise/sizzle"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 83.8,
@@ -4099,11 +4099,11 @@
       "video_url": "https://www.youtube.com/watch?v=jIN-87ZbyLw",
       "raw_start": 544.26,
       "raw_end": 549.94,
-      "start": 544.28,
-      "audio_end": 550.32,
-      "end": 550.49,
-      "duration": 6.21,
-      "audio_duration": 6.04,
+      "start": 546.14,
+      "audio_end": 550.14,
+      "end": 550.45,
+      "duration": 4.31,
+      "audio_duration": 4.0,
       "trim_reason": "tight_decay",
       "spoken_text": "a little bit of olive oil.",
       "context_text": "\u2026All the oil would be delicious, but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts,\u2026",
@@ -4119,7 +4119,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "keep",
-      "notes": "",
+      "notes": "cut the silence in the beginning [done: trimmed leading 1.9s silence]",
       "audit": {
         "overall": 97.5,
         "clarity": 96.0,
@@ -4545,7 +4545,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "keep",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 93.2,
@@ -4682,7 +4682,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "keep",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 93.3,
@@ -5252,7 +5252,7 @@
         "suggested_preset": "standard",
         "audio_notes": "Moderate kitchen ambience"
       },
-      "status": "keep",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 95.9,
@@ -5409,7 +5409,7 @@
     {
       "id": "gem-and-that-s-what-an-artist-is-in-the-__SucmIpub4tQ_0291_fcf5af",
       "phrase_id": "gem-and-that-s-what-an-artist-is-in-the-",
-      "phrase_label": "And that's what an artist is, in the kitchen",
+      "phrase_label": "And that's what an artist is",
       "category": "Discovered Gems",
       "priority": "discovered",
       "matched_pattern": "keyword:artist",
@@ -5419,13 +5419,13 @@
       "video_url": "https://www.youtube.com/watch?v=SucmIpub4tQ",
       "raw_start": 291.1,
       "raw_end": 293.72,
-      "start": 291.04,
-      "audio_end": 293.86,
-      "end": 294.06,
-      "duration": 3.02,
-      "audio_duration": 2.82,
+      "start": 291.5,
+      "audio_end": 292.98,
+      "end": 293.12,
+      "duration": 1.62,
+      "audio_duration": 1.48,
       "trim_reason": "tight_decay+cut_before_scene_change",
-      "spoken_text": "And that's what an artist is, in the kitchen.",
+      "spoken_text": "And that's what an artist is.",
       "context_text": "And that's what an artist is, in the kitchen.",
       "cleanup_preset": "gentle",
       "quality": {
@@ -5439,7 +5439,7 @@
         "audio_notes": "Clean studio/voice audio"
       },
       "status": "starred",
-      "notes": "",
+      "notes": "cut the \"in the kitchen\" part [done: trimmed 'in the kitchen']",
       "audit": {
         "overall": 93.5,
         "clarity": 81.3,
@@ -5483,7 +5483,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 90.3,
@@ -5623,7 +5623,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 97.1,
@@ -5668,7 +5668,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 98.5,
@@ -5713,7 +5713,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 98.3,
@@ -5758,7 +5758,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 98.6,
@@ -5848,7 +5848,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 98.8,
@@ -5938,7 +5938,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 89.0,
@@ -5986,7 +5986,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 99.0,
@@ -6031,7 +6031,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 97.5,
@@ -6076,7 +6076,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 67.4,
@@ -6124,7 +6124,7 @@
         "suggested_preset": "gentle",
         "audio_notes": "Clean studio/voice audio"
       },
-      "status": "starred",
+      "status": "cut",
       "notes": "",
       "audit": {
         "overall": 78.8,

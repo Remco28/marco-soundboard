@@ -2,17 +2,15 @@
   "title": "Marco Pierre White Soundboard",
   "subtitle": "The choice is yours.",
   "stats": {
-    "phraseCount": 33,
-    "clipCount": 72,
+    "phraseCount": 20,
+    "clipCount": 55,
     "sourceVideoCount": 7
   },
   "categories": [
-    "Choice",
     "Discovered Gems",
     "Finish",
     "Ingredients",
     "Philosophy",
-    "Reactions",
     "Simplicity",
     "Technique"
   ],
@@ -377,12 +375,12 @@
           "status": "keep",
           "spokenText": "it's very simple.",
           "contextText": "\u2026my childhood and that's the importance of food. Now pomodoro it's very simple. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real\u2026",
-          "start": 442.76,
-          "audioEnd": 444.2,
-          "end": 444.53,
-          "duration": 1.77,
-          "audioDuration": 1.44,
-          "cleanupPreset": "gentle",
+          "start": 443.12,
+          "audioEnd": 444.1,
+          "end": 444.38,
+          "duration": 1.26,
+          "audioDuration": 0.98,
+          "cleanupPreset": "standard",
           "qualityScore": 98.7,
           "audioNotes": "Clean studio/voice audio",
           "notificationReady": true,
@@ -399,7 +397,7 @@
           "videoId": "hAjd2f19A4s",
           "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=442s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=443s",
           "media": {
             "audio": "media/audio/its-simple__hAjd2f19A4s_0442_968c2c.mp3",
             "ringtone": "media/ringtones/its-simple__hAjd2f19A4s_0442_968c2c.m4r",
@@ -441,198 +439,6 @@
             "ringtone": "media/ringtones/its-simple__jIN-87ZbyLw_0023_197dba.m4r",
             "video": "media/video/its-simple__jIN-87ZbyLw_0023_197dba.mp4",
             "poster": "media/posters/its-simple__jIN-87ZbyLw_0023_197dba.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "dont-be-mean",
-      "label": "Meanness & Generosity",
-      "category": "Philosophy",
-      "priority": "core",
-      "variationCount": 5,
-      "reserveCount": 5,
-      "bestQualityScore": 99.1,
-      "defaultPoster": "media/posters/dont-be-mean__SucmIpub4tQ_0414_f95518.jpg",
-      "variations": [
-        {
-          "id": "dont-be-mean__SucmIpub4tQ_0414_f95518",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "One thing I hate is meanness.",
-          "contextText": "\u2026Nervous, shy, always be generous. Generous must be your presentation. One thing I hate is meanness. Most people place more importance on the presentation. Touch food.\u2026",
-          "start": 414.5,
-          "audioEnd": 416.38,
-          "end": 416.527,
-          "duration": 2.03,
-          "audioDuration": 1.88,
-          "cleanupPreset": "gentle",
-          "qualityScore": 99.1,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 99.5,
-            "clarity": 98.7,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "One thing I hate is meanness.",
-            "issues": []
-          },
-          "videoId": "SucmIpub4tQ",
-          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=414s",
-          "media": {
-            "audio": "media/audio/dont-be-mean__SucmIpub4tQ_0414_f95518.mp3",
-            "ringtone": "media/ringtones/dont-be-mean__SucmIpub4tQ_0414_f95518.m4r",
-            "video": "media/video/dont-be-mean__SucmIpub4tQ_0414_f95518.mp4",
-            "poster": "media/posters/dont-be-mean__SucmIpub4tQ_0414_f95518.jpg"
-          }
-        },
-        {
-          "id": "dont-be-mean__hAjd2f19A4s_0698_6f7739",
-          "takeNumber": 2,
-          "status": "keep",
-          "spokenText": "Don't be shy, don't be mean.",
-          "contextText": "\u2026you use lots of tomatoes, you use lots of basil. Don't be shy, don't be mean. You'll see the difference, the intensity of flavor. You You",
-          "start": 698.4,
-          "audioEnd": 700.44,
-          "end": 700.51,
-          "duration": 2.11,
-          "audioDuration": 2.04,
-          "cleanupPreset": "gentle",
-          "qualityScore": 99.0,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 99.0,
-            "clarity": 97.2,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "Don't be shy, don't be mean.",
-            "issues": []
-          },
-          "videoId": "hAjd2f19A4s",
-          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=698s",
-          "media": {
-            "audio": "media/audio/dont-be-mean__hAjd2f19A4s_0698_6f7739.mp3",
-            "ringtone": "media/ringtones/dont-be-mean__hAjd2f19A4s_0698_6f7739.m4r",
-            "video": "media/video/dont-be-mean__hAjd2f19A4s_0698_6f7739.mp4",
-            "poster": "media/posters/dont-be-mean__hAjd2f19A4s_0698_6f7739.jpg"
-          }
-        },
-        {
-          "id": "dont-be-mean__jIN-87ZbyLw_0060_c32699",
-          "takeNumber": 3,
-          "status": "keep",
-          "spokenText": "There's nothing worse than meanness in my eyes in the world of gastronomy.",
-          "contextText": "\u2026very simple. By being generous. Generosity should be your presentation. There's nothing worse than meanness in my eyes in the world of gastronomy. We're there to feed people, not tease them. Not show\u2026",
-          "start": 60.74,
-          "audioEnd": 65.24,
-          "end": 65.61,
-          "duration": 4.87,
-          "audioDuration": 4.5,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.5,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 99.0,
-            "clarity": 97.1,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "There's nothing worse than meanness in my eyes in the world of gastronomy.",
-            "issues": []
-          },
-          "videoId": "jIN-87ZbyLw",
-          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=60s",
-          "media": {
-            "audio": "media/audio/dont-be-mean__jIN-87ZbyLw_0060_c32699.mp3",
-            "ringtone": "media/ringtones/dont-be-mean__jIN-87ZbyLw_0060_c32699.m4r",
-            "video": "media/video/dont-be-mean__jIN-87ZbyLw_0060_c32699.mp4",
-            "poster": "media/posters/dont-be-mean__jIN-87ZbyLw_0060_c32699.jpg"
-          }
-        },
-        {
-          "id": "dont-be-mean__SucmIpub4tQ_0410_e886ec",
-          "takeNumber": 4,
-          "status": "keep",
-          "spokenText": "always be generous.",
-          "contextText": "\u2026is so important. Whatever you're making in life. Nervous, shy, always be generous. Generous must be your presentation. One thing I hate is\u2026",
-          "start": 410.12,
-          "audioEnd": 411.04,
-          "end": 411.127,
-          "duration": 1.01,
-          "audioDuration": 0.92,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.4,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 99.3,
-            "clarity": 98.0,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "Always be generous.",
-            "issues": []
-          },
-          "videoId": "SucmIpub4tQ",
-          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=410s",
-          "media": {
-            "audio": "media/audio/dont-be-mean__SucmIpub4tQ_0410_e886ec.mp3",
-            "ringtone": "media/ringtones/dont-be-mean__SucmIpub4tQ_0410_e886ec.m4r",
-            "video": "media/video/dont-be-mean__SucmIpub4tQ_0410_e886ec.mp4",
-            "poster": "media/posters/dont-be-mean__SucmIpub4tQ_0410_e886ec.jpg"
-          }
-        },
-        {
-          "id": "dont-be-mean__jIN-87ZbyLw_0058_f471ee",
-          "takeNumber": 5,
-          "status": "keep",
-          "spokenText": "Generosity should be your presentation.",
-          "contextText": "\u2026that sense of occasion. It's very simple. By being generous. Generosity should be your presentation. There's nothing worse than meanness in my eyes in the\u2026",
-          "start": 58.26,
-          "audioEnd": 59.86,
-          "end": 60.25,
-          "duration": 1.99,
-          "audioDuration": 1.6,
-          "cleanupPreset": "standard",
-          "qualityScore": 90.9,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 90.7,
-            "clarity": 73.3,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "Your Honors Day should be your presentation.",
-            "issues": []
-          },
-          "videoId": "jIN-87ZbyLw",
-          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=58s",
-          "media": {
-            "audio": "media/audio/dont-be-mean__jIN-87ZbyLw_0058_f471ee.mp3",
-            "ringtone": "media/ringtones/dont-be-mean__jIN-87ZbyLw_0058_f471ee.m4r",
-            "video": "media/video/dont-be-mean__jIN-87ZbyLw_0058_f471ee.mp4",
-            "poster": "media/posters/dont-be-mean__jIN-87ZbyLw_0058_f471ee.jpg"
           }
         }
       ]
@@ -759,13 +565,13 @@
           "id": "and-there-we-have-it__2W06fwhSYPw_0719_0b95d9",
           "takeNumber": 4,
           "status": "keep",
-          "spokenText": "there we have it.",
+          "spokenText": "So there we have it.",
           "contextText": "\u2026generous like they are in the south of France. So there we have it. Baked aubergine, Nisswhales. Delicious. If you'd like to serve a\u2026",
-          "start": 719.08,
-          "audioEnd": 722.76,
-          "end": 723.17,
-          "duration": 4.09,
-          "audioDuration": 3.68,
+          "start": 721.46,
+          "audioEnd": 722.64,
+          "end": 723.02,
+          "duration": 1.56,
+          "audioDuration": 1.18,
           "cleanupPreset": "gentle",
           "qualityScore": 97.6,
           "audioNotes": "Clean studio/voice audio",
@@ -783,7 +589,7 @@
           "videoId": "2W06fwhSYPw",
           "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=719s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=721s",
           "media": {
             "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.mp3",
             "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0719_0b95d9.m4r",
@@ -797,11 +603,11 @@
           "status": "keep",
           "spokenText": "and there we have it.",
           "contextText": "\u2026within it. So we now pop that into the microwave. and there we have it. So there's the first stage of our aubergine caviar. So\u2026",
-          "start": 350.86,
-          "audioEnd": 353.76,
-          "end": 354.06,
-          "duration": 3.2,
-          "audioDuration": 2.9,
+          "start": 351.52,
+          "audioEnd": 352.72,
+          "end": 353.06,
+          "duration": 1.54,
+          "audioDuration": 1.2,
           "cleanupPreset": "gentle",
           "qualityScore": 95.5,
           "audioNotes": "Clean studio/voice audio",
@@ -821,7 +627,7 @@
           "videoId": "2W06fwhSYPw",
           "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=350s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=351s",
           "media": {
             "audio": "media/audio/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.mp3",
             "ringtone": "media/ringtones/and-there-we-have-it__2W06fwhSYPw_0350_7651f0.m4r",
@@ -839,48 +645,12 @@
       "variationCount": 5,
       "reserveCount": 12,
       "bestQualityScore": 98.6,
-      "defaultPoster": "media/posters/there-we-are__hAjd2f19A4s_0144_bd97a1.jpg",
+      "defaultPoster": "media/posters/there-we-are__2W06fwhSYPw_0397_34207d.jpg",
       "variations": [
         {
-          "id": "there-we-are__hAjd2f19A4s_0144_bd97a1",
+          "id": "there-we-are__2W06fwhSYPw_0397_34207d",
           "takeNumber": 1,
           "status": "starred",
-          "spokenText": "There we are.",
-          "contextText": "\u2026leaf. Work them through. So now we add the tomatoes. There we are. Work them through the onions. So you can see now\u2026",
-          "start": 144.58,
-          "audioEnd": 145.76,
-          "end": 146.15,
-          "duration": 1.57,
-          "audioDuration": 1.18,
-          "cleanupPreset": "standard",
-          "qualityScore": 97.8,
-          "audioNotes": "Moderate kitchen ambience",
-          "notificationReady": true,
-          "audit": {
-            "overall": 99.2,
-            "clarity": 97.8,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "There we are.",
-            "issues": []
-          },
-          "videoId": "hAjd2f19A4s",
-          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=144s",
-          "media": {
-            "audio": "media/audio/there-we-are__hAjd2f19A4s_0144_bd97a1.mp3",
-            "ringtone": "media/ringtones/there-we-are__hAjd2f19A4s_0144_bd97a1.m4r",
-            "video": "media/video/there-we-are__hAjd2f19A4s_0144_bd97a1.mp4",
-            "poster": "media/posters/there-we-are__hAjd2f19A4s_0144_bd97a1.jpg"
-          }
-        },
-        {
-          "id": "there-we-are__2W06fwhSYPw_0397_34207d",
-          "takeNumber": 2,
-          "status": "keep",
           "spokenText": "there we are,",
           "contextText": "\u2026we've dusted with plain flour. The first stage of cooking, there we are, here we go, at 160. When you want to cook\u2026",
           "start": 397.82,
@@ -915,15 +685,15 @@
         },
         {
           "id": "there-we-are__jIN-87ZbyLw_0402_cb3ff8",
-          "takeNumber": 3,
+          "takeNumber": 2,
           "status": "keep",
           "spokenText": "there we are,",
           "contextText": "\u2026Iranian walnuts. Just break them up, that must be enough, there we are, those are three hearts, let's try them out, wow, they're\u2026",
           "start": 402.4,
-          "audioEnd": 404.9,
-          "end": 405.09,
-          "duration": 2.69,
-          "audioDuration": 2.5,
+          "audioEnd": 403.22,
+          "end": 403.6,
+          "duration": 1.2,
+          "audioDuration": 0.82,
           "cleanupPreset": "gentle",
           "qualityScore": 98.3,
           "audioNotes": "Clean studio/voice audio",
@@ -951,7 +721,7 @@
         },
         {
           "id": "there-we-are__a0Q27_6l1bU_0701_474e5b",
-          "takeNumber": 4,
+          "takeNumber": 3,
           "status": "keep",
           "spokenText": "There we are.",
           "contextText": "\u2026of parsley, parsley, mushrooms, onions, garlic, they work wonderfully well. There we are. And that's Risotto of mushrooms, family style. And just a\u2026",
@@ -987,7 +757,7 @@
         },
         {
           "id": "there-we-are__5CozySQ1Roc_0510_193634",
-          "takeNumber": 5,
+          "takeNumber": 4,
           "status": "keep",
           "spokenText": "And there we are,",
           "contextText": "\u2026my dinners at home, in the pan so nothing's lost. And there we are, cod with lentils and wild mushrooms. Simple, straightforward, but the\u2026",
@@ -1019,6 +789,42 @@
             "ringtone": "media/ringtones/there-we-are__5CozySQ1Roc_0510_193634.m4r",
             "video": "media/video/there-we-are__5CozySQ1Roc_0510_193634.mp4",
             "poster": "media/posters/there-we-are__5CozySQ1Roc_0510_193634.jpg"
+          }
+        },
+        {
+          "id": "there-we-are__hAjd2f19A4s_0144_bd97a1",
+          "takeNumber": 5,
+          "status": "keep",
+          "spokenText": "There we are.",
+          "contextText": "\u2026leaf. Work them through. So now we add the tomatoes. There we are. Work them through the onions. So you can see now\u2026",
+          "start": 144.58,
+          "audioEnd": 145.76,
+          "end": 146.15,
+          "duration": 1.57,
+          "audioDuration": 1.18,
+          "cleanupPreset": "standard",
+          "qualityScore": 97.8,
+          "audioNotes": "Moderate kitchen ambience",
+          "notificationReady": true,
+          "audit": {
+            "overall": 99.2,
+            "clarity": 97.8,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "There we are.",
+            "issues": []
+          },
+          "videoId": "hAjd2f19A4s",
+          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=144s",
+          "media": {
+            "audio": "media/audio/there-we-are__hAjd2f19A4s_0144_bd97a1.mp3",
+            "ringtone": "media/ringtones/there-we-are__hAjd2f19A4s_0144_bd97a1.m4r",
+            "video": "media/video/there-we-are__hAjd2f19A4s_0144_bd97a1.mp4",
+            "poster": "media/posters/there-we-are__hAjd2f19A4s_0144_bd97a1.jpg"
           }
         }
       ]
@@ -1211,6 +1017,162 @@
             "ringtone": "media/ringtones/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.m4r",
             "video": "media/video/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.mp4",
             "poster": "media/posters/little-bit-of-understanding__jIN-87ZbyLw_0496_8842e6.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dont-be-mean",
+      "label": "Meanness & Generosity",
+      "category": "Philosophy",
+      "priority": "core",
+      "variationCount": 4,
+      "reserveCount": 5,
+      "bestQualityScore": 99.1,
+      "defaultPoster": "media/posters/dont-be-mean__SucmIpub4tQ_0414_f95518.jpg",
+      "variations": [
+        {
+          "id": "dont-be-mean__SucmIpub4tQ_0414_f95518",
+          "takeNumber": 1,
+          "status": "starred",
+          "spokenText": "One thing I hate is meanness.",
+          "contextText": "\u2026Nervous, shy, always be generous. Generous must be your presentation. One thing I hate is meanness. Most people place more importance on the presentation. Touch food.\u2026",
+          "start": 414.5,
+          "audioEnd": 416.38,
+          "end": 416.527,
+          "duration": 2.03,
+          "audioDuration": 1.88,
+          "cleanupPreset": "gentle",
+          "qualityScore": 99.1,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 99.5,
+            "clarity": 98.7,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "One thing I hate is meanness.",
+            "issues": []
+          },
+          "videoId": "SucmIpub4tQ",
+          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=414s",
+          "media": {
+            "audio": "media/audio/dont-be-mean__SucmIpub4tQ_0414_f95518.mp3",
+            "ringtone": "media/ringtones/dont-be-mean__SucmIpub4tQ_0414_f95518.m4r",
+            "video": "media/video/dont-be-mean__SucmIpub4tQ_0414_f95518.mp4",
+            "poster": "media/posters/dont-be-mean__SucmIpub4tQ_0414_f95518.jpg"
+          }
+        },
+        {
+          "id": "dont-be-mean__hAjd2f19A4s_0698_6f7739",
+          "takeNumber": 2,
+          "status": "keep",
+          "spokenText": "Don't be shy, don't be mean.",
+          "contextText": "\u2026you use lots of tomatoes, you use lots of basil. Don't be shy, don't be mean. You'll see the difference, the intensity of flavor. You You",
+          "start": 698.4,
+          "audioEnd": 700.44,
+          "end": 700.51,
+          "duration": 2.11,
+          "audioDuration": 2.04,
+          "cleanupPreset": "gentle",
+          "qualityScore": 99.0,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": true,
+          "audit": {
+            "overall": 99.0,
+            "clarity": 97.2,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": true,
+            "heard_text": "Don't be shy, don't be mean.",
+            "issues": []
+          },
+          "videoId": "hAjd2f19A4s",
+          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=698s",
+          "media": {
+            "audio": "media/audio/dont-be-mean__hAjd2f19A4s_0698_6f7739.mp3",
+            "ringtone": "media/ringtones/dont-be-mean__hAjd2f19A4s_0698_6f7739.m4r",
+            "video": "media/video/dont-be-mean__hAjd2f19A4s_0698_6f7739.mp4",
+            "poster": "media/posters/dont-be-mean__hAjd2f19A4s_0698_6f7739.jpg"
+          }
+        },
+        {
+          "id": "dont-be-mean__jIN-87ZbyLw_0060_c32699",
+          "takeNumber": 3,
+          "status": "keep",
+          "spokenText": "There's nothing worse than meanness.",
+          "contextText": "\u2026very simple. By being generous. Generosity should be your presentation. There's nothing worse than meanness in my eyes in the world of gastronomy. We're there to feed people, not tease them. Not show\u2026",
+          "start": 60.74,
+          "audioEnd": 62.86,
+          "end": 63.26,
+          "duration": 2.52,
+          "audioDuration": 2.12,
+          "cleanupPreset": "gentle",
+          "qualityScore": 98.5,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 99.0,
+            "clarity": 97.1,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "There's nothing worse than meanness in my eyes in the world of gastronomy.",
+            "issues": []
+          },
+          "videoId": "jIN-87ZbyLw",
+          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=60s",
+          "media": {
+            "audio": "media/audio/dont-be-mean__jIN-87ZbyLw_0060_c32699.mp3",
+            "ringtone": "media/ringtones/dont-be-mean__jIN-87ZbyLw_0060_c32699.m4r",
+            "video": "media/video/dont-be-mean__jIN-87ZbyLw_0060_c32699.mp4",
+            "poster": "media/posters/dont-be-mean__jIN-87ZbyLw_0060_c32699.jpg"
+          }
+        },
+        {
+          "id": "dont-be-mean__jIN-87ZbyLw_0058_f471ee",
+          "takeNumber": 4,
+          "status": "keep",
+          "spokenText": "Generosity should be your presentation.",
+          "contextText": "\u2026that sense of occasion. It's very simple. By being generous. Generosity should be your presentation. There's nothing worse than meanness in my eyes in the\u2026",
+          "start": 58.26,
+          "audioEnd": 59.86,
+          "end": 60.25,
+          "duration": 1.99,
+          "audioDuration": 1.6,
+          "cleanupPreset": "standard",
+          "qualityScore": 90.9,
+          "audioNotes": "Clean studio/voice audio",
+          "notificationReady": false,
+          "audit": {
+            "overall": 90.7,
+            "clarity": 73.3,
+            "loopability": 100.0,
+            "memeability": 100.0,
+            "visual": 100.0,
+            "notification_ready": false,
+            "heard_text": "Your Honors Day should be your presentation.",
+            "issues": []
+          },
+          "videoId": "jIN-87ZbyLw",
+          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
+          "videoChannel": "BBC Maestro",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=58s",
+          "media": {
+            "audio": "media/audio/dont-be-mean__jIN-87ZbyLw_0058_f471ee.mp3",
+            "ringtone": "media/ringtones/dont-be-mean__jIN-87ZbyLw_0058_f471ee.m4r",
+            "video": "media/video/dont-be-mean__jIN-87ZbyLw_0058_f471ee.mp4",
+            "poster": "media/posters/dont-be-mean__jIN-87ZbyLw_0058_f471ee.jpg"
           }
         }
       ]
@@ -1595,11 +1557,11 @@
           "status": "keep",
           "spokenText": "think about it.",
           "contextText": "\u2026but the most expensive ingredient of all is your time think about it. Perfection is lots of little things and well even down\u2026",
-          "start": 151.38,
-          "audioEnd": 154.0,
-          "end": 154.13,
-          "duration": 2.75,
-          "audioDuration": 2.62,
+          "start": 152.78,
+          "audioEnd": 153.62,
+          "end": 153.95,
+          "duration": 1.17,
+          "audioDuration": 0.84,
           "cleanupPreset": "gentle",
           "qualityScore": 91.3,
           "audioNotes": "Clean studio/voice audio; Quiet source (will boost)",
@@ -1620,7 +1582,7 @@
           "videoId": "SucmIpub4tQ",
           "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=151s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=152s",
           "media": {
             "audio": "media/audio/think-about-it__SucmIpub4tQ_0151_85420f.mp3",
             "ringtone": "media/ringtones/think-about-it__SucmIpub4tQ_0151_85420f.m4r",
@@ -1646,11 +1608,11 @@
           "status": "starred",
           "spokenText": "It's about the eating.",
           "contextText": "\u2026a bit of parmesan on the edge of your plate, It's about the eating. Always wipe it off and then basil. So when you\u2026",
-          "start": 679.1,
-          "audioEnd": 681.38,
-          "end": 681.38,
-          "duration": 2.28,
-          "audioDuration": 2.28,
+          "start": 680.12,
+          "audioEnd": 681.24,
+          "end": 681.48,
+          "duration": 1.36,
+          "audioDuration": 1.12,
           "cleanupPreset": "gentle",
           "qualityScore": 96.6,
           "audioNotes": "Clean studio/voice audio",
@@ -1670,7 +1632,7 @@
           "videoId": "hAjd2f19A4s",
           "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=679s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=680s",
           "media": {
             "audio": "media/audio/its-about-the-eating__hAjd2f19A4s_0679_6312a9.mp3",
             "ringtone": "media/ringtones/its-about-the-eating__hAjd2f19A4s_0679_6312a9.m4r",
@@ -1810,54 +1772,6 @@
             "ringtone": "media/ringtones/never-forget-that__5lMiyNUlxAw_0292_93b84a.m4r",
             "video": "media/video/never-forget-that__5lMiyNUlxAw_0292_93b84a.mp4",
             "poster": "media/posters/never-forget-that__5lMiyNUlxAw_0292_93b84a.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "its-your-choice",
-      "label": "It's your choice",
-      "category": "Choice",
-      "priority": "core",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 94.4,
-      "defaultPoster": "media/posters/its-your-choice__2W06fwhSYPw_0633_181b6d.jpg",
-      "variations": [
-        {
-          "id": "its-your-choice__2W06fwhSYPw_0633_181b6d",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "your choice.",
-          "contextText": "\u2026one, breadcrumbs and hard cheese, something like a pecorino agrilla your choice. So add the cheese and mix the two together. There\u2026",
-          "start": 633.66,
-          "audioEnd": 634.5,
-          "end": 634.86,
-          "duration": 1.2,
-          "audioDuration": 0.84,
-          "cleanupPreset": "gentle",
-          "qualityScore": 94.4,
-          "audioNotes": "Clean studio/voice audio; Lower speech clarity",
-          "notificationReady": true,
-          "audit": {
-            "overall": 96.4,
-            "clarity": 89.8,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "Your choice.",
-            "issues": []
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=633s",
-          "media": {
-            "audio": "media/audio/its-your-choice__2W06fwhSYPw_0633_181b6d.mp3",
-            "ringtone": "media/ringtones/its-your-choice__2W06fwhSYPw_0633_181b6d.m4r",
-            "video": "media/video/its-your-choice__2W06fwhSYPw_0633_181b6d.mp4",
-            "poster": "media/posters/its-your-choice__2W06fwhSYPw_0633_181b6d.jpg"
           }
         }
       ]
@@ -2110,7 +2024,7 @@
       "label": "A little bit of oil",
       "category": "Ingredients",
       "priority": "bonus",
-      "variationCount": 5,
+      "variationCount": 2,
       "reserveCount": 0,
       "bestQualityScore": 98.5,
       "defaultPoster": "media/posters/olive-oil__5CozySQ1Roc_0485_938ce6.jpg",
@@ -2157,11 +2071,11 @@
           "status": "keep",
           "spokenText": "a little bit of olive oil.",
           "contextText": "\u2026All the oil would be delicious, but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts,\u2026",
-          "start": 544.28,
-          "audioEnd": 550.32,
-          "end": 550.49,
-          "duration": 6.21,
-          "audioDuration": 6.04,
+          "start": 546.14,
+          "audioEnd": 550.14,
+          "end": 550.45,
+          "duration": 4.31,
+          "audioDuration": 4.0,
           "cleanupPreset": "gentle",
           "qualityScore": 97.6,
           "audioNotes": "Clean studio/voice audio",
@@ -2181,170 +2095,12 @@
           "videoId": "jIN-87ZbyLw",
           "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
           "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=544s",
+          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=546s",
           "media": {
             "audio": "media/audio/olive-oil__jIN-87ZbyLw_0544_89a8df.mp3",
             "ringtone": "media/ringtones/olive-oil__jIN-87ZbyLw_0544_89a8df.m4r",
             "video": "media/video/olive-oil__jIN-87ZbyLw_0544_89a8df.mp4",
             "poster": "media/posters/olive-oil__jIN-87ZbyLw_0544_89a8df.jpg"
-          }
-        },
-        {
-          "id": "olive-oil__5CozySQ1Roc_0290_cd7567",
-          "takeNumber": 3,
-          "status": "keep",
-          "spokenText": "a little olive oil,",
-          "contextText": "\u2026cod frying. I'm warming the lentils. Now with the mushrooms, a little olive oil, a little seasoning, there you go, under the grill. She\u2026",
-          "start": 290.54,
-          "audioEnd": 292.94,
-          "end": 293.12,
-          "duration": 2.58,
-          "audioDuration": 2.4,
-          "cleanupPreset": "standard",
-          "qualityScore": 94.0,
-          "audioNotes": "Moderate kitchen ambience",
-          "notificationReady": true,
-          "audit": {
-            "overall": 95.9,
-            "clarity": 88.2,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "A little olive oil.",
-            "issues": []
-          },
-          "videoId": "5CozySQ1Roc",
-          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=290s",
-          "media": {
-            "audio": "media/audio/olive-oil__5CozySQ1Roc_0290_cd7567.mp3",
-            "ringtone": "media/ringtones/olive-oil__5CozySQ1Roc_0290_cd7567.m4r",
-            "video": "media/video/olive-oil__5CozySQ1Roc_0290_cd7567.mp4",
-            "poster": "media/posters/olive-oil__5CozySQ1Roc_0290_cd7567.jpg"
-          }
-        },
-        {
-          "id": "olive-oil__2W06fwhSYPw_0519_daea60",
-          "takeNumber": 4,
-          "status": "keep",
-          "spokenText": "olive oil,",
-          "contextText": "\u2026aubergine, just chiffonage our basil, and you'll see think pepper, olive oil, fresh tomato sauce, which you saw me make in the\u2026",
-          "start": 519.37,
-          "audioEnd": 521.48,
-          "end": 521.78,
-          "duration": 2.41,
-          "audioDuration": 2.11,
-          "cleanupPreset": "gentle",
-          "qualityScore": 93.4,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 93.2,
-            "clarity": 80.6,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "A little olive oil.",
-            "issues": []
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=519s",
-          "media": {
-            "audio": "media/audio/olive-oil__2W06fwhSYPw_0519_daea60.mp3",
-            "ringtone": "media/ringtones/olive-oil__2W06fwhSYPw_0519_daea60.m4r",
-            "video": "media/video/olive-oil__2W06fwhSYPw_0519_daea60.mp4",
-            "poster": "media/posters/olive-oil__2W06fwhSYPw_0519_daea60.jpg"
-          }
-        },
-        {
-          "id": "olive-oil__2W06fwhSYPw_0614_fb4eaf",
-          "takeNumber": 5,
-          "status": "keep",
-          "spokenText": "Tiny bit of olive oil.",
-          "contextText": "\u2026straightener. It's as simple as that. So there's our aubergines. Tiny bit of olive oil. Okay, now we take two to one, breadcrumbs and hard\u2026",
-          "start": 614.44,
-          "audioEnd": 616.1,
-          "end": 616.51,
-          "duration": 2.07,
-          "audioDuration": 1.66,
-          "cleanupPreset": "gentle",
-          "qualityScore": 93.4,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 93.3,
-            "clarity": 81.0,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "a bit of olive oil.",
-            "issues": []
-          },
-          "videoId": "2W06fwhSYPw",
-          "videoTitle": "Baked Aubergine Ni\u00e7oise at Home with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=2W06fwhSYPw&t=614s",
-          "media": {
-            "audio": "media/audio/olive-oil__2W06fwhSYPw_0614_fb4eaf.mp3",
-            "ringtone": "media/ringtones/olive-oil__2W06fwhSYPw_0614_fb4eaf.m4r",
-            "video": "media/video/olive-oil__2W06fwhSYPw_0614_fb4eaf.mp4",
-            "poster": "media/posters/olive-oil__2W06fwhSYPw_0614_fb4eaf.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "delicious",
-      "label": "Delicious / Magnificent",
-      "category": "Reactions",
-      "priority": "bonus",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 83.3,
-      "defaultPoster": "media/posters/delicious__a0Q27_6l1bU_0413_0977fb.jpg",
-      "variations": [
-        {
-          "id": "delicious__a0Q27_6l1bU_0413_0977fb",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "so delicious,",
-          "contextText": "\u2026it's delicious, it stays in the glass. If it's not so delicious, it goes in the risotto. It's as simple as that.\u2026",
-          "start": 413.86,
-          "audioEnd": 414.48,
-          "end": 414.58,
-          "duration": 0.72,
-          "audioDuration": 0.62,
-          "cleanupPreset": "kitchen_heavy",
-          "qualityScore": 83.3,
-          "audioNotes": "High background noise/sizzle",
-          "notificationReady": false,
-          "audit": {
-            "overall": 83.8,
-            "clarity": 75.0,
-            "loopability": 100.0,
-            "memeability": 70.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "So, a delicious.",
-            "issues": [
-              "very_short"
-            ]
-          },
-          "videoId": "a0Q27_6l1bU",
-          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=413s",
-          "media": {
-            "audio": "media/audio/delicious__a0Q27_6l1bU_0413_0977fb.mp3",
-            "ringtone": "media/ringtones/delicious__a0Q27_6l1bU_0413_0977fb.m4r",
-            "video": "media/video/delicious__a0Q27_6l1bU_0413_0977fb.mp4",
-            "poster": "media/posters/delicious__a0Q27_6l1bU_0413_0977fb.jpg"
           }
         }
       ]
@@ -2398,54 +2154,6 @@
       ]
     },
     {
-      "id": "gem-there-s-something-rather-beautiful-a",
-      "label": "There's something rather beautiful about reconstructing",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 98.9,
-      "defaultPoster": "media/posters/gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04.jpg",
-      "variations": [
-        {
-          "id": "gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "There's something rather beautiful about reconstructing.",
-          "contextText": "There's something rather beautiful about reconstructing.",
-          "start": 300.02,
-          "audioEnd": 304.22,
-          "end": 304.52,
-          "duration": 4.5,
-          "audioDuration": 4.2,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.9,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 99.0,
-            "clarity": 97.1,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "There's something rather beautiful about reconstructing.",
-            "issues": []
-          },
-          "videoId": "SucmIpub4tQ",
-          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=300s",
-          "media": {
-            "audio": "media/audio/gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04.mp3",
-            "ringtone": "media/ringtones/gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04.m4r",
-            "video": "media/video/gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04.mp4",
-            "poster": "media/posters/gem-there-s-something-rather-beautiful-a__SucmIpub4tQ_0300_88ee04.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "gem-and-all-the-flavour-stays-within-it",
       "label": "And all the flavour stays within it",
       "category": "Discovered Gems",
@@ -2489,150 +2197,6 @@
             "ringtone": "media/ringtones/gem-and-all-the-flavour-stays-within-it__2W06fwhSYPw_0341_45881e.m4r",
             "video": "media/video/gem-and-all-the-flavour-stays-within-it__2W06fwhSYPw_0341_45881e.mp4",
             "poster": "media/posters/gem-and-all-the-flavour-stays-within-it__2W06fwhSYPw_0341_45881e.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-the-truth-is-i-look-at-peeling-as-an",
-      "label": "The truth is, I look at peeling as an art form",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 1,
-      "bestQualityScore": 98.3,
-      "defaultPoster": "media/posters/gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305.jpg",
-      "variations": [
-        {
-          "id": "gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "The truth is, I look at peeling as an art form.",
-          "contextText": "The truth is, I look at peeling as an art form. Whether you're peeling a potato, peeling the",
-          "start": 163.64,
-          "audioEnd": 168.44,
-          "end": 168.75,
-          "duration": 5.11,
-          "audioDuration": 4.8,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.3,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 98.8,
-            "clarity": 96.5,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "The truth is, I look at peeling as an art form.",
-            "issues": []
-          },
-          "videoId": "SucmIpub4tQ",
-          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=163s",
-          "media": {
-            "audio": "media/audio/gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305.mp3",
-            "ringtone": "media/ringtones/gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305.m4r",
-            "video": "media/video/gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305.mp4",
-            "poster": "media/posters/gem-the-truth-is-i-look-at-peeling-as-an__SucmIpub4tQ_0163_0c7305.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-once-again-it-s-a-job-of-patience",
-      "label": "Once again, it's a job of patience",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 98.2,
-      "defaultPoster": "media/posters/gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b.jpg",
-      "variations": [
-        {
-          "id": "gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "Once again, it's a job of patience.",
-          "contextText": "Once again, it's a job of patience.",
-          "start": 325.38,
-          "audioEnd": 327.44,
-          "end": 327.527,
-          "duration": 2.15,
-          "audioDuration": 2.06,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.2,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 98.5,
-            "clarity": 95.6,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "Once again, it's a job of patience.",
-            "issues": []
-          },
-          "videoId": "SucmIpub4tQ",
-          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=325s",
-          "media": {
-            "audio": "media/audio/gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b.mp3",
-            "ringtone": "media/ringtones/gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b.m4r",
-            "video": "media/video/gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b.mp4",
-            "poster": "media/posters/gem-once-again-it-s-a-job-of-patience__SucmIpub4tQ_0325_79d85b.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-still-a-little-bit-of-acidity",
-      "label": "Still a little bit of acidity",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 98.1,
-      "defaultPoster": "media/posters/gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227.jpg",
-      "variations": [
-        {
-          "id": "gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "Still a little bit of acidity.",
-          "contextText": "Still a little bit of acidity. That has got to be moved.",
-          "start": 576.02,
-          "audioEnd": 577.72,
-          "end": 578.03,
-          "duration": 2.01,
-          "audioDuration": 1.7,
-          "cleanupPreset": "gentle",
-          "qualityScore": 98.1,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 98.6,
-            "clarity": 96.0,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "Still a little bit of acidity.",
-            "issues": []
-          },
-          "videoId": "hAjd2f19A4s",
-          "videoTitle": "The Tomato Sauce Every Cook Needs with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=hAjd2f19A4s&t=576s",
-          "media": {
-            "audio": "media/audio/gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227.mp3",
-            "ringtone": "media/ringtones/gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227.m4r",
-            "video": "media/video/gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227.mp4",
-            "poster": "media/posters/gem-still-a-little-bit-of-acidity__hAjd2f19A4s_0576_fcb227.jpg"
           }
         }
       ]
@@ -2686,152 +2250,8 @@
       ]
     },
     {
-      "id": "gem-to-turn-something-so-humble-into-som",
-      "label": "To turn something so humble into something so elegant and delicious",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 97.5,
-      "defaultPoster": "media/posters/gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23.jpg",
-      "variations": [
-        {
-          "id": "gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "To turn something so humble into something so elegant and delicious.",
-          "contextText": "It's as simple as that. To turn something so humble into something so elegant and delicious.",
-          "start": 559.88,
-          "audioEnd": 564.52,
-          "end": 564.69,
-          "duration": 4.81,
-          "audioDuration": 4.64,
-          "cleanupPreset": "gentle",
-          "qualityScore": 97.5,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 97.5,
-            "clarity": 92.8,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "To turn something so humble is something so elegant and delicious.",
-            "issues": []
-          },
-          "videoId": "jIN-87ZbyLw",
-          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=559s",
-          "media": {
-            "audio": "media/audio/gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23.mp3",
-            "ringtone": "media/ringtones/gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23.m4r",
-            "video": "media/video/gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23.mp4",
-            "poster": "media/posters/gem-to-turn-something-so-humble-into-som__jIN-87ZbyLw_0559_fd4c23.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-so-eating-it-is-optional",
-      "label": "So eating it is optional",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 97.4,
-      "defaultPoster": "media/posters/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.jpg",
-      "variations": [
-        {
-          "id": "gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "So eating it is optional.",
-          "contextText": "to protect it. So eating it is optional. I like skin, some people don't. Just bring the",
-          "start": 321.79,
-          "audioEnd": 323.17,
-          "end": 323.42,
-          "duration": 1.63,
-          "audioDuration": 1.38,
-          "cleanupPreset": "gentle",
-          "qualityScore": 97.4,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 98.3,
-            "clarity": 95.2,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "So eating it is optional.",
-            "issues": []
-          },
-          "videoId": "5CozySQ1Roc",
-          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=321s",
-          "media": {
-            "audio": "media/audio/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.mp3",
-            "ringtone": "media/ringtones/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.m4r",
-            "video": "media/video/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.mp4",
-            "poster": "media/posters/gem-so-eating-it-is-optional__5CozySQ1Roc_0321_d9df22.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-now-also-some-beautiful-iranian-waln",
-      "label": "Now also some beautiful Iranian walnuts",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 96.9,
-      "defaultPoster": "media/posters/gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5.jpg",
-      "variations": [
-        {
-          "id": "gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "Now also some beautiful Iranian walnuts.",
-          "contextText": "them warm. Now also some beautiful Iranian walnuts.",
-          "start": 385.24,
-          "audioEnd": 389.72,
-          "end": 389.91,
-          "duration": 4.67,
-          "audioDuration": 4.48,
-          "cleanupPreset": "gentle",
-          "qualityScore": 96.9,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 97.1,
-            "clarity": 91.6,
-            "loopability": 100.0,
-            "memeability": 100.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "Now also, some beautiful Iranian walnuts.",
-            "issues": []
-          },
-          "videoId": "jIN-87ZbyLw",
-          "videoTitle": "Classic Braised Celery Hearts with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=jIN-87ZbyLw&t=385s",
-          "media": {
-            "audio": "media/audio/gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5.mp3",
-            "ringtone": "media/ringtones/gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5.m4r",
-            "video": "media/video/gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5.mp4",
-            "poster": "media/posters/gem-now-also-some-beautiful-iranian-waln__jIN-87ZbyLw_0385_7384c5.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "gem-and-that-s-what-an-artist-is-in-the-",
-      "label": "And that's what an artist is, in the kitchen",
+      "label": "And that's what an artist is",
       "category": "Discovered Gems",
       "priority": "discovered",
       "variationCount": 1,
@@ -2843,13 +2263,13 @@
           "id": "gem-and-that-s-what-an-artist-is-in-the-__SucmIpub4tQ_0291_fcf5af",
           "takeNumber": 1,
           "status": "starred",
-          "spokenText": "And that's what an artist is, in the kitchen.",
+          "spokenText": "And that's what an artist is.",
           "contextText": "And that's what an artist is, in the kitchen.",
-          "start": 291.04,
-          "audioEnd": 293.86,
-          "end": 294.06,
-          "duration": 3.02,
-          "audioDuration": 2.82,
+          "start": 291.5,
+          "audioEnd": 292.98,
+          "end": 293.12,
+          "duration": 1.62,
+          "audioDuration": 1.48,
           "cleanupPreset": "gentle",
           "qualityScore": 93.9,
           "audioNotes": "Clean studio/voice audio",
@@ -2873,208 +2293,6 @@
             "ringtone": "media/ringtones/gem-and-that-s-what-an-artist-is-in-the-__SucmIpub4tQ_0291_fcf5af.m4r",
             "video": "media/video/gem-and-that-s-what-an-artist-is-in-the-__SucmIpub4tQ_0291_fcf5af.mp4",
             "poster": "media/posters/gem-and-that-s-what-an-artist-is-in-the-__SucmIpub4tQ_0291_fcf5af.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-and-the-truth-is-i-didn-t-like-the-c",
-      "label": "And the truth is, I didn't like the cottachino",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 91.3,
-      "defaultPoster": "media/posters/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.jpg",
-      "variations": [
-        {
-          "id": "gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "And the truth is, I didn't like the cottachino",
-          "contextText": "with cream potatoes, it was that simple. And the truth is, I didn't like the cottachino",
-          "start": 14.36,
-          "audioEnd": 16.96,
-          "end": 17.19,
-          "duration": 2.83,
-          "audioDuration": 2.6,
-          "cleanupPreset": "gentle",
-          "qualityScore": 91.3,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": true,
-          "audit": {
-            "overall": 90.3,
-            "clarity": 86.5,
-            "loopability": 100.0,
-            "memeability": 80.0,
-            "visual": 100.0,
-            "notification_ready": true,
-            "heard_text": "And the truth is, I didn't like the cotton cuters.",
-            "issues": [
-              "extra_trailing_words_2"
-            ]
-          },
-          "videoId": "5CozySQ1Roc",
-          "videoTitle": "The ONLY way to cook lentils with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=5CozySQ1Roc&t=14s",
-          "media": {
-            "audio": "media/audio/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.mp3",
-            "ringtone": "media/ringtones/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.m4r",
-            "video": "media/video/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.mp4",
-            "poster": "media/posters/gem-and-the-truth-is-i-didn-t-like-the-c__5CozySQ1Roc_0014_1c1771.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-there-s-a-simple-rule-when-making-th",
-      "label": "There's a simple rule when making these ottos",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 89.6,
-      "defaultPoster": "media/posters/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.jpg",
-      "variations": [
-        {
-          "id": "gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "There's a simple rule when making these ottos.",
-          "contextText": "Now we add the washed rice. There's a simple rule when making these ottos.",
-          "start": 120.38,
-          "audioEnd": 126.0,
-          "end": 126.29,
-          "duration": 5.91,
-          "audioDuration": 5.62,
-          "cleanupPreset": "gentle",
-          "qualityScore": 89.6,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 89.0,
-            "clarity": 83.7,
-            "loopability": 100.0,
-            "memeability": 79.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "There's a simple rule when making these all two.",
-            "issues": [
-              "long_for_soundbite",
-              "extra_trailing_words_2"
-            ]
-          },
-          "videoId": "a0Q27_6l1bU",
-          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=120s",
-          "media": {
-            "audio": "media/audio/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.mp3",
-            "ringtone": "media/ringtones/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.m4r",
-            "video": "media/video/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.mp4",
-            "poster": "media/posters/gem-there-s-a-simple-rule-when-making-th__a0Q27_6l1bU_0120_5046aa.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-we-re-all-taught-patience-is-a-virtu",
-      "label": "We're all taught patience is a virtue",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 81.1,
-      "defaultPoster": "media/posters/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.jpg",
-      "variations": [
-        {
-          "id": "gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "We're all taught patience is a virtue.",
-          "contextText": "We're all taught patience is a virtue.",
-          "start": 344.88,
-          "audioEnd": 347.14,
-          "end": 347.39,
-          "duration": 2.51,
-          "audioDuration": 2.26,
-          "cleanupPreset": "standard",
-          "qualityScore": 81.1,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 78.8,
-            "clarity": 64.5,
-            "loopability": 100.0,
-            "memeability": 65.0,
-            "visual": 100.0,
-            "notification_ready": false,
-            "heard_text": "but all toward the patients is a virtue.",
-            "issues": [
-              "low_phrase_match"
-            ]
-          },
-          "videoId": "SucmIpub4tQ",
-          "videoTitle": "The philosophy of food with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=SucmIpub4tQ&t=344s",
-          "media": {
-            "audio": "media/audio/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.mp3",
-            "ringtone": "media/ringtones/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.m4r",
-            "video": "media/video/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.mp4",
-            "poster": "media/posters/gem-we-re-all-taught-patience-is-a-virtu__SucmIpub4tQ_0344_701dd5.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "gem-very-delicate-but-full-of-flavor",
-      "label": "Very delicate, but full of flavor",
-      "category": "Discovered Gems",
-      "priority": "discovered",
-      "variationCount": 1,
-      "reserveCount": 0,
-      "bestQualityScore": 72.4,
-      "defaultPoster": "media/posters/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.jpg",
-      "variations": [
-        {
-          "id": "gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41",
-          "takeNumber": 1,
-          "status": "starred",
-          "spokenText": "Very delicate, but full of flavor.",
-          "contextText": "pass, and squeeze in all the juice. Very delicate, but full of flavor. Okay, there's",
-          "start": 29.9,
-          "audioEnd": 31.94,
-          "end": 31.94,
-          "duration": 2.04,
-          "audioDuration": 2.04,
-          "cleanupPreset": "standard",
-          "qualityScore": 72.4,
-          "audioNotes": "Clean studio/voice audio",
-          "notificationReady": false,
-          "audit": {
-            "overall": 67.4,
-            "clarity": 39.8,
-            "loopability": 100.0,
-            "memeability": 65.0,
-            "visual": 72.0,
-            "notification_ready": false,
-            "heard_text": "pre-telicant that's on the flavor.",
-            "issues": [
-              "low_phrase_match",
-              "trailing_scene_cut"
-            ]
-          },
-          "videoId": "a0Q27_6l1bU",
-          "videoTitle": "Mushroom risotto made easy with Marco Pierre White | Meet your Maestro | BBC Maestro",
-          "videoChannel": "BBC Maestro",
-          "youtubeUrl": "https://www.youtube.com/watch?v=a0Q27_6l1bU&t=29s",
-          "media": {
-            "audio": "media/audio/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.mp3",
-            "ringtone": "media/ringtones/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.m4r",
-            "video": "media/video/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.mp4",
-            "poster": "media/posters/gem-very-delicate-but-full-of-flavor__a0Q27_6l1bU_0030_23aa41.jpg"
           }
         }
       ]

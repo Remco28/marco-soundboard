@@ -96,3 +96,7 @@ uv run marco apply-curation
 Push to `main` and enable **Settings → Pages → Source: GitHub Actions**. The workflow in [deploy.yml](.github/workflows/deploy.yml) builds `web/` with relative asset paths (`base: './'`) and publishes `web/dist` automatically.
 
 For full pipeline options (rate-limit tips, custom phrases, timestamp tweaking, and audio cleanup presets), see [docs/PIPELINE.md](docs/PIPELINE.md).
+
+## Attribution
+
+- Gordon Ramsay cutout used in the pan-throw interaction is adapted from Wikimedia Commons (`File:Gordon_Ramsay.jpg`, licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)).
