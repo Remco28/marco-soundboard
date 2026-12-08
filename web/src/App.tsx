@@ -297,6 +297,7 @@ export default function App() {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (downloadTarget) return;
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       if (e.key.toLowerCase() === 'r' && !e.metaKey && !e.ctrlKey && !e.altKey) {
@@ -306,7 +307,7 @@ export default function App() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [handleRandomMarco]);
+  }, [handleRandomMarco, downloadTarget]);
 
   const handleUpdateOverride = useCallback(
     (clipId: string, phraseLabel: string, patch: Partial<CurationOverride>) => {

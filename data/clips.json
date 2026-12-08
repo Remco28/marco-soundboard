@@ -22,7 +22,7 @@
       "audio_duration": 1.14,
       "trim_reason": "tight_decay+cut_before_scene_change",
       "spoken_text": "there we have it,",
-      "context_text": "\u2026crust then you know it's ready. There we are. So there we have it, baked aubergine niswas. And just to finish, some more salt\u2026",
+      "context_text": "\u2026crust then you know it's ready. There we are. So there we have it, baked aubergine Ni\u00e7oise. And just to finish, some more salt\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 98.9,
@@ -67,7 +67,7 @@
       "audio_duration": 1.62,
       "trim_reason": "tight_decay",
       "spoken_text": "And there we have it,",
-      "context_text": "\u2026but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts, with a scent of Madeira.\u2026",
+      "context_text": "\u2026but today I'm using a little bit of olive oil. And there we have it, our braised celery hearts, with walnuts, with a scent of Madeira.\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.0,
@@ -112,7 +112,7 @@
       "audio_duration": 1.16,
       "trim_reason": "tight_decay",
       "spoken_text": "And there we have it,",
-      "context_text": "\u2026is there, and just fish with a bit of parmesan. And there we have it, a tagliatelle with a rago of beef, bolognese, very simple,\u2026",
+      "context_text": "\u2026is there, and just fish with a bit of parmesan. And there we have it, a tagliatelle with a rag\u00f9 of beef, bolognese, very simple,\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.1,
@@ -157,7 +157,7 @@
       "audio_duration": 1.18,
       "trim_reason": "tight_decay",
       "spoken_text": "So there we have it.",
-      "context_text": "\u2026generous like they are in the south of France. So there we have it. Baked aubergine, Nisswhales. Delicious. If you'd like to serve a\u2026",
+      "context_text": "\u2026generous like they are in the south of France. So there we have it. Baked aubergine, Ni\u00e7oise. Delicious. If you'd like to serve a\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.1,
@@ -202,7 +202,7 @@
       "audio_duration": 1.2,
       "trim_reason": "cut_at_local_trough",
       "spoken_text": "and there we have it.",
-      "context_text": "\u2026within it. So we now pop that into the microwave. and there we have it. So there's the first stage of our aubergine caviar. So\u2026",
+      "context_text": "\u2026within it. So we now pop that into the microwave. And there we have it. So there's the first stage of our aubergine caviar. So\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.1,
@@ -230,7 +230,7 @@
     {
       "id": "dont-be-mean__hAjd2f19A4s_0698_6f7739",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "don't be shy don't be mean",
@@ -247,7 +247,7 @@
       "audio_duration": 2.04,
       "trim_reason": "tight_decay",
       "spoken_text": "Don't be shy, don't be mean.",
-      "context_text": "\u2026you use lots of tomatoes, you use lots of basil. Don't be shy, don't be mean. You'll see the difference, the intensity of flavor. You You",
+      "context_text": "\u2026you use lots of tomatoes, you use lots of basil. Don't be shy, don't be mean. You'll see the difference, the intensity of flavour....",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.0,
@@ -275,7 +275,7 @@
     {
       "id": "dont-be-mean__5lMiyNUlxAw_0013_c5930c",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "be generous",
@@ -320,7 +320,7 @@
     {
       "id": "dont-be-mean__5lMiyNUlxAw_0148_43447b",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "don't be shy don't be mean",
@@ -337,7 +337,7 @@
       "audio_duration": 2.64,
       "trim_reason": "tight_decay",
       "spoken_text": "don't be shy don't be mean",
-      "context_text": "\u2026basil you use lots of tomatoes use lots of basil don't be shy don't be mean you'll see the difference the intensity of flavor you could\u2026",
+      "context_text": "\u2026basil you use lots of tomatoes use lots of basil don't be shy don't be mean you'll see the difference the intensity of flavour you could\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 97.6,
@@ -365,7 +365,7 @@
     {
       "id": "dont-be-mean__hAjd2f19A4s_0466_e37e6f",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "be generous",
@@ -410,7 +410,7 @@
     {
       "id": "dont-be-mean__SucmIpub4tQ_0414_f95518",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "one thing i hate is meanness",
@@ -427,7 +427,7 @@
       "audio_duration": 1.88,
       "trim_reason": "cut_before_trailing_transient+cut_before_scene_change",
       "spoken_text": "One thing I hate is meanness.",
-      "context_text": "\u2026Nervous, shy, always be generous. Generous must be your presentation. One thing I hate is meanness. Most people place more importance on the presentation. Touch food.\u2026",
+      "context_text": "Always be generous. Generous must be your presentation. One thing I hate is meanness.",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.4,
@@ -455,7 +455,7 @@
     {
       "id": "dont-be-mean__jIN-87ZbyLw_0056_f4e7ba",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "by being generous",
@@ -500,7 +500,7 @@
     {
       "id": "dont-be-mean__jIN-87ZbyLw_0060_c32699",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "there's nothing worse than meanness in my eyes in the world of gastronomy",
@@ -545,7 +545,7 @@
     {
       "id": "dont-be-mean__jIN-87ZbyLw_0058_f471ee",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "generosity should be your presentation",
@@ -590,7 +590,7 @@
     {
       "id": "dont-be-mean__SucmIpub4tQ_0410_e886ec",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "always be generous",
@@ -635,7 +635,7 @@
     {
       "id": "dont-be-mean__a0Q27_6l1bU_0672_b25ec8",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "be generous",
@@ -652,7 +652,7 @@
       "audio_duration": 0.88,
       "trim_reason": "tight_decay",
       "spoken_text": "Be generous.",
-      "context_text": "\u2026What you have left, Use for arancini. There we are. Be generous. So you get the texture of the rice, and the\u2026",
+      "context_text": "\u2026What you have left? Use it for arancini.. There we are. Be generous. So you get the texture of the rice, and the\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 93.1,
@@ -680,7 +680,7 @@
     {
       "id": "dont-be-mean__zDLu15Tduc0_0576_0d886e",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "be generous",
@@ -729,7 +729,7 @@
     {
       "id": "dont-be-mean__2W06fwhSYPw_0708_acd439",
       "phrase_id": "dont-be-mean",
-      "phrase_label": "Meanness & Generosity",
+      "phrase_label": "Don't be mean",
       "category": "Philosophy",
       "priority": "core",
       "matched_pattern": "be generous",
@@ -840,7 +840,7 @@
       "audio_duration": 2.02,
       "trim_reason": "tight_decay",
       "spoken_text": "If you don't invest the time, you will never get the desired result.",
-      "context_text": "\u2026spread them along the bottom and take time. Invest time. If you don't, invest the time. You will never get the desired result. As I've always\u2026",
+      "context_text": "\u2026spread them along the bottom and take time. Invest time. If you don't invest the time, you will never get the desired result. As I've always\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.1,
@@ -885,7 +885,7 @@
       "audio_duration": 1.5,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "never get the desired result.",
-      "context_text": "\u2026Invest time. If you don't, invest the time. You will never get the desired result. As I've always said, perfection is lots of little things\u2026",
+      "context_text": "\u2026Invest time. If you don't invest the time, you will never get the desired result. As I've always said, perfection is lots of little things\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 93.1,
@@ -930,7 +930,7 @@
       "audio_duration": 1.82,
       "trim_reason": "tight_decay",
       "spoken_text": "It's worth investing the time.",
-      "context_text": "\u2026cook it just literally off very gently so we don't It's worth investing the time. As I've said before, many times in my life, perfection\u2026",
+      "context_text": "\u2026cook it just literally off very gently so we don't... It's worth investing the time. As I've said before, many times in my life, perfection\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.1,
@@ -975,7 +975,7 @@
       "audio_duration": 2.46,
       "trim_reason": "tight_decay+cut_before_scene_change",
       "spoken_text": "it serves no purpose",
-      "context_text": "\u2026we make the sauce. Take our onion remove the core it serves no purpose and just coarsely chop your onions. No need for them\u2026",
+      "context_text": "\u2026we make the sauce. Take our onion remove the core. It serves no purpose and just coarsely chop your onions. No need for them\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 98.6,
@@ -1020,7 +1020,7 @@
       "audio_duration": 1.12,
       "trim_reason": "cut_at_local_trough+cut_before_scene_change",
       "spoken_text": "It's about the eating.",
-      "context_text": "\u2026a bit of parmesan on the edge of your plate, It's about the eating. Always wipe it off and then basil. So when you\u2026",
+      "context_text": "\u2026a bit of parmesan on the edge of your plate. It's about the eating.. Always wipe it off and then basil. So when you\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 96.7,
@@ -1067,7 +1067,7 @@
       "audio_duration": 2.1,
       "trim_reason": "tight_decay+cut_before_scene_change",
       "spoken_text": "It's all about the eating at the end of the day.",
-      "context_text": "\u2026Question why you do things. Why do we do them? It's all about the eating at the end of the day. The next stage is is add the herbs, thyme and\u2026",
+      "context_text": "\u2026Question why you do things. Why do we do them? It's all about the eating at the end of the day. The next stage is to add the herbs, thyme and\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 79.2,
@@ -1159,7 +1159,7 @@
       "audio_duration": 1.22,
       "trim_reason": "tight_decay+cut_before_scene_change",
       "spoken_text": "It's as simple as that.",
-      "context_text": "\u2026cook for one hour. Then pass through a conical straightener. It's as simple as that. So there's our aubergines. Tiny bit of olive oil. Okay,\u2026",
+      "context_text": "\u2026cook for one hour. Then pass through a conical strainer. It's as simple as that. So there's our aubergines. Tiny bit of olive oil. Okay,\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.7,
@@ -1249,7 +1249,7 @@
       "audio_duration": 1.6,
       "trim_reason": "tight_decay",
       "spoken_text": "It's as simple as that.",
-      "context_text": "\u2026our bracery hearts, with walnuts, with a scent of Madeira. It's as simple as that. To turn something so humble into something so elegant and\u2026",
+      "context_text": "\u2026our braised celery hearts, with walnuts, with a scent of Madeira. It's as simple as that. To turn something so humble into something so elegant and\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.6,
@@ -1480,7 +1480,7 @@
       "audio_duration": 0.92,
       "trim_reason": "tight_decay",
       "spoken_text": "It's simple",
-      "context_text": "\u2026You may ask why so many layers of cling film. It's simple so nothing can escape. When I was taught how to\u2026",
+      "context_text": "\u2026You may ask why so many layers of cling film? It's simple: so nothing can escape. When I was taught how to\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.3,
@@ -1660,7 +1660,7 @@
       "audio_duration": 0.98,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "it's very simple.",
-      "context_text": "\u2026my childhood and that's the importance of food. Now pomodoro it's very simple. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real\u2026",
+      "context_text": "\u2026my childhood and that's the importance of food. Now, pomodoro: it's very simple.. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 99.3,
@@ -1705,7 +1705,7 @@
       "audio_duration": 0.82,
       "trim_reason": "tight_decay",
       "spoken_text": "very simple,",
-      "context_text": "\u2026have it, a tagliatelle with a rago of beef, bolognese, very simple, but never forget not too much sauce working through, working\u2026",
+      "context_text": "\u2026have it, a tagliatelle with a rag\u00f9 of beef, bolognese, very simple, but never forget not too much sauce working through, working\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 92.2,
@@ -2390,8 +2390,8 @@
       "duration": 2.01,
       "audio_duration": 1.6,
       "trim_reason": "tight_decay",
-      "spoken_text": "method creates flavor.",
-      "context_text": "\u2026and leave it to cook away. You'll never maximize flavor, method creates flavor. So once again when you stir your tomatoes what washes\u2026",
+      "spoken_text": "Method creates flavour.",
+      "context_text": "\u2026and leave it to cook away. You'll never maximise flavour, method creates flavour. So once again when you stir your tomatoes what washes\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 97.0,
@@ -2484,7 +2484,7 @@
       "audio_duration": 0.68,
       "trim_reason": "tight_decay",
       "spoken_text": "never forget",
-      "context_text": "\u2026tagliatelle with a rago of beef, bolognese, very simple, but never forget not too much sauce working through, working through, working through\u2026",
+      "context_text": "\u2026tagliatelle with a rag\u00f9 of beef, bolognese, very simple, but never forget not too much sauce working through, working through, working through\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 96.9,
@@ -2528,8 +2528,8 @@
       "duration": 3.32,
       "audio_duration": 3.24,
       "trim_reason": "tight_decay",
-      "spoken_text": "Perfection is lots of little things and well",
-      "context_text": "\u2026expensive ingredient of all is your time think about it. Perfection is lots of little things and well even down to peeling something The truth is, I look\u2026",
+      "spoken_text": "Perfection is lots of little things done well.",
+      "context_text": "\u2026expensive ingredient of all is your time. Think about it.. Perfection is lots of little things done well, even down to peeling something. The truth is, I look\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 95.5,
@@ -2709,7 +2709,7 @@
       "audio_duration": 3.8,
       "trim_reason": "tight_decay",
       "spoken_text": "by removing the water content through the cooking you remove the acidity.",
-      "context_text": "\u2026onions? One, so the water is released from immediately and by removing the water content through the cooking you remove the acidity. Now let's get started with the cooking. In with the\u2026",
+      "context_text": "\u2026onions? One, so the water is released immediately and by removing the water content through the cooking you remove the acidity. Now let's get started with the cooking. In with the\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 99.4,
@@ -2936,7 +2936,7 @@
       "audio_duration": 1.26,
       "trim_reason": "tight_decay",
       "spoken_text": "season to the max",
-      "context_text": "\u2026that through, a little bit more pepper, if you don't season to the max then it's under put them on the board so the\u2026",
+      "context_text": "\u2026that through, a little bit more pepper, if you don't season to the max then it's under-seasoned. Put them on the board so the\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 92.4,
@@ -2981,7 +2981,7 @@
       "audio_duration": 0.94,
       "trim_reason": "tight_decay",
       "spoken_text": "season to the max,",
-      "context_text": "\u2026season hard. Season everything to the max. If you don't season to the max, then you've under -seasoned. Taste, taste, taste, season, season, season.\u2026",
+      "context_text": "\u2026season hard. Season everything to the max. If you don't season to the max, then you've under-seasoned. Taste, taste, taste, season, season, season.\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 77.9,
@@ -3443,7 +3443,7 @@
       "audio_duration": 1.36,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "There we are.",
-      "context_text": "\u2026across the plate. What you have left, Use for arancini. There we are. Be generous. So you get the texture of the rice,\u2026",
+      "context_text": "\u2026across the plate. What you have left? Use it for arancini.. There we are. Be generous. So you get the texture of the rice,\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 94.8,
@@ -3727,7 +3727,7 @@
       "audio_duration": 2.24,
       "trim_reason": "tight_decay",
       "spoken_text": "There we are.",
-      "context_text": "\u2026to crisp and the crust then you know it's ready. There we are. So there we have it, baked aubergine niswas. And just\u2026",
+      "context_text": "\u2026to crisp and the crust then you know it's ready. There we are. So there we have it, baked aubergine Ni\u00e7oise. And just\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 91.3,
@@ -4282,7 +4282,7 @@
       "audio_duration": 0.84,
       "trim_reason": "cut_at_local_trough",
       "spoken_text": "think about it.",
-      "context_text": "\u2026but the most expensive ingredient of all is your time think about it. Perfection is lots of little things and well even down\u2026",
+      "context_text": "\u2026but the most expensive ingredient of all is your time. Think about it.. Perfection is lots of little things and well even down\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 98.7,
@@ -4462,7 +4462,7 @@
       "audio_duration": 1.38,
       "trim_reason": "tight_decay",
       "spoken_text": "You may ask",
-      "context_text": "\u2026be fine. Nice little garlic. Okay a little clarified butter. You may ask what's clarified butter. It's normal butter, melted and cooked to\u2026",
+      "context_text": "\u2026be fine. Nice little garlic. Okay a little clarified butter. You may ask, what's clarified butter? It's normal butter, melted and cooked to\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 98.9,
@@ -4597,7 +4597,7 @@
       "audio_duration": 0.78,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "You may ask",
-      "context_text": "\u2026film and we wrap our bowl in the cling film. You may ask why so many layers of cling film. It's simple so\u2026",
+      "context_text": "\u2026film and we wrap our bowl in the cling film. You may ask why so many layers of cling film? It's simple: so\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 96.0,
@@ -4687,7 +4687,7 @@
       "audio_duration": 0.88,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "you may ask",
-      "context_text": "\u2026is cooler. So let's bring that round to them. Right, you may ask Why the cocktail stick? To check the fish. If there's\u2026",
+      "context_text": "\u2026is cooler. So let's bring that round to them. Right, you may ask, why the cocktail stick? To check the fish. If there's\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 98.9,
@@ -4777,7 +4777,7 @@
       "audio_duration": 1.0,
       "trim_reason": "tight_decay",
       "spoken_text": "You may ask,",
-      "context_text": "\u2026them are. And in the hall, Mac Bougieur, Pierre Kaufman. You may ask, what is an artist in the kitchen? Well, let me\u2026",
+      "context_text": "You may ask, what is an artist in the kitchen? Well, let me give you some understanding.",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 97.4,
@@ -5143,7 +5143,7 @@
       "duration": 0.58,
       "audio_duration": 0.5,
       "trim_reason": "cut_before_trailing_transient",
-      "spoken_text": "Mother Nature",
+      "spoken_text": "Mother Nature...",
       "context_text": "\u2026of overworking things, doing too much. As my love for Mother Nature grew, everything was simplified. Allow food to be what it\u2026",
       "cleanup_preset": "kitchen_heavy",
       "quality": {
@@ -5239,7 +5239,7 @@
       "audio_duration": 4.0,
       "trim_reason": "tight_decay",
       "spoken_text": "a little bit of olive oil.",
-      "context_text": "\u2026All the oil would be delicious, but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts,\u2026",
+      "context_text": "\u2026Walnut oil would be delicious, but today I'm using a little bit of olive oil. And there we have it, our braised celery hearts, with walnuts,\u2026",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 98.0,
@@ -5846,7 +5846,7 @@
       "audio_duration": 0.74,
       "trim_reason": "cut_before_trailing_transient",
       "spoken_text": "olive oil.",
-      "context_text": "\u2026Now pomodoro it's very simple. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real technical ability yet required. What it takes\u2026",
+      "context_text": "\u2026Now, pomodoro: it's very simple.. Tomatoes, tomato sauce, parmesan, basil, olive oil. There's no real technical ability yet required. What it takes\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 93.9,
@@ -6742,7 +6742,7 @@
       "audio_duration": 2.0,
       "trim_reason": "tight_decay",
       "spoken_text": "It's all about maximising flavour.",
-      "context_text": "then pass. It's all about maximising flavour. Spring it down from the edges",
+      "context_text": "...leave to infuse and then pass. It's all about maximising flavour.",
       "cleanup_preset": "gentle",
       "quality": {
         "quality_score": 94.4,
@@ -7285,7 +7285,7 @@
       "audio_duration": 2.04,
       "trim_reason": "cut_before_trailing_transient+cut_before_scene_change",
       "spoken_text": "Very delicate, but full of flavor.",
-      "context_text": "pass, and squeeze in all the juice. Very delicate, but full of flavor. Okay, there's",
+      "context_text": "pass, and squeeze in all the juice. Very delicate, but full of flavour. Okay, there's",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 90.7,
@@ -7522,7 +7522,7 @@
       "audio_duration": 0.48,
       "trim_reason": "tight_decay",
       "spoken_text": "olive oil.",
-      "context_text": "\u2026be delicious, but today I'm using a little bit of olive oil. And there we have it, our bracery hearts, with walnuts,\u2026",
+      "context_text": "\u2026be delicious, but today I'm using a little bit of olive oil. And there we have it, our braised celery hearts, with walnuts,\u2026",
       "cleanup_preset": "standard",
       "quality": {
         "quality_score": 80.4,

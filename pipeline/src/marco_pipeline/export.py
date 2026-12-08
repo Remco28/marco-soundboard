@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path
@@ -26,6 +27,29 @@ from .config import (
 from .ingest import get_video_path
 
 console = Console()
+
+
+def _clean_caption(text: str) -> str:
+    """Normalize raw Whisper caption text for crisp UI display (caps, terminal punctuation)."""
+    cleaned = re.sub(r"\s+", " ", (text or "").strip())
+    if not cleaned:
+        return ""
+    for i, ch in enumerate(cleaned):
+        if ch.isalpha():
+            cleaned = cleaned[:i] + ch.upper() + cleaned[i + 1 :]
+            break
+    cleaned = re.sub(r"[,;:\u2013\u2014-]+$", ".", cleaned)
+    if not cleaned.endswith((".", "!", "?", "\u2026")):
+        cleaned += "."
+    return cleaned
+
+
+def _short_video_title(title: str) -> str:
+    """Strip repetitive BBC Maestro suffixes so source links fit cleanly without clipping."""
+    cleaned = re.sub(r"\s*\|\s*Meet your Maestro\s*\|\s*BBC Maestro\s*$", "", title or "", flags=re.I)
+    cleaned = re.sub(r"\s*\|\s*BBC Maestro\s*$", "", cleaned, flags=re.I)
+    cleaned = re.sub(r"\s+with\s+Marco Pierre White\s*$", "", cleaned, flags=re.I)
+    return cleaned.strip() or (title or "").strip()
 
 
 def _clip_fingerprint(clip: dict[str, Any]) -> str:
@@ -267,7 +291,7 @@ def export_all(force: bool = False) -> dict[str, Any]:
                     "id": cid,
                     "takeNumber": idx + 1,
                     "status": t.get("status", "keep"),
-                    "spokenText": t.get("spoken_text", lead["phrase_label"]),
+                    "spokenText": _clean_caption(t.get("spoken_text", lead["phrase_label"])),
                     "contextText": t.get("context_text", ""),
                     "start": round(float(t["start"]), 3),
                     "audioEnd": round(float(t.get("audio_end", t["end"])), 3),
@@ -282,7 +306,7 @@ def export_all(force: bool = False) -> dict[str, Any]:
                     "notificationReady": bool(t.get("audit", {}).get("notification_ready", False)),
                     "audit": t.get("audit"),
                     "videoId": t["video_id"],
-                    "videoTitle": t.get("video_title", ""),
+                    "videoTitle": _short_video_title(t.get("video_title", "")),
                     "videoChannel": t.get("video_channel", ""),
                     "youtubeUrl": f"https://www.youtube.com/watch?v={t['video_id']}&t={start_int}s",
                     "media": {
@@ -324,7 +348,7 @@ def export_all(force: bool = False) -> dict[str, Any]:
         if vid not in sources_map:
             sources_map[vid] = {
                 "id": vid,
-                "title": c.get("video_title", vid),
+                "title": _short_video_title(c.get("video_title", vid)),
                 "channel": c.get("video_channel", ""),
                 "url": c.get("video_url", f"https://www.youtube.com/watch?v={vid}"),
             }

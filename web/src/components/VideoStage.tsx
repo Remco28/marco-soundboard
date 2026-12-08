@@ -25,6 +25,14 @@ interface VideoStageProps {
   onThrowPan: () => void;
 }
 
+function normalizeForCompare(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[\u2026]/g, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
 export function VideoStage({
   phrase,
   variation,
@@ -124,9 +132,11 @@ export function VideoStage({
               <span>Score {variation.qualityScore.toFixed(0)}</span>
             </div>
 
-            {variation.contextText && (
-              <p className="pass-context">“{variation.contextText}”</p>
-            )}
+            {variation.contextText &&
+              normalizeForCompare(variation.contextText) !==
+                normalizeForCompare(variation.spokenText) && (
+                <p className="pass-context">{variation.contextText}</p>
+              )}
 
             <div className="pass-actions">
               <button type="button" className="btn btn-primary" onClick={onReplay}>
@@ -151,11 +161,12 @@ export function VideoStage({
               href={variation.youtubeUrl}
               target="_blank"
               rel="noreferrer"
-              title={variation.videoTitle}
+              title={`${variation.videoTitle} (${Math.floor(variation.start / 60)}:${String(Math.floor(variation.start % 60)).padStart(2, '0')})`}
             >
               <ExternalLink size={13} />
-              <span>
-                {variation.videoTitle} ({Math.floor(variation.start / 60)}:
+              <span className="pass-source-title">{variation.videoTitle}</span>
+              <span className="pass-source-time">
+                ({Math.floor(variation.start / 60)}:
                 {String(Math.floor(variation.start % 60)).padStart(2, '0')})
               </span>
             </a>

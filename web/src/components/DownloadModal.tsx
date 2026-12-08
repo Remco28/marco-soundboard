@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Download, Film, Music, Smartphone, X } from 'lucide-react';
 import type { ClipVariation, PhraseGroup } from '../types';
 
@@ -19,12 +20,29 @@ function makeFilename(label: string, take: number, ext: string): string {
 export function DownloadModal({ phrase, variation, onClose }: DownloadModalProps) {
   const dur = (variation.audioDuration ?? variation.duration).toFixed(1);
 
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [onClose]);
+
   return (
-    <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true">
-      <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
+    <div className="modal-backdrop" onClick={onClose}>
+      <div
+        className="modal-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="download-modal-title"
+        onClick={(e) => e.stopPropagation()}
+      >
         <div className="modal-head">
           <div>
-            <h3 className="modal-title">“{phrase.label}”</h3>
+            <h3 id="download-modal-title" className="modal-title">“{phrase.label}”</h3>
             <div className="phrase-meta tabular">
               Take {variation.takeNumber} · {dur}s · {variation.cleanupPreset} audio cleanup
             </div>
@@ -41,7 +59,7 @@ export function DownloadModal({ phrase, variation, onClose }: DownloadModalProps
             download={makeFilename(phrase.label, variation.takeNumber, 'mp3')}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <Music size={18} color="#b81d24" />
+              <Music size={18} color="var(--accent)" />
               <div>
                 <div className="download-title">Audio and Android notification (.mp3)</div>
                 <div className="download-sub">
@@ -58,7 +76,7 @@ export function DownloadModal({ phrase, variation, onClose }: DownloadModalProps
             download={makeFilename(phrase.label, variation.takeNumber, 'm4r')}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <Smartphone size={18} color="#b81d24" />
+              <Smartphone size={18} color="var(--accent)" />
               <div>
                 <div className="download-title">iPhone ringtone and text tone (.m4r)</div>
                 <div className="download-sub">
@@ -75,7 +93,7 @@ export function DownloadModal({ phrase, variation, onClose }: DownloadModalProps
             download={makeFilename(phrase.label, variation.takeNumber, 'mp4')}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <Film size={18} color="#b81d24" />
+              <Film size={18} color="var(--accent)" />
               <div>
                 <div className="download-title">Video clip with stare (.mp4)</div>
                 <div className="download-sub">
