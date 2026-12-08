@@ -2,13 +2,12 @@ import { useEffect, useRef } from 'react';
 import {
   Download,
   ExternalLink,
-  Flame,
   RotateCcw,
   SkipForward,
   UtensilsCrossed,
 } from 'lucide-react';
 import type { ClipVariation, PhraseGroup, PlaybackMode } from '../types';
-import { FryingPanIcon } from './MarcoIcons';
+import { GordonThrowOverlay } from './GordonThrowOverlay';
 
 interface VideoStageProps {
   phrase: PhraseGroup | null;
@@ -18,14 +17,12 @@ interface VideoStageProps {
   isPlaying: boolean;
   panTossCount: number;
   panTossToken: number;
-  stockPotCount: number;
   serviceRemark: string;
   onPlayingChange: (playing: boolean) => void;
   onReplay: () => void;
   onNextVariation: () => void;
   onOpenDownload: (phrase: PhraseGroup, variation: ClipVariation) => void;
   onThrowPan: () => void;
-  onAddStockPot: () => void;
 }
 
 export function VideoStage({
@@ -36,14 +33,12 @@ export function VideoStage({
   isPlaying,
   panTossCount,
   panTossToken,
-  stockPotCount,
   serviceRemark,
   onPlayingChange,
   onReplay,
   onNextVariation,
   onOpenDownload,
   onThrowPan,
-  onAddStockPot,
 }: VideoStageProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
@@ -77,11 +72,7 @@ export function VideoStage({
         </div>
 
         <div className="pass-screen">
-          {panTossToken > 0 && (
-            <div key={panTossToken} className="flying-pan active" aria-hidden="true">
-              <FryingPanIcon size={54} />
-            </div>
-          )}
+          <GordonThrowOverlay tossToken={panTossToken} tossCount={panTossCount} />
 
           {!variation || !phrase ? (
             <div className="pass-idle">
@@ -172,24 +163,18 @@ export function VideoStage({
         )}
       </div>
 
-      <section className="service-strip" aria-label="Kitchen service interactions">
+      <section className="service-strip" aria-label="Kitchen service interaction">
         <h2 className="service-heading">Kitchen service</h2>
         <p className="service-line">{serviceRemark}</p>
         <div className="service-buttons">
           <button type="button" className="btn" onClick={onThrowPan}>
             <UtensilsCrossed size={14} /> Throw pan at Gordon
           </button>
-          <button type="button" className="btn" onClick={onAddStockPot}>
-            <Flame size={14} /> Add Knorr stock pot
-          </button>
         </div>
-        {(panTossCount > 0 || stockPotCount > 0) && (
+        {panTossCount > 0 && (
           <div className="service-counters tabular">
             <span>
               Pans thrown at Ramsay: <strong>{panTossCount}</strong>
-            </span>
-            <span>
-              Stock pots in pan: <strong>{stockPotCount}</strong>
             </span>
           </div>
         )}

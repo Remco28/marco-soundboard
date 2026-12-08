@@ -10,7 +10,7 @@ Built as a static web app ready for **GitHub Pages**, backed by a resumable Pyth
 
 ## Features
 
-- **Pure Marco Fine-Dining Design:** Starched 1995 London linen, cast-iron ink, and Michelin Guide crimson, built around Marco's actual values (**The Marco Code**) and interactive kitchen lore (hand back or reclaim his **3 Michelin Stars**, **Throw pan at Gordon**, and **Add Knorr stock pot**).
+- **Pure Marco Fine-Dining Design:** Starched 1995 London linen, cast-iron ink, and Michelin Guide crimson, built around Marco's actual values (**The Marco Code**) and interactive kitchen lore (hand back or reclaim his **3 Michelin Stars**, and **Throw pan at Gordon** with an animated Gordon Ramsay).
 - **Dedicated Video Stage ("The Pass"):** Watch Marco's intense stare as he delivers each line, or switch to **Audio** mode (with optional rapid-fire **Overlap** mode).
 - **Multiple Variations per Saying (Top 5 Active + Reserve Vault):** Click a saying repeatedly to cycle through takes, randomize takes, or pick a specific take number directly. Valid extras beyond the 5-take cap stay safely stored in `data/clips.json` as `reserve`.
 - **Phone Notifications & Shareable Clips:** Every take exports as:
@@ -18,7 +18,7 @@ Built as a static web app ready for **GitHub Pages**, backed by a resumable Pyth
   - `.m4r` — iPhone ringtone / text-tone format
   - `.mp4` — lightweight H.264 video with cleaned audio and a silent stare finish
 - **Automated Quality Audit (`marco audit`):** Round-trip Whisper clarity verification, edge loopability scoring, cross-video duplicate detection, and automatic `Tone ready` tagging.
-- **Built-in Curate / Prune Studio:** Toggle **Curate** in the header to audition takes side-by-side, inspect Clarity/Loop/Meme/Visual scores, star winners, cut weak takes, switch cleanup presets, and download an updated `clips.json`.
+- **Local-Only Curate Studio:** Hidden on the public GitHub Pages build; in local `npm run dev`, toggle **Curate (local)** to audition takes side-by-side, inspect Clarity/Loop/Meme/Visual scores, star winners, cut weak takes, leave notes, and auto-save directly to `data/curation_log.json`. Then run `uv run marco apply-curation` to publish changes for all users.
 
 ---
 
@@ -80,16 +80,15 @@ uv run marco run --batch 2
 uv run marco status
 ```
 
-### 3. Curate & Prune Variations
+### 3. Curate & Prune Variations (Local Only)
 
-1. Run `npm run dev` in `web/` and click **Curate / Prune** in the top bar.
-2. Play through takes, click **Best** (`starred`), **Keep**, or **Cut**, and adjust any clip's audio cleanup preset (`gentle`, `standard`, `kitchen_heavy`, `raw`).
-3. Click **Download Updated clips.json** and overwrite `data/clips.json`.
-4. Re-export only the changed/kept clips (orphaned files for cut clips are automatically removed):
+1. Run `npm run dev` in `web/` and click **Curate (local)** in the top bar (this button is hidden on the public GitHub Pages site).
+2. Play through takes, click **Best** (`starred`), **Keep**, or **Cut**, adjust audio cleanup presets, or leave notes — every edit auto-saves to `data/curation_log.json`.
+3. Apply your decisions to `data/clips.json` and re-export (orphaned files for cut clips are automatically removed):
 
 ```bash
 cd pipeline
-uv run marco export
+uv run marco apply-curation
 ```
 
 ### 4. Deploy to GitHub Pages

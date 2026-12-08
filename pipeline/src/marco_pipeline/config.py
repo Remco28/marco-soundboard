@@ -12,6 +12,7 @@ SOURCES_FILE = DATA_DIR / "sources.json"
 PHRASES_FILE = DATA_DIR / "phrases.json"
 CANDIDATES_FILE = DATA_DIR / "candidates.json"
 CLIPS_FILE = DATA_DIR / "clips.json"
+CURATION_LOG_FILE = DATA_DIR / "curation_log.json"
 
 WORK_DIR = REPO_ROOT / "work"
 RAW_DIR = WORK_DIR / "raw"

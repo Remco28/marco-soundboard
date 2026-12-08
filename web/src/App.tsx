@@ -22,7 +22,13 @@ import type {
   VariationMode,
 } from './types';
 
-const CURATION_STORAGE_KEY = 'marco_soundboard_curation_v1';
+// Local-only curation mode: completely hidden on public GitHub Pages builds
+const IS_LOCAL_DEV = import.meta.env.DEV;
+
+interface LocalCurationEntry extends CurationOverride {
+  phraseLabel?: string;
+  updatedAt?: string;
+}
 
 const PAN_QUIPS = [
   'I did not make Gordon Ramsay cry. He made himself cry. That was his choice.',
@@ -30,13 +36,6 @@ const PAN_QUIPS = [
   'There is nothing worse than meanness in the world of gastronomy.',
   'No technical ability required. Just a little bit of understanding.',
   'Touch every dish with your eyes. Think about the job in hand.',
-];
-
-const STOCK_POT_QUIPS = [
-  'One Knorr stock pot in the pan. Or two. It is your choice.',
-  'Method creates flavour. A rich stock pot does not hurt either.',
-  'Concentrate the flavour. Remove the water, remove the acidity.',
-  'Never be shy, always be generous with your seasoning.',
 ];
 
 export default function App() {
@@ -48,7 +47,6 @@ export default function App() {
   const [starsReturned, setStarsReturned] = useState<boolean>(false);
   const [panTossCount, setPanTossCount] = useState<number>(0);
   const [panTossToken, setPanTossToken] = useState<number>(0);
-  const [stockPotCount, setStockPotCount] = useState<number>(0);
   const [serviceRemark, setServiceRemark] = useState<string>(
     'Three Michelin stars earned at thirty-three. Click the stars above to hand them back.'
   );
@@ -64,27 +62,20 @@ export default function App() {
   const [playToken, setPlayToken] = useState<number>(0);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
 
-  // Filters & view mode
+  // Filters & local-only curate state
   const [search, setSearch] = useState<string>('');
   const [category, setCategory] = useState<string>('All');
   const [curateMode, setCurateMode] = useState<boolean>(false);
+  const [overrides, setOverrides] = useState<Record<string, LocalCurationEntry>>({});
+  const [saveStatus, setSaveStatus] = useState<string>('');
   const [downloadTarget, setDownloadTarget] = useState<{
     phrase: PhraseGroup;
     variation: ClipVariation;
   } | null>(null);
 
-  // Curation overrides persisted in localStorage
-  const [overrides, setOverrides] = useState<Record<string, CurationOverride>>(() => {
-    try {
-      const saved = localStorage.getItem(CURATION_STORAGE_KEY);
-      return saved ? (JSON.parse(saved) as Record<string, CurationOverride>) : {};
-    } catch {
-      return {};
-    }
-  });
-
   const cycleIndexRef = useRef<Record<string, number>>({});
   const activeAudiosRef = useRef<Set<HTMLAudioElement>>(new Set());
+  const saveTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -108,13 +99,54 @@ export default function App() {
       });
   }, []);
 
+  // Load existing local curation log on startup (local dev only)
   useEffect(() => {
-    try {
-      localStorage.setItem(CURATION_STORAGE_KEY, JSON.stringify(overrides));
-    } catch {
-      // Ignore storage quota errors
+    if (!IS_LOCAL_DEV) return;
+    fetch('/__local/curation')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { entries?: Record<string, LocalCurationEntry> } | null) => {
+        if (data && data.entries) {
+          setOverrides(data.entries);
+          const count = Object.keys(data.entries).length;
+          if (count > 0) {
+            setSaveStatus(`Loaded ${count} saved edits from data/curation_log.json`);
+          }
+        }
+      })
+      .catch(() => {
+        // Ignore if dev middleware unavailable
+      });
+  }, []);
+
+  const persistLocalCuration = useCallback((nextEntries: Record<string, LocalCurationEntry>) => {
+    if (!IS_LOCAL_DEV) return;
+    if (saveTimerRef.current) {
+      window.clearTimeout(saveTimerRef.current);
     }
-  }, [overrides]);
+    setSaveStatus('Saving to data/curation_log.json...');
+    saveTimerRef.current = window.setTimeout(() => {
+      const payload = {
+        updatedAt: new Date().toISOString(),
+        instructions:
+          'Edited locally via Curate studio. Run `uv run marco apply-curation` to apply to data/clips.json and re-export.',
+        entries: nextEntries,
+      };
+      fetch('/__local/curation', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          setSaveStatus(
+            `Saved ${Object.keys(nextEntries).length} decisions to data/curation_log.json`
+          );
+        })
+        .catch(() => {
+          setSaveStatus('Could not write data/curation_log.json');
+        });
+    }, 180);
+  }, []);
 
   const stopAllAudio = useCallback(() => {
     activeAudiosRef.current.forEach((a) => {
@@ -217,25 +249,10 @@ export default function App() {
     setPanTossToken((t) => t + 1);
     playFromIds([
       'think-about-it',
-      'its-your-choice',
       'dont-be-mean',
       'think-about-the-job-at-hand',
       'its-as-simple-as-that',
-    ]);
-  }, [playFromIds]);
-
-  const handleAddStockPot = useCallback(() => {
-    setStockPotCount((c) => {
-      const next = c + 1;
-      setServiceRemark(STOCK_POT_QUIPS[(next - 1) % STOCK_POT_QUIPS.length]);
-      return next;
-    });
-    playFromIds([
-      'method-creates-flavor',
-      'removing-water-acidity',
-      'its-simple',
-      'its-your-choice',
-      'olive-oil',
+      'season-to-the-max',
     ]);
   }, [playFromIds]);
 
@@ -292,14 +309,28 @@ export default function App() {
   }, [handleRandomMarco]);
 
   const handleUpdateOverride = useCallback(
-    (clipId: string, patch: Partial<CurationOverride>) => {
-      setOverrides((prev) => ({
-        ...prev,
-        [clipId]: { ...prev[clipId], ...patch },
-      }));
+    (clipId: string, phraseLabel: string, patch: Partial<CurationOverride>) => {
+      setOverrides((prev) => {
+        const next: Record<string, LocalCurationEntry> = {
+          ...prev,
+          [clipId]: {
+            ...prev[clipId],
+            ...patch,
+            phraseLabel,
+            updatedAt: new Date().toISOString(),
+          },
+        };
+        persistLocalCuration(next);
+        return next;
+      });
     },
-    []
+    [persistLocalCuration]
   );
+
+  const handleResetOverrides = useCallback(() => {
+    setOverrides({});
+    persistLocalCuration({});
+  }, [persistLocalCuration]);
 
   const handleExportClipsJson = useCallback(() => {
     if (!manifest) return;
@@ -336,7 +367,7 @@ export default function App() {
     const payload = {
       schema_version: 1,
       instructions:
-        'Exported from Marco Soundboard Audition Studio. Place at data/clips.json and run uv run marco export.',
+        'Exported from Marco Soundboard Local Curation Studio. Place at data/clips.json and run uv run marco export.',
       clips: flatClips,
     };
 
@@ -397,13 +428,15 @@ export default function App() {
               </button>
             </div>
 
-            <button
-              type="button"
-              className={`btn ${curateMode ? 'btn-active' : ''}`}
-              onClick={() => setCurateMode((m) => !m)}
-            >
-              <SlidersHorizontal size={14} /> {curateMode ? 'Board' : 'Curate'}
-            </button>
+            {IS_LOCAL_DEV && (
+              <button
+                type="button"
+                className={`btn ${curateMode ? 'btn-active' : ''}`}
+                onClick={() => setCurateMode((m) => !m)}
+              >
+                <SlidersHorizontal size={14} /> {curateMode ? 'Board' : 'Curate (local)'}
+              </button>
+            )}
 
             <button
               type="button"
@@ -453,14 +486,12 @@ export default function App() {
                 isPlaying={isPlaying}
                 panTossCount={panTossCount}
                 panTossToken={panTossToken}
-                stockPotCount={stockPotCount}
                 serviceRemark={serviceRemark}
                 onPlayingChange={setIsPlaying}
                 onReplay={handleReplay}
                 onNextVariation={handleNextVariation}
                 onOpenDownload={(phrase, variation) => setDownloadTarget({ phrase, variation })}
                 onThrowPan={handleThrowPan}
-                onAddStockPot={handleAddStockPot}
               />
 
               <main className="board-column">
@@ -522,14 +553,15 @@ export default function App() {
                   </div>
                 </div>
 
-                {curateMode ? (
+                {IS_LOCAL_DEV && curateMode ? (
                   <CuratePanel
                     phrases={filteredPhrases}
                     overrides={overrides}
                     activeVariationId={activeVariation?.id ?? null}
+                    saveStatus={saveStatus}
                     onPlayVariation={triggerPlay}
                     onUpdateOverride={handleUpdateOverride}
-                    onResetOverrides={() => setOverrides({})}
+                    onResetOverrides={handleResetOverrides}
                     onExportClipsJson={handleExportClipsJson}
                   />
                 ) : filteredPhrases.length === 0 ? (
@@ -554,7 +586,7 @@ export default function App() {
               </main>
             </div>
 
-            {!curateMode && (
+            {!(IS_LOCAL_DEV && curateMode) && (
               <MarcoCodeSection phrases={manifest.phrases} onPlayPhrase={handlePlayPhrase} />
             )}
 

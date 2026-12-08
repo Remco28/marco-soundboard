@@ -10,7 +10,7 @@ from rich.console import Console
 from rich.table import Table
 
 from .audit import audit_clips
-from .config import CLIPS_FILE, WEB_MEDIA_DIR, ensure_dirs
+from .config import CLIPS_FILE, CURATION_LOG_FILE, WEB_MEDIA_DIR, ensure_dirs
 from .export import export_all
 from .ingest import add_videos, get_video_path, ingest_videos, load_sources
 from .mine import mine_all
@@ -93,6 +93,41 @@ def export(force: bool) -> None:
 def audit(no_fix: bool, rounds: int, model: str, max_active: int) -> None:
     """Run Step-0 mechanical QA audit (clarity, loopability, memeability, visual finish) + auto-fix."""
     audit_clips(auto_fix=not no_fix, max_rounds=rounds, model_size=model, max_active_per_phrase=max_active)
+
+
+@cli.command("apply-curation")
+def apply_curation() -> None:
+    """Apply local decisions from data/curation_log.json into data/clips.json and re-export."""
+    if not CURATION_LOG_FILE.exists():
+        console.print(f"[yellow]No curation log found at {CURATION_LOG_FILE}.[/yellow]")
+        return
+    if not CLIPS_FILE.exists():
+        console.print(f"[red]Missing {CLIPS_FILE}. Run `marco mine` first.[/red]")
+        return
+
+    log_data = json.loads(CURATION_LOG_FILE.read_text(encoding="utf-8"))
+    entries = log_data.get("entries", {})
+    if not entries:
+        console.print("[yellow]Curation log has no entries to apply.[/yellow]")
+        return
+
+    clips_data = json.loads(CLIPS_FILE.read_text(encoding="utf-8"))
+    updated = 0
+    for clip in clips_data.get("clips", []):
+        entry = entries.get(clip["id"])
+        if not entry:
+            continue
+        if entry.get("status") in ("starred", "keep", "reserve", "cut"):
+            clip["status"] = entry["status"]
+        if entry.get("cleanupPreset"):
+            clip["cleanup_preset"] = entry["cleanupPreset"]
+        if "notes" in entry:
+            clip["notes"] = str(entry["notes"])
+        updated += 1
+
+    CLIPS_FILE.write_text(json.dumps(clips_data, indent=2) + "\n", encoding="utf-8")
+    console.print(f"[bold green]Applied {updated} curation decisions from data/curation_log.json.[/bold green]")
+    export_all(force=False)
 
 
 @cli.command()

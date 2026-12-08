@@ -11,8 +11,13 @@ interface CuratePanelProps {
   phrases: PhraseGroup[];
   overrides: Record<string, CurationOverride>;
   activeVariationId: string | null;
+  saveStatus: string;
   onPlayVariation: (phrase: PhraseGroup, variation: ClipVariation) => void;
-  onUpdateOverride: (clipId: string, patch: Partial<CurationOverride>) => void;
+  onUpdateOverride: (
+    clipId: string,
+    phraseLabel: string,
+    patch: Partial<CurationOverride>
+  ) => void;
   onResetOverrides: () => void;
   onExportClipsJson: () => void;
 }
@@ -23,6 +28,7 @@ export function CuratePanel({
   phrases,
   overrides,
   activeVariationId,
+  saveStatus,
   onPlayVariation,
   onUpdateOverride,
   onResetOverrides,
@@ -42,24 +48,25 @@ export function CuratePanel({
   }
 
   return (
-    <section aria-label="Audition and prune studio">
+    <section aria-label="Local curation studio">
       <div className="curate-bar">
         <div>
-          <h2 className="curate-heading">Audition and prune studio</h2>
+          <h2 className="curate-heading">Local curation studio</h2>
           <p className="curate-desc">
-            Compare takes side by side, star the strongest deliveries, mark weak takes as Cut, or
-            switch audio cleanup presets. Export clips.json, place it at data/clips.json, and run
-            uv run marco export.
+            Visible only in local dev mode. Every decision auto-saves directly to
+            data/curation_log.json so you or your agent can review and run uv run marco
+            apply-curation to publish changes for all users.
           </p>
           <p className="phrase-meta tabular" style={{ margin: '6px 0 0' }}>
             Starred: <strong>{starredCount}</strong> · Keep: <strong>{keepCount}</strong> · Cut:{' '}
             <strong>{cutCount}</strong>
+            {saveStatus ? ` · ${saveStatus}` : ''}
           </p>
         </div>
 
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <button type="button" className="btn" onClick={onResetOverrides}>
-            <RotateCcw size={14} /> Reset local edits
+            <RotateCcw size={14} /> Clear log
           </button>
           <button type="button" className="btn btn-primary" onClick={onExportClipsJson}>
             <Download size={14} /> Download clips.json
@@ -87,6 +94,7 @@ export function CuratePanel({
             {phrase.variations.map((v) => {
               const effStatus: ClipStatus = overrides[v.id]?.status ?? v.status;
               const effPreset: CleanupPreset = overrides[v.id]?.cleanupPreset ?? v.cleanupPreset;
+              const effNote: string = overrides[v.id]?.notes ?? '';
               const isCurrent = activeVariationId === v.id;
 
               return (
@@ -132,6 +140,16 @@ export function CuratePanel({
                     >
                       {v.audioNotes} · {v.videoTitle}
                     </div>
+                    <input
+                      type="text"
+                      className="curate-note-input"
+                      placeholder="Optional note for agent (e.g. trim start 0.2s, great stare)..."
+                      value={effNote}
+                      onChange={(e) =>
+                        onUpdateOverride(v.id, phrase.label, { notes: e.target.value })
+                      }
+                      aria-label={`Curation note for ${phrase.label} take ${v.takeNumber}`}
+                    />
                   </div>
 
                   <div className="curate-actions">
@@ -139,7 +157,7 @@ export function CuratePanel({
                       className="select-control"
                       value={effPreset}
                       onChange={(e) =>
-                        onUpdateOverride(v.id, {
+                        onUpdateOverride(v.id, phrase.label, {
                           cleanupPreset: e.target.value as CleanupPreset,
                         })
                       }
@@ -155,7 +173,7 @@ export function CuratePanel({
                     <button
                       type="button"
                       className={`state-btn ${effStatus === 'starred' ? 'starred' : ''}`}
-                      onClick={() => onUpdateOverride(v.id, { status: 'starred' })}
+                      onClick={() => onUpdateOverride(v.id, phrase.label, { status: 'starred' })}
                       title="Star as best take"
                     >
                       <Star size={12} fill={effStatus === 'starred' ? 'currentColor' : 'none'} />
@@ -165,7 +183,7 @@ export function CuratePanel({
                     <button
                       type="button"
                       className={`state-btn ${effStatus === 'keep' ? 'keep' : ''}`}
-                      onClick={() => onUpdateOverride(v.id, { status: 'keep' })}
+                      onClick={() => onUpdateOverride(v.id, phrase.label, { status: 'keep' })}
                       title="Keep variation"
                     >
                       <Check size={12} /> Keep
@@ -174,7 +192,7 @@ export function CuratePanel({
                     <button
                       type="button"
                       className={`state-btn ${effStatus === 'cut' ? 'cut' : ''}`}
-                      onClick={() => onUpdateOverride(v.id, { status: 'cut' })}
+                      onClick={() => onUpdateOverride(v.id, phrase.label, { status: 'cut' })}
                       title="Cut from board"
                     >
                       <Trash2 size={12} /> Cut

@@ -14,12 +14,13 @@ web/dist/
 web/.vite/
 *.tsbuildinfo
 
-# Local agent tooling & temporary review ledgers
+# Local agent tooling, curation drafts & temporary review ledgers
 .agents/
 .claude/
 AGENTS.md
 CLAUDE.md
 review-loop/
+data/curation_log.json
 
 # OS / Editor
 .DS_Store
