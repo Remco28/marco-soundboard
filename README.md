@@ -4,7 +4,7 @@
 
 An audio + video soundboard of Marco Pierre White's most iconic phrases, stares, and culinary aphorisms — complete with multiple variations per saying, automated audio cleanup, downloadable phone notifications (`.mp3` for Android, `.m4r` for iPhone, `.mp4` meme clips), and a built-in **Audition & Prune Studio** for sifting through dozens of takes.
 
-Built as a static web app ready for **GitHub Pages**, backed by a resumable Python extraction pipeline (`yt-dlp` + `faster-whisper` + `ffmpeg`).
+Built as a static web app hosted on **GitHub Pages** at **[marco.teamremco.org](https://marco.teamremco.org/)**, backed by a resumable Python extraction pipeline (`yt-dlp` + `faster-whisper` + `ffmpeg`).
 
 ---
 
