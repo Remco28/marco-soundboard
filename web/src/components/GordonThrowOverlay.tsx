@@ -20,8 +20,6 @@ export function GordonThrowOverlay({ tossToken, tossCount }: GordonThrowOverlayP
   return (
     <div key={tossToken} className="gordon-stage-fx" aria-hidden="true">
       <div className="gordon-actor">
-        <div className="gordon-speech">{reaction}</div>
-        <div className="gordon-impact">CLANG!</div>
         <div className="gordon-portrait-wrap">
           <img
             src="./images/gordon-ramsay.png"
@@ -53,6 +51,8 @@ export function GordonThrowOverlay({ tossToken, tossCount }: GordonThrowOverlayP
             />
           </svg>
         </div>
+        <div className="gordon-speech">{reaction}</div>
+        <div className="gordon-impact">CLANG!</div>
       </div>
       <div className="flying-pan-arc">
         <FryingPanIcon size={62} />

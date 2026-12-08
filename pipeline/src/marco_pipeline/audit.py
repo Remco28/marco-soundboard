@@ -236,8 +236,10 @@ def audit_clips(
 
             actions_taken: list[str] = []
 
-            # Auto-refinement rules (only on rounds before the final verification pass)
-            if auto_fix and round_idx < max_rounds:
+            # Auto-refinement rules (only on rounds before the final verification pass;
+            # never override manually verified trims marked with "[done:")
+            is_manually_verified = "[done:" in clip.get("notes", "")
+            if auto_fix and round_idx < max_rounds and not is_manually_verified:
                 audio_end = float(clip.get("audio_end", clip["end"]))
                 clip_start = float(clip["start"])
                 clip_end = float(clip["end"])

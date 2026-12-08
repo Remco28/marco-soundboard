@@ -109,6 +109,8 @@
         "removing the water we remove the acidity",
         "removing the water you remove the acidity",
         "remove the water we remove the acidity",
+        "you remove the acidity",
+        "we remove the acidity",
         "remove the acidity",
         "reduce the acidity"
       ],
@@ -268,6 +270,56 @@
       "patterns": [
         "never forget that",
         "never forget"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.65,
+      "priority": "core"
+    },
+    {
+      "id": "it-serves-no-purpose",
+      "label": "It serves no purpose",
+      "category": "Philosophy",
+      "patterns": [
+        "it serves no purpose",
+        "serves no purpose",
+        "serve no purpose"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.65,
+      "priority": "core"
+    },
+    {
+      "id": "you-might-ask",
+      "label": "You may ask",
+      "category": "Philosophy",
+      "patterns": [
+        "so you might ask",
+        "so you may ask",
+        "you might ask",
+        "you may ask"
+      ],
+      "pad_before": 0.15,
+      "pad_after": 0.55,
+      "priority": "core"
+    },
+    {
+      "id": "invest-the-time",
+      "label": "If you don't invest the time, you'll never get the desired result",
+      "category": "Philosophy",
+      "patterns": [
+        "if you don't invest the time you will never get the desired result",
+        "if you dont invest the time you will never get the desired result",
+        "if you don't invest the time you'll never get the desired result",
+        "if you dont invest the time youll never get the desired result",
+        "you will never get the desired result",
+        "you'll never get the desired result",
+        "youll never get the desired result",
+        "never get the desired result",
+        "if you don't invest the time",
+        "if you dont invest the time",
+        "it's worth investing the time",
+        "its worth investing the time",
+        "invest the time"
       ],
       "pad_before": 0.15,
       "pad_after": 0.65,
